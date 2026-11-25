@@ -56,7 +56,7 @@ platformId: 1c7043d0-461f-1410-762c-8614c61048d1
 
 Note
 
-The features described in this article are currently in Preview, aren't available in all organizations, and are subject to change.
+The features described in this article are now generally available to all organizations.
 
 The Exchange Online Admin API is a REST-based administrative surface that enables a focused set of Exchange cmdlets and parameters as POST-only endpoints. The API enables access to a few key tasks that were previously available through Exchange Web Services (EWS), which is [planned for deprecation in October 2026](../clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online). The API is built for these specific scenarios and *doesn't* replace the full Exchange administration surface in Exchange Online PowerShell.
 
