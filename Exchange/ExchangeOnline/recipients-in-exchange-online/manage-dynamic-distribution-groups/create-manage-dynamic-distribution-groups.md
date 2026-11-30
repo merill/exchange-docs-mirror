@@ -14,12 +14,12 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: Dynamic distribution groups are mail-enabled Active Directory group objects that are created to expedite the mass sending of email messages and other information within a Microsoft Exchange organization.
 ms.topic: how-to
-author: SerdarSoysal
+author: Srividyavaranasi
+ms.author: srvar
 f1.keywords:
 - CSH
 ms.custom:
 - Microsoft.Exchange.Management.SnapIn.Esm.Recipients.CreateDynamicGroupWizardForm.CreateDynamicGroupInformationWizardPage
-ms.author: serdars
 ms.assetid: 8ef85d0a-41df-4b5c-b8e7-ca8d09c048ca
 ms.reviewer: AkshayaPrakash-PM
 ms.collection:
@@ -27,7 +27,7 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-03-13T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 locale: en-us
 document_id: 9b191041-23ca-3e1e-8082-3559392a325e
 document_version_independent_id: 2ea0fa8f-ba58-9755-35c7-6ac13f717be8
@@ -47,9 +47,11 @@ source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynami
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
 - https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
 platformId: 31f907ce-d426-904e-6f5f-104b070b35b5
 ---
 
@@ -103,9 +105,9 @@ DDG membership is calculated at three points in a DDG's lifecycle: when it's cre
 
 ### Initial population and recalculation
 
-When you create a DDG, a background process calculates the membership list within up to 2 hours. During this time, the DDG has no members and isn't ready for use.
+When you create a DDG, a background process calculates the membership list. The calculation can take up to 2 hours to complete for DDGs with more than 5,000 members. During this time, the DDG has no members and isn't ready for use.
 
-When you modify the membership rules of an existing DDG, a background process recalculates the membership list within up to 2 hours. During recalculation, the DDG continues to use the previous membership list.
+When you modify the membership rules of an existing DDG, a background process recalculates the membership list. The recalculation can take up to 2 hours (for DDGs with 5,000 or more members) to complete. During recalculation, the DDG continues to use the previous membership list.
 
 Important
 

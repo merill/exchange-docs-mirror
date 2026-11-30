@@ -16,8 +16,8 @@ ms.custom:
 - has-azure-ad-ps-ref
 description: In Microsoft 365 or Office 365, you can create mobile device mailbox policies to apply a common set of policies or security settings to a collection of users. A default mobile device mailbox policy is created in every Microsoft 365 or Office 365 organization.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: fa618cd2-29d0-42b3-a7a0-0ecd1aee6c20
 ms.reviewer: 
 ms.collection:
@@ -27,7 +27,7 @@ audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2024-06-21T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 locale: en-us
 document_id: 8953d102-718c-d28a-976a-5906000567c3
 document_version_independent_id: 0a13e776-9b35-7b46-5bb5-86b4ba8ddbe5
@@ -79,7 +79,7 @@ Customers that need advanced control over the use of biometrics should consider 
 
 Android 9.0 and earlier versions utilize Android's device admin functionality to manage device password settings defined in a mobile device mailbox policy.
 
-With Android 10.0 and later, Android has removed device admin functionality. Instead, apps that require a screen lock query the device's (or the work profile's) screen lock complexity using the [getPasswordComplexity](https://developer.android.com/reference/android/app/admin/DevicePolicyManager#getPasswordComplexity%28%29) API. Apps that require a stronger screen lock direct the user to the **system screen lock** settings, allowing the user to update the security settings to become compliant. At no time is the app aware of the user's password; the app is only aware of the password complexity level. Android supports the following four password complexity levels:
+Starting with Android 10, certain legacy device-administrator policies, including password-management policies, are deprecated or restricted. Instead, apps that require a screen lock query the device's (or the work profile's) screen lock complexity using the [getPasswordComplexity](https://developer.android.com/reference/android/app/admin/DevicePolicyManager#getPasswordComplexity%28%29) API. Apps that require a stronger screen lock direct the user to the **system screen lock** settings, allowing the user to update the security settings to become compliant. At no time is the app aware of the user's password; the app is only aware of the password complexity level. Android supports the following four password complexity levels:
 
 | Password complexity level | Password requirements |
 | --- | --- |
@@ -188,7 +188,7 @@ You can create a new mobile device mailbox policy using the [New-MobileDeviceMai
 1. In the Exchange Online PowerShell, run the following command:
 
     ```powershell
-    New-MobileDeviceMailboxPolicy -Name:"Management" -AllowBluetooth:$true -AllowBrowser:$true -AllowCamera:$true -AllowPOPIMAPEmail:$false -PasswordEnabled:$true -AlphanumericPasswordRequired:$true -PasswordRecoveryEnabled:$true -MaxEmailAgeFilter:10 -AllowWiFi:$true -AllowStorageCard:$true -AllowPOPIMAPEmail:$false
+    New-MobileDeviceMailboxPolicy -Name:"Management" -AllowBluetooth:Allow -AllowBrowser:$true -AllowCamera:$true -AllowPOPIMAPEmail:$false -PasswordEnabled:$true -AlphanumericPasswordRequired:$true -PasswordRecoveryEnabled:$true -MaxEmailAgeFilter:TwoWeeks -AllowWiFi:$true -AllowStorageCard:$true
     ```
 
 #### How do you know this worked?
@@ -226,7 +226,7 @@ You can edit a mobile device mailbox policy using the [Set-MobileDeviceMailboxPo
 1. In the Exchange Online PowerShell, run the following command:
 
 ```powershell
-Set-MobileDeviceMailboxPolicy -Identity:Default -DevicePasswordEnabled:$true -AlphanumericDevicePasswordRequired:$true -PasswordRecoveryEnabled:$true -MaxEmailAgeFilter:ThreeDays -AllowWiFi:$false -AllowStorageCard:$true -AllowPOPIMAPEmail:$false -IsDefault:$true -AllowTextMessaging:$true -Confirm:$true
+Set-MobileDeviceMailboxPolicy -Identity:Default -PasswordEnabled:$true -AlphanumericPasswordRequired:$true -PasswordRecoveryEnabled:$true -MaxEmailAgeFilter:ThreeDays -AllowWiFi:$false -AllowStorageCard:$true -AllowPOPIMAPEmail:$false -IsDefault:$true -AllowTextMessaging:$true -Confirm:$true
 ```
 
 #### How do you know this worked?
