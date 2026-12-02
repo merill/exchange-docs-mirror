@@ -25,7 +25,7 @@ f1.keywords:
 - NOCSH
 description: Admins can learn about the mail flow troubleshooting options in Microsoft 365 or Office 365.
 audience: ITPro
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: f9108de4-e74c-0d0f-a380-0a9a8a2f0b22
 document_version_independent_id: 51dc0b18-03e3-e9e2-d427-e559e56e10a1
@@ -78,7 +78,7 @@ Mail flow issues can also happen when your MX record isn't set up correctly. To 
 
 If you're a service provider for Office 365 customers and also an Office 365 customer, then ensure that you don't create an inbound connector of on-premises type using a certificate domain that's same as any of your customers use to send email to Office 365.
 
-For example, if you're Contoso service provider that offers a filtering service for some Office 365 customers, you route emails to Office 365 after you processed them. For this route, you use a TLS certificate with domain name (or SAN) *ContosoService.com*. However, Contoso service is also an Office 365 customer, your firm needs to relay emails to Office 365. In this route, don't use certificate domain *ContosoService.com*, and don't create an inbound connector using this certificate domain *ContosoService.com*. This misconfiguration could cause mail loop for your customers. You must relay your firm's email using a different certificate and configure that certificate domain in the connector.
+For example, if you're Contoso service provider that offers a filtering service for some Office 365 customers, you route emails to Office 365 after you processed them. For this route, you use a TLS certificate with domain name (or SAN) *ContosoService.com*. However, Contoso service is also an Office 365 customer, your firm needs to relay emails to Office 365. In this route, don't use certificate domain *ContosoService.com*, and don't create an inbound connector using this certificate domain *ContosoService.com*. This misconfiguration could cause a mail loop for your customers. You must relay your firm's email using a different certificate and configure that certificate domain in the connector.
 
 ## For more information
 

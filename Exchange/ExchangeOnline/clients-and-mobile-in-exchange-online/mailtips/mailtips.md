@@ -14,8 +14,8 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: Admins can learn about MailTips that are presented to users in Outlook and Outlook on the web.
 ms.topic: overview
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 9c989167-cc0c-40a6-82ba-383f573bd2d5
 ms.reviewer: 
 ms.collection:
@@ -26,7 +26,7 @@ search.appverid: MET150
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 9c34a8f0-2eca-250c-f85a-b1b53e7f0ec9
 document_version_independent_id: 0bbb9cef-0e4b-6107-5eac-41e5ee3e1f89

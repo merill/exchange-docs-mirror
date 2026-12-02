@@ -14,8 +14,8 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: Learn how to opt in to Exchange Online endpoint for legacy TLS clients using POP3/IMAP4.
 ms.topic: overview
-author: alekyaj
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.reviewer: 
 ms.collection:
 - exchange-online
@@ -24,7 +24,7 @@ audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2022-12-15T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 06769aa2-9df7-8567-4099-4d04da11291d
 document_version_independent_id: d5d94eac-041c-746d-658d-b2d1ac8dc059
@@ -52,7 +52,7 @@ platformId: 4f555414-699d-5edf-b0ea-ed9d1e0722d0
 
 Exchange Online no longer supports use of TLS1.0 and TLS1.1 in the service as of October 2020. This change is due to security and compliance requirements for our service. While no longer supported, our servers still allow clients to use those older versions of TLS when connecting to the POP3/IMAP4 endpoint (outlook.office365.com).
 
-In 2022, we plan to completely disable those older TLS versions to secure our customers, and meet those security and compliance requirements. However, due to significant usage, we've created an opt-in endpoint that legacy clients can use with TLS1.0 and TLS1.1.
+Dedicated opt-in endpoints are documented for POP3 and IMAP4 clients that require these older TLS versions
 
 Note
 

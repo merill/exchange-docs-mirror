@@ -27,7 +27,7 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: fb585f32-3cd9-2d99-d989-9abb99fb2a7b
 document_version_independent_id: aa9e599b-3c5b-b0d0-e4e9-23d7e8ab3894

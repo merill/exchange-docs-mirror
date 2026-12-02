@@ -25,7 +25,7 @@ f1.keywords:
 - NOCSH
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: ec98985c-8f7e-72cc-0336-79f9bf161dbd
 document_version_independent_id: 6c092bac-72a5-8aec-b65b-ebb3fa5a1096
@@ -62,7 +62,7 @@ To validate and troubleshoot mail flow from Microsoft 365 or Office 365 to your 
 
 For more information, see [Validate connectors](use-connectors-to-configure-mail-flow/validate-connectors)
 
-Mail flow issues can also happen when your MX record is not setup correctly. To verify your MX record, see [Find and fix issues after adding your domain or DNS records](/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues).
+Mail flow issues can also happen when your MX record is not set up correctly. To verify your MX record, see [Find and fix issues after adding your domain or DNS records](/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues).
 
 Note
 

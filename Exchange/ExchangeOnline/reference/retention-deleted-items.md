@@ -25,7 +25,7 @@ f1.keywords:
 ms.custom: 
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2023-07-14T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 5cf81ad4-880e-ccd7-a70d-ecd034fa1f03
 document_version_independent_id: 6ccf3b5d-5486-1457-b8a5-ad44a68818d3

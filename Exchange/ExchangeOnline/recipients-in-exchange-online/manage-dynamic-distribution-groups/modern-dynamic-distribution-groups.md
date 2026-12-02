@@ -14,14 +14,14 @@ feedback_product_url: ''
 ms.localizationpriority: Low
 description: Learn about the changes to Modern Dynamic distribution groups in Exchange Online.
 ms.topic: article
-author: AshaIyengar21
+author: Srividyavaranasi
+ms.author: srvar
 f1.keywords:
 - CSH
-ms.author: serdars
 ms.reviewer: 
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-06-28T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 4b225d9c-90c7-4b93-b66c-47b435c83e90
 document_version_independent_id: 3f6ad047-c00c-df59-4886-9d827f7a147a
@@ -48,9 +48,9 @@ platformId: 3bb5ba4a-192c-625f-5a8a-46dbaa3c265a
 
 # Modern dynamic distribution groups in Exchange Online | Microsoft Learn
 
-Dynamic distribution groups (DDGs) in Exchange Online are modernized to bring a more reliable, predictable, and better performing experience. This change reduces mail delivery latency, improve service reliability, and allow you to see the members of a DDG before sending a message.
+Dynamic distribution groups (DDGs) in Exchange Online are modernized to bring a more reliable, predictable, and better performing experience. This change reduces mail delivery latency, improves service reliability, and allows you to see the members of a DDG before sending a message.
 
-The membership list is now stored for each DDG and is updated once every 24 hours. You know exactly to whom the message is being sent, and it also addresses potential compliance issues. Storing the calculated list of members on the DDG object allows messages to be delivered more quickly and gives our service has greater reliability.
+The membership list is now stored for each DDG and is updated once every 24 hours. You know exactly to whom the message is being sent, and it also addresses potential compliance issues. Storing the calculated list of members on the DDG object allows messages to be delivered more quickly and improves service reliability.
 
 ## DDG behavior changes
 
@@ -59,15 +59,15 @@ The changes in behavior for dynamic distribution groups in Exchange Online are d
 | Area | Old behavior | New behavior |
 | --- | --- | --- |
 | Mail delivery latency | Unpredictable. The time it takes to deliver mail to a DDG depends on how complex the filters are on that DDG. | Faster and more predictable overall. You should see delivery times more in line with regular distribution groups. |
-| Creation | DDGs could be used immediately after being created. | It takes 2 hours for the initial membership list to be calculated and be available for use. |
-| Modification | DDGs could be used immediately after any changes were made | Users have to wait up to 2 hours for the membership list to be recalculated and links updated. |
+| Creation | DDGs could be used immediately after being created. | For DDGs with 5,000 members or fewer, the membership list is populated immediately. For DDGs with more than 5,000 members, initial population can take up to 2 hours. |
+| Modification | DDGs could be used immediately after any changes were made | For DDGs with 5,000 members or fewer, membership is recalculated immediately when membership rules are modified. For DDGs with more than 5,000 members, recalculation can take up to 2 hours. The previous membership list remains in use during recalculation. |
 | Membership list "freshness" | The list of members was up to date in real time. | The list of members for each DDG is refreshed every 24 hours. |
 
 Important
 
-The list of DDG members might become stale. For example, a user leaves a department used as a filter for the DDG. They might continue to receive mail sent to the DDG for the next 24 hours util the membership list is refreshed.
+The list of DDG members might become stale. For example, a user leaves a department used as a filter for the DDG. They might continue to receive mail sent to the DDG for the next 24 hours until the membership list is refreshed.
 
-Mail flow rules (also known as transport rules) are also affected, rules use the membership list that's also refreshed once every 24 hours.
+Mail flow rules (also known as transport rules) are also affected because they use the same membership list, which is refreshed at least once every 24 hours.
 
 ## View DDG members
 

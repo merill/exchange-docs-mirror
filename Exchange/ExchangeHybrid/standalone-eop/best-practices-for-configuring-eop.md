@@ -21,7 +21,7 @@ ms.localizationpriority: medium
 ms.assetid: faf1efd1-3b0c-411a-804d-17f37292eac0
 description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can follow these best-practice configuration recommendations.
 ms.service: exchange-online
-ms.date: 2024-05-16T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: ea3eadd3-87eb-c456-9f3d-94b04afdbf0a
 document_version_independent_id: 574ef583-477b-7524-d4cc-c0d54b361ecb
@@ -40,12 +40,12 @@ item_type: Content
 source_path: Exchange/ExchangeHybrid/standalone-eop/best-practices-for-configuring-eop.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
+- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
 - https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
+- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
 - https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
 platformId: 434ae4bc-49d8-ef46-ddc5-b7288c48d0c2
 ---
 
@@ -77,14 +77,14 @@ These settings cover a range of features that are outside of security policies.
 
 | Security feature name | Standard | Strict | Comment |
 | --- | --- | --- | --- |
-| Deploy the [Report Message add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) or the [Report Phishing add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) to improve end-user reporting of suspicious email. | Yes | Yes |  |
+| Use the built-in Report button in supported Outlook clients to enable users to report suspicious email. If your organization currently uses the Report Message or Report Phishing add-ins, plan to transition to the built-in Report button. For more information, see [Transition from the Microsoft Report Message or the Report Phishing add-ins](/en-us/defender-office-365/submissions-users-report-message-add-in-configure). | Yes | Yes |  |
 | Schedule Malware and Spam Reports. | Yes | Yes |  |
 | Disable or monitor [automatic email forwarding to external domains](/en-us/defender-office-365/outbound-spam-policies-external-email-forwarding). | Yes | Yes |  |
 | Verify that [audit logging is enabled](/en-us/purview/audit-log-enable-disable). | Yes | Yes |  |
 | [IMAP connectivity to mailbox](/en-us/Exchange/clients-and-mobile-in-exchange-online/pop3-and-imap4/enable-or-disable-pop3-or-imap4-access) | Disabled | Disabled |  |
 | [POP connectivity to mailbox](/en-us/Exchange/clients-and-mobile-in-exchange-online/pop3-and-imap4/enable-or-disable-pop3-or-imap4-access) | Disabled | Disabled |  |
 | Authenticated SMTP submission | Disabled | Disabled | Authenticated client SMTP submission (also known as client SMTP submission or SMTP AUTH) is required for POP3 and IMAP4 clients and applications and devices that generate and send email.  For instructions to enable and disable SMTP AUTH globally or selectively, see [Enable or disable authenticated client SMTP submission in Exchange Online](/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). |
-| EWS connectivity to mailbox | Disabled | Disabled | Outlook uses Exchange Web Services for free/busy, out-of-office settings, and calendar sharing. If you can't disable EWS globally, you have the following options: <br>- Use [Authentication policies](/en-us/exchange/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online) to prevent EWS from using Basic authentication if your clients support modern authentication (modern auth).<br>- Use [Client Access Rules](/en-us/exchange/clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules) to limit EWS to specific users or source IP addresses.<br>- Control EWS access to specific applications globally or per user. For instructions, see [Control access to EWS in Exchange](/en-us/exchange/client-developer/exchange-web-services/how-to-control-access-to-ews-in-exchange).<br><br> The [Report message add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) and the [Report phishing add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) uses REST by default in supported environments, but will fall back to EWS if REST isn't available. The supported environments that use REST are:<br>- Exchange Online<br>- Exchange 2019 or Exchange 2016<br>- Current Outlook for Windows from a Microsoft 365 subscription or one-time purchase Outlook 2019.<br>- Current Outlook for Mac from a Microsoft 365 subscription or one-time purchase Outlook for Mac 2016 or later.<br>- Outlook for iOS and Android<br>- Outlook on the web |
+| EWS connectivity to mailbox | Disabled | Disabled | Outlook uses Exchange Web Services for free/busy, out-of-office settings, and calendar sharing. If you can't disable EWS globally, you have the following options: <br>- Use [Authentication policies](/en-us/exchange/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online) to prevent EWS from using Basic authentication if your clients support modern authentication (modern auth).<br>- Control EWS access to specific applications globally or per user. For instructions, see [Control access to EWS in Exchange](/en-us/exchange/client-developer/exchange-web-services/how-to-control-access-to-ews-in-exchange).<br><br> The [Report message add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) and the [Report phishing add-in](/en-us/defender-office-365/submissions-users-report-message-add-in-configure) uses REST by default in supported environments, but will fall back to EWS if REST isn't available. The supported environments that use REST are:<br>- Exchange Online<br>- Exchange 2019 or Exchange 2016<br>- Current Outlook for Windows from a Microsoft 365 subscription or one-time purchase Outlook 2019.<br>- Current Outlook for Mac from a Microsoft 365 subscription or one-time purchase Outlook for Mac 2016 or later.<br>- Outlook for iOS and Android<br>- Outlook on the web |
 | [PowerShell connectivity](/en-us/powershell/exchange/disable-access-to-exchange-online-powershell) | Disabled | Disabled | Available for mailbox users or mail users (user objects returned by the [Get-User](/en-us/powershell/module/exchangepowershell/get-user) cmdlet). |
 | Use [spoof intelligence](/en-us/defender-office-365/anti-spoofing-spoof-intelligence) to add senders to your allow list | Yes | Yes |  |
 | [Directory-Based Edge Blocking (DBEB)](/en-us/exchange/mail-flow-best-practices/use-directory-based-edge-blocking) | Enabled | Enabled | Domain Type = Authoritative |

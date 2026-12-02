@@ -23,7 +23,7 @@ f1.keywords:
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: 2bfe7d75-e6b7-1e78-7978-5c84dcced8b1
 document_version_independent_id: f41c0a31-2ae9-1ed6-5eea-40722f3bae6c
@@ -61,7 +61,7 @@ Setting up a connector to exchange mail with a partner organization is optional;
 
 If email messages don't meet the security restrictions that you specify, the messages will be rejected.
 
-For more information on setting up, using, and managing connectors for mails exchange, see:
+For more information on setting up, using, and managing connectors for mail exchange, see:
 
 - [Set up a connector to apply security restrictions to mail sent from Microsoft 365 or Office 365 to your partner organization](set-up-connectors-to-secure-mail-sent-to-partner-organization#set-up-a-connector-to-apply-security-restrictions-to-mail-sent-from-microsoft-365-or-office-365-to-your-partner-organization)
 - [Set up a connector to apply security restrictions to mail sent from your partner organization to Microsoft 365 or Office 365](set-up-connectors-to-secure-mail-sent-from-partner-organization#set-up-a-connector-to-apply-security-restrictions-to-mail-sent-from-your-partner-organization-to-microsoft-365-or-office-365)
