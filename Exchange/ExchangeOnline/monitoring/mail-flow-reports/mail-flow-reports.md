@@ -22,7 +22,7 @@ ms.localizationpriority: medium
 ms.assetid: 
 description: Admins can learn about the mail flow reports that are available in the new Exchange admin center.
 ms.custom: 
-ms.date: 2020-07-30T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 17d04b61-f141-9dba-598d-cb341873d2c7
 document_version_independent_id: 69dc98b5-9d48-48a7-c7c9-ed0cbe0586bd

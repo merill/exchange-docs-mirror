@@ -29,7 +29,7 @@ ms.collection:
 - M365-email-calendar
 - MiniMaven
 ms.service: exchange-online
-ms.date: 2018-11-15T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: 707d2c66-f9d8-7ac2-55c8-1ccfbe966bf6
 document_version_independent_id: 3dc90f07-c2bb-9f37-82c2-a713f0b8f27c
@@ -65,7 +65,6 @@ For more information, see these topics:
 
 - [Trace an email message](trace-an-email-message/trace-an-email-message)
 - [Message trace in the modern Exchange admin center](trace-an-email-message/message-trace-modern-eac)
-- [Run a message trace and view the results in the Exchange admin center](trace-an-email-message/run-a-message-trace-and-view-results)
 
 Note
 

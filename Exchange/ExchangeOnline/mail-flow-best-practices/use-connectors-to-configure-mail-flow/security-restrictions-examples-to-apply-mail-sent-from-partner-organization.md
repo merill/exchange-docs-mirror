@@ -23,7 +23,7 @@ f1.keywords:
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-10-20T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 65292125-8420-d51d-6d57-e94fce889194
 document_version_independent_id: c6f76c5d-b065-6c83-3993-8e81bdc1eb7d
@@ -57,13 +57,7 @@ Review these connector examples to help you decide whether you want to apply sec
 
 ## Create a partner organization connector
 
-**For New EAC**:
-
-For information on this procedure, see the [For New EAC](set-up-connectors-to-secure-mail-sent-from-partner-organization#for-new-eac)
-
-**For Classic EAC**:
-
-From the new EAC portal, navigate to the Classic EAC portal by selecting **Classic Exchange admin center**. Then, choose **mail flow &gt; connectors**.
+In the Exchange admin center (EAC), go to **Mail flow &gt; Connectors**. For more information on the procedure, see [For New EAC](set-up-connectors-to-secure-mail-sent-from-partner-organization#for-new-eac).
 
 To start the wizard, click **+**. To create a connector for emails you receive from a partner organization, use the options depicted in the following screenshot:
 

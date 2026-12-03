@@ -14,14 +14,14 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: How to classify and/or protect messages when using Outlook for iOS and Android.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.reviewer: smithre4
 audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2019-09-10T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: 4a2a05a7-4cff-8198-b6f8-1f068b3b1d51
 document_version_independent_id: 549cd4fb-c9b9-d590-d85f-f6a0b5ee864e
@@ -72,7 +72,7 @@ Likewise, Outlook for iOS and Android does not perform decryption of received me
 
 ## Deploying sensitivity Labeling with Outlook for iOS and Android
 
-For information about how to create and define sensitivity labels, as well as, publishing a label policy, see [Create and configure sensitivity labels and their policies](/en-us/purview/create-sensitivity-labels). If you are new to sensitivity labels, you might also find it useful to review [Get started with sensitivity labels](/en-us/purview/get-started-with-sensitivity-labels) for information about licensing, permissions, deployment strategies, and a list of common scenarios that support sensitivity labels.
+For information about how to create and define sensitivity labels, as well as publish a label policy, see [Create and configure sensitivity labels and their policies](/en-us/purview/create-sensitivity-labels). If you are new to sensitivity labels, you might also find it useful to review [Get started with sensitivity labels](/en-us/purview/get-started-with-sensitivity-labels) for information about licensing, permissions, deployment strategies, and a list of common scenarios that support sensitivity labels.
 
 Important
 

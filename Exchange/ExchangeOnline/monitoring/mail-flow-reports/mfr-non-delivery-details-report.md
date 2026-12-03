@@ -21,7 +21,7 @@ ms.service: exchange-online
 ms.localizationpriority: medium
 ms.assetid: 
 description: Admins can learn how to use the Non-delivery details report in the new Exchange admin center to monitor the most frequently encountered error codes in non-delivery reports (also known as NDRs or bounce messages) from senders in your organization.
-ms.date: 2020-07-30T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 5526e3d5-9f9f-9f90-f86d-5fa1fb693fe9
 document_version_independent_id: cfd1722f-cdb8-d5bb-732f-3b538eada9af
@@ -87,8 +87,8 @@ For more advanced filters that you can also save and use later, click **Filter**
 
     To remove a clause, click **Remove**![Remove icon.](../../exchangeonline/media/modern-eac-remove-icon.png)
 
-    When you're finished, click **Save**. The new filter is automatically loaded, and the results are changed based on the filter. This is the same result as clicking **Filter** and selecting the customer filter from the list.
+    When you're finished, click **Save**. The new filter is automatically loaded, and the results are changed based on the filter. This is the same result as clicking **Filter** and selecting the custom filter from the list.
 
-    To unload a existing filter (return to the default list), click **Filter**![Active filter icon.](../../exchangeonline/media/modern-eac-filter-active-icon.png) and select **Clear all filters**.
+    To unload an existing filter (return to the default list), click **Filter**![Active filter icon.](../../exchangeonline/media/modern-eac-filter-active-icon.png) and select **Clear all filters**.
 
 Click **Export** to export the displayed results to a .csv file.

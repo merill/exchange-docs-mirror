@@ -25,7 +25,7 @@ f1.keywords:
 ms.custom: 
 ms.service: exchange-online
 ms.localizationpriority: high
-ms.date: 2022-10-03T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 3d15f63d-152f-04bb-127d-cc994338fff9
 document_version_independent_id: 3893f783-9474-1a59-b976-2b14144501b8
@@ -44,9 +44,11 @@ item_type: Content
 source_path: Exchange/ExchangeOnline/reference/bifurcation.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
 - https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
+- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
 platformId: c6567e62-1fc2-b1f4-bc47-4137b557c4cd
 ---
@@ -72,7 +74,7 @@ Bifurcation enables customization of the message based on the recipient. Specifi
 - **When the message sender in MAIL FROM in the message envelope is updated**: For example, a message is sent to a user and a distribution group. In such a case, if the group has been configured to not report non-delivery reports (NDRs), the message needs to be bifurcated since the copy sent to the group will have the envelope sender (**MAIL FROM:**) set to **&lt;&gt;** (the null reverse path) to suppress NDRs.
 - When auto-response messages [for example, delivery status notifications (DSNs), out of office (OOF) messages, and recall reports] need to be suppressed.
 - When alternative recipients are expanded.
-- **When a "Resent-From:" header field is added to the message header**. Resent header fields are informational header fields that can be used to determine whether a message has been forwarded by a user. Resent header fields make the message appear to the recipient in such a way that it was sent directly by the original sender. The recipient can view the message header to discover who forwarded the message. Resent header fields are defined in section 3.6.6 of RFC 5322.
+- **When a "Resent-From:" header field is added to the message header**. Resent header fields indicate that a message has been resent or reintroduced into the transport system by a user. Resent header fields preserve the original message fields while providing information about the user who resent the message. The recipient can view the message header to discover who forwarded the message. Resent header fields are defined in section 3.6.6 of RFC 5322.
 - When the expansion history of the group needs to be transmitted.
 
 ### Routing

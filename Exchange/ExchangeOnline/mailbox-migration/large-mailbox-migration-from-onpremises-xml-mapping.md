@@ -452,7 +452,7 @@ XML file example:
 To create a large mailbox migration batch, administratros need to use `New-MigrationBatch` with `-XMLData` parameter.
 
 ```powershell
-New-MigrationBatch -SourceEndpoint RemoteMoveEndpoint -Name $batchName -CSVData $([System.IO.File]::ReadAllBytes(".\users.csv")) -XMLData $([System.IO.File]::ReadAllBytes(".\userMapping.xml")) -TargetDeliveryDomain "contoso.onmicrosoft.com" -AutoStart
+New-MigrationBatch -SourceEndpoint RemoteMoveEndpoint -Name $batchName -CSVData $([System.IO.File]::ReadAllBytes(".\users.csv")) -XMLData $([System.IO.File]::ReadAllBytes(".\userMapping.xml")) -TargetDeliveryDomain "contoso.mail.onmicrosoft.com" -AutoStart
 ```
 
 Important

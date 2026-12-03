@@ -23,7 +23,7 @@ f1.keywords:
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-10-20T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 5aad5fa1-e273-5717-5b2d-f2d5dba94baf
 document_version_independent_id: c5f6185f-734d-01d8-8b53-7738ff69ec91
@@ -53,12 +53,10 @@ platformId: 5cc8417b-2ac9-f816-e3cf-a41442cc99a3
 
 # Change a connector that Microsoft 365 or Office 365 is using for mail flow | Microsoft Learn
 
-To change settings for a connector, perform the following procedures:
+To change settings for a connector, follow these steps:
 
-Select the connector you want to edit and then click the **Edit** icon, as shown in the following two screenshots for New EAC and Classic EAC, respectively.
+In the Exchange admin center, go to **Mail flow** &gt; **Connectors**, and select the **Edit** icon on the connector you want to edit.
 
 ![Screenshot that shows the screen on which the connector settings can be edited.](../../exchangeonline/media/connector-editing-screen-new-eac.png)
-
-![Screenshot that shows a connector selected and the edit (pencil) icon highlighted.](../../exchangeonline/media/9654b36f-40d2-4791-ae5c-ce3afd9bb683.png)
 
 The connector wizard opens, and you can make changes to the existing connector settings. While you change the connector settings, Microsoft 365 or Office 365 continues to use the existing connector settings for mail flow. When you save changes to the connector, Microsoft 365 or Office 365 starts using the new settings.

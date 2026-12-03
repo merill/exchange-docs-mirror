@@ -13,8 +13,8 @@ feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: high
 ms.topic: how-to
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 58018196-f918-49cd-8238-56f57f38d662
 ms.reviewer: akprakash
 description: Admins can learn how to require Modern Auth or require Basic Auth for connections to Exchange Online by Outlook 2013 or later.
@@ -35,7 +35,7 @@ ms.custom:
 - Adm_O365_FullSet
 - MiniMaven
 ms.service: exchange-online
-ms.date: 2023-10-31T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: e3595c01-2eb7-a6e0-0424-12d7628fa25b
 document_version_independent_id: 2368964f-83cb-e16f-c04c-832361e18c63
@@ -63,18 +63,18 @@ platformId: 6e685ea3-34fe-09db-a354-1f4a845d600c
 
 # Enable or disable modern authentication for Outlook in Exchange Online | Microsoft Learn
 
-Modern authentication in Exchange Online enables authentication features like multifactor authentication (MFA), smart cards, certificate-based authentication (CBA), and non-Microsoft SAML identity providers. Modern authentication is based on the [Active Directory Authentication Library](/en-us/azure/active-directory/azuread-dev/active-directory-authentication-libraries) (ADAL) and OAuth 2.0.
+Modern authentication in Exchange Online enables authentication features like multifactor authentication (MFA), smart cards, certificate-based authentication (CBA), and non-Microsoft SAML identity providers. Modern authentication uses OAuth 2.0. Microsoft recommends the [Microsoft Authentication Library (MSAL)](/en-us/entra/identity-platform/msal-migration) for applications that need to acquire authentication tokens.
 
 When you enable modern authentication in Exchange Online, Windows-based Outlook clients that support modern authentication (Outlook 2013 or later) use modern authentication to connect to Exchange Online mailboxes. For more information, see [How modern authentication works for Office client apps](/en-us/office365/enterprise/modern-auth-for-office-2013-and-2016).
 
-When you disable modern authentication in Exchange Online, Windows-based Outlook clients that support modern authentication use basic authentication to connect to Exchange Online mailboxes. They don't use modern authentication.
+Disabling modern authentication prevents affected Outlook for Windows clients from using modern authentication to connect to Exchange Online. Because [Basic authentication is no longer supported](deprecation-of-basic-authentication-exchange-online), these clients might be unable to connect.
 
 **Notes**:
 
 - Since August 2017, Modern authentication is enabled by default in Exchange Online, Microsoft Teams, and SharePoint.
 - Enabling or disabling modern authentication in Exchange Online as described in this article **only** affects modern authentication connections by Windows-based Outlook clients that support modern authentication (Outlook 2013 or later).
 - Enabling or disabling modern authentication in Exchange Online as described in this article **does not** affect other email clients that support modern authentication (for example, Outlook Mobile, Outlook for Mac 2016, and Exchange ActiveSync in iOS 11 or later). These other email clients **always** use modern authentication to sign in to Exchange Online mailboxes.
-- Enabling or disabling modern authentication has no effect on IMAP or POP3 clients. However, you enabled *security defaults* in your organization, POP3 and IMAP4 are already disabled in Exchange Online. For more information, see [Security defaults in Microsoft Entra ID](/en-us/entra/fundamentals/security-defaults).
+- Enabling or disabling modern authentication has no effect on IMAP or POP3 clients. However, if you've enabled *security defaults* in your organization, POP3 and IMAP4 are already disabled in Exchange Online. For more information, see [Security defaults in Microsoft Entra ID](/en-us/entra/fundamentals/security-defaults).
 - When you enable modern authentication in Exchange Online, Windows-based Outlook clients that support modern authentication are prompted to sign in again. Further, the Basic Auth sign in dialog box and the Modern Auth dialog box look very different. See the **Outlook and Basic Auth** section of the [Basic Auth and Exchange Online](https://techcommunity.microsoft.com/t5/exchange-team-blog/basic-auth-and-exchange-online-february-2020-update/ba-p/1191282) blog post for details.
 - A user with multiple accounts configured in their Outlook profile might receive an error when they try to connect to their mailbox. For more information, see [Outlook shows "Disconnected" after you enable modern authentication in Microsoft 365](/en-us/troubleshoot/outlook/authentication/outlook-shows-disconnected-after-enabling-modern-authentication)
 
@@ -92,7 +92,11 @@ When you disable modern authentication in Exchange Online, Windows-based Outlook
         ```
 
         The previous command doesn't block or prevent Outlook 2013 or later clients from using basic authentication connections.
-    - Run the following command to prevent modern authentication connections (force the use of basic authentication connections) to Exchange Online by Outlook 2013 or later clients:
+    - To disable modern authentication for affected Outlook for Windows clients, run the following command:
+
+        Warning
+
+        Disabling modern authentication can prevent these clients from connecting because Basic authentication is no longer available.
 
         ```PowerShell
         Set-OrganizationConfig -OAuth2ClientProfileEnabled $false

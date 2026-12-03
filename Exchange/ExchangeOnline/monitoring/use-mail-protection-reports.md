@@ -25,7 +25,7 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-06-24T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 7a45470c-39ed-4c12-2ea9-bff5eef71a65
 document_version_independent_id: ca683bed-c6fc-12c1-bcf3-dda1b050d94c
@@ -65,7 +65,7 @@ For mail flow related reports, see [Mail flow reports in the new Exchange admin 
 
 ## Reports in the Microsoft Defender portal
 
-In the Microsoft Defender portal at https://security.microsoft.com, go to **Reports** &gt; **Email & collaboration** &gt; **Email & collaboration reports**. Or, to go directly to the **Email & collaboration reports** page, use https://security.microsoft.com/emailandcollabreport
+In the Microsoft Defender portal at https://security.microsoft.com, go to **Reports** &gt; **Email & collaboration** &gt; **Email & collaboration reports**. Or, to go directly to the **Email & collaboration reports** page, use https://security.microsoft.com/emailandcollabreport.
 
 You need appropriate permissions to use the Microsoft Defender portal (for example, Security Administrator). For details, see [Permissions in the Microsoft Defender portal](/en-us/defender-office-365/mdo-portal-permissions).
 

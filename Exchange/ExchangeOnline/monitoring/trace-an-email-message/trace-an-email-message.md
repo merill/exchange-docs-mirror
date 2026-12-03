@@ -25,7 +25,7 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: 1175d954-24d6-3bd7-b083-1a383ece1c5a
 document_version_independent_id: 0598b95d-18ad-7d48-8cc2-53d6e380366f
@@ -55,7 +55,7 @@ platformId: f42d6463-ced8-6efe-40ec-2560aee886ff
 
 # Trace an email message in Exchange Online | Microsoft Learn
 
-Sometimes an email message gets lost in transit, or it can take a lot longer than expected for delivery, and your users can wonder what happened. As an administrator, you can use the message trace feature to follow messages as they pass through your cloud email service. With message trace, you can determine whether a targeted email message was received, rejected, deferred, or delivered by the service. It also shows what events have occurred to the message before reaching its final status. Getting detailed information about a specific message lets you efficiently answer your user's questions, troubleshoot mail flow issues, validate policy changes, and alleviates the need to contact technical support for assistance.
+Sometimes an email message gets lost in transit, or takes longer than expected for delivery, and your users can wonder what happened. As an administrator, you can use the message trace feature to follow messages as they pass through your cloud email service. With message trace, you can determine whether a targeted email message was received, rejected, deferred, or delivered by the service. It also shows what events have occurred to the message before reaching its final status. Getting detailed information about a specific message lets you efficiently answer your user's questions, troubleshoot mail flow issues, validate policy changes, and reduces the need to contact technical support for assistance.
 
 Tip
 
@@ -63,7 +63,6 @@ For troubleshooting general issues and trends, use the **Reports** page in the M
 
 The following topics describe how to run a message trace to narrow down your search criteria, how to view message trace results, and how to view details about a specific message:
 
-- [Run a message trace in the classic EAC](run-a-message-trace-and-view-results)
 - [Message trace in the modern EAC](message-trace-modern-eac)
 
 Note
