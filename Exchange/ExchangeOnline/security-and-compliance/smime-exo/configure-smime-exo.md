@@ -13,9 +13,9 @@ feedback_system: None
 feedback_product_url: ''
 f1.keywords:
 - NOCSH
-ms.author: serdars
-author: serdars
-ms.date: 2021-05-07T00:00:00.0000000Z
+author: Srividyavaranasi
+ms.author: srvar
+ms.date: 2026-12-03T00:00:00.0000000Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
@@ -44,11 +44,11 @@ source_path: Exchange/ExchangeOnline/security-and-compliance/smime-exo/configure
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
 platformId: 9e73aa0d-a283-33e2-14dd-ea51c0c40227
 ---
 
@@ -131,7 +131,7 @@ Specifically, you need to set and configure the policy named **ExtensionInstallF
 
 To elaborate, `maafgiompdekodanheihhgilkjchcakm` is the extension id for S/MIME managed extension.
 
-To ensure that the correct S/MIME extention is fetched for update, it's important to also add below defined policy - `override_update_url = 1 (DWORD)`. This should be added under the defined path in - `ExtensionSettings\maafgiompdekodanheihhgilkjchcakm`.
+To ensure that the correct S/MIME extension is fetched for update, it's important to also add below defined policy - `override_update_url = 1 (DWORD)`. This should be added under the defined path in - `ExtensionSettings\maafgiompdekodanheihhgilkjchcakm`.
 
 For details about the policies, see the following topics:
 
@@ -144,7 +144,7 @@ The policy is a prerequisite for using S/MIME in Outlook on the web. It **does n
 
 ## Step 5: Configure email clients to use S/MIME
 
-If an email client supports S/MIME, the next consideration is access to the user's S/MIME certificate by that email client. The S/MIME certificate needs to be installed on the user's computer or device. You can distribute S/MIME certificates automatically (for example, using [Microsoft Endpoint Manager](/en-us/mem/endpoint-manager-overview)) or manually (for example, the user can export the certificate from their computer and import it on their mobile device). After the certificate is available locally, you can enable and configure S/MIME in the settings of the email client.
+If an email client supports S/MIME, the next consideration is access to the user's S/MIME certificate by that email client. The S/MIME certificate needs to be installed on the user's computer or device. You can distribute S/MIME certificates automatically (for example, using [Microsoft Intune](/en-us/intune/fundamentals/architecture)) or manually (for example, the user can export the certificate from their computer and import it on their mobile device). After the certificate is available locally, you can enable and configure S/MIME in the settings of the email client.
 
 For more information about S/MIME in email clients, see the following topics:
 

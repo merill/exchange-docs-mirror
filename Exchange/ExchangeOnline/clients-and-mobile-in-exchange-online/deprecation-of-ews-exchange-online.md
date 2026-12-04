@@ -16,8 +16,8 @@ f1.keywords:
 - NOCSH
 ms.topic: article
 ai-usage: ai-assisted
-author: chrisda
-ms.author: tmechelke
+author: Srividyavaranasi
+ms.author: srvar
 ms.service: exchange-online
 ms.reviewer: 
 ms.collection:
@@ -26,7 +26,7 @@ ms.collection:
 search.appverid: MET150
 description: Learn about deprecation of Exchange Web Services (EWS) in Exchange Online
 audience: Admin
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 1cb5eb0b-92e6-92ab-0b7e-c13c6ac7ac83
 document_version_independent_id: d01fa1c6-846a-209f-0a25-1480752456ca

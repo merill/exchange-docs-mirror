@@ -11,8 +11,8 @@ recommendations: true
 uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-author: officedocspr
-ms.author: odocspr
+author: Srividyavaranasi
+ms.author: srvar
 audience: ITPro
 f1.keywords: 
 ms.topic: article
@@ -22,7 +22,7 @@ search.appverid:
 ms.collection: 
 ms.custom: 
 description: You use plus addressing to support dynamic, disposable recipient (not sender) email addresses in your Exchange Online organization.
-ms.date: 2024-05-17T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 65dc2481-2a27-06f3-976c-90614a863d81
 document_version_independent_id: a3c4f846-0578-54ed-f2a8-c511be3605af

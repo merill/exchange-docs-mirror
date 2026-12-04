@@ -14,14 +14,14 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: Admins can learn about how S/MIME works in Exchange Online for message encryption and digitally signed messages.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.reviewer: smithre4
 audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2021-05-11T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 locale: en-us
 document_id: 146e1dad-3eff-cf6b-19aa-a859c92ac178
 document_version_independent_id: 01f13ce8-3d11-9a09-5c3c-a01d9a51f887
