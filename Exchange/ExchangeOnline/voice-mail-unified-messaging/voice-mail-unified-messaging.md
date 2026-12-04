@@ -2,7 +2,7 @@
 layout: Conceptual
 title: Voice mail in Exchange Online Unified Messaging | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/voice-mail-unified-messaging/voice-mail-unified-messaging
-Manager: Serdars
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
@@ -11,8 +11,8 @@ recommendations: true
 uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-author: officedocspr
-ms.author: odocspr
+author: Srividyavaranasi
+ms.author: srvar
 audience: ITPro
 f1.keywords: 
 ms.topic: article
@@ -24,7 +24,7 @@ ms.collection: exchange-online
 search.appverid: 
 ms.custom: 
 description: Cloud Voicemail replaces Exchange Unified Messaging (UM) in providing voice messaging functionality.
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00.0000000Z
 locale: en-us
 document_id: 64682808-e62f-b40c-7dde-c06bc99276f7
 document_version_independent_id: a1545444-4b0a-43fb-5e11-9ee051dce0b0

@@ -14,14 +14,14 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: Admins can learn how to configure the S/MIME infrastructure in Exchange Online for use with Outlook for iOS and Android.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.reviewer: smithre4
 audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2021-05-11T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00.0000000Z
 locale: en-us
 document_id: 166f2cf0-69e9-2a39-1d2b-1f647fe17dbe
 document_version_independent_id: a2fc4fc6-bcb7-d90b-1b53-0621a0258037
@@ -41,9 +41,11 @@ source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlo
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
+- https://authoring-docs-microsoft.poolparty.biz/devrel/c7ddd0ba-08b8-4055-8ab8-0da61f3dfbb3
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
+- https://authoring-docs-microsoft.poolparty.biz/devrel/5cf7e60a-ca26-4c6f-befd-5e90eae977f5
 platformId: b1398ac3-279b-cb78-6209-53de514a39d2
 ---
 
@@ -51,7 +53,7 @@ platformId: b1398ac3-279b-cb78-6209-53de514a39d2
 
 S/MIME (Secure/Multipurpose Internet Mail Extensions) is a widely accepted protocol for sending digitally signed and encrypted messages. For more information, see [S/MIME for message signing and encryption in Exchange Online](../../security-and-compliance/smime-exo/smime-exo).
 
-To use S/MIME in Outlook for iOS and Android, you need to configure specific S/MIME prerequisite in Exchange Online. After you complete those steps, you can deploy S/MIME certificates to Outlook for iOS and Android using the following methods:
+To use S/MIME in Outlook for iOS and Android, you need to configure specific S/MIME prerequisites in Exchange Online. After you complete those steps, you can deploy S/MIME certificates to Outlook for iOS and Android using the following methods:
 
 - Manual certificate delivery
 - Automated certificate delivery
@@ -102,7 +104,7 @@ In order to deliver certificates to Outlook for iOS and Android, you must comple
 
 Use the following steps to create and configure the Outlook for iOS S/MIME policy in Endpoint Manager. These settings provide automated delivery of the signing and encryption certificates.
 
-1. Sign into [Microsoft Endpoint Manager](https://endpoint.microsoft.com).
+1. Sign into [Microsoft Intune admin center](https://endpoint.microsoft.com).
 2. Select **Apps** and then select **App configuration policies**.
 3. On the **App Configuration policies** blade, choose **Add** and select **Managed devices** to start the app configuration policy creation flow.
 4. On the **Basics** section, enter a **Name**, and optional **Description** for the app configuration settings.
@@ -111,7 +113,7 @@ Use the following steps to create and configure the Outlook for iOS S/MIME polic
 
     Note
 
-    If Outlook isn't listed as an available app, then you must add it by following the instructions in [Assign apps to Android work profile devices with Intune](/en-us/mem/intune/apps/apps-add-android-for-work?form=MG0AV3) and [Add iOS store apps to Microsoft Intune](/en-us/mem/intune/apps/store-apps-ios?form=MG0AV3).
+    If Outlook isn't listed as an available app, then you must add it by following the instructions in [Add iOS store apps to Microsoft Intune](/en-us/intune/app-management/deployment/add-store-ios?form=MG0AV3).
 7. Select **Configuration settings** to add configuration settings.
 
     Select **Use configuration designer** next to **Configuration settings format** and accept or modify the default settings. For more information, see [Deploying Outlook for iOS and Android app configuration settings](outlook-for-ios-and-android-configuration-with-microsoft-intune).
@@ -146,7 +148,7 @@ Use the following steps to create and configure the Outlook for iOS S/MIME polic
 
 Use the following steps to create and configure the Outlook for iOS and Android S/MIME policy in Endpoint Manager. These settings provide automated delivery of the signing and encryption certificates.
 
-1. Sign into [Microsoft Endpoint Manager](https://endpoint.microsoft.com).
+1. Sign into [Microsoft Intune admin center](https://endpoint.microsoft.com).
 2. Create a [SCEP certificate profile](/en-us/mem/intune/protect/certificates-profile-scep) or [PKCS certificate profile](/en-us/mem/intune/protect/certificates-imported-pfx-configure#create-a-pkcs-imported-certificate-profile) and assign it to your mobile users.
 3. Select **Apps** and then select **App configuration policies**.
 4. On the **App Configuration policies** blade, choose **Add** and select **Managed devices** to start the app configuration policy creation flow.
@@ -156,7 +158,7 @@ Use the following steps to create and configure the Outlook for iOS and Android 
 
     Note
 
-    If Outlook isn't listed as an available app, then you must add it by following the instructions in [Assign apps to Android work profile devices with Intune](/en-us/mem/intune/apps/apps-add-android-for-work) and [Add iOS store apps to Microsoft Intune](/en-us/mem/intune/apps/store-apps-ios).
+    If Outlook isn't listed as an available app, then you must add it by following the instructions in [Assign apps to Android work profile devices with Intune](/en-us/intune/app-management/deployment/add-managed-google-play).
 8. Select **Configuration settings** to add configuration settings.
 
     Select **Use configuration designer** next to **Configuration settings format** and accept or modify the default settings. For more information, see [Deploying Outlook for iOS and Android app configuration settings](outlook-for-ios-and-android-configuration-with-microsoft-intune).
@@ -185,7 +187,7 @@ Users can configure Outlook to automatically sign or encrypt messages. This allo
 Outlook for iOS and Android supports accessing public user certificate keys from secure LDAP directory endpoints during recipient resolution. In order to utilize an LDAP endpoint, the following requirements must be met:
 
 - The LDAP endpoint doesn't require authentication.
-- The LDAP endpoint configuration is delivered to Outlook for iOS and ANdroid through an app configuration policy. For more information, see [S/MIME settings](outlook-for-ios-and-android-configuration-with-microsoft-intune#smime-settings).
+- The LDAP endpoint configuration is delivered to Outlook for iOS and Android through an app configuration policy. For more information, see [S/MIME settings](outlook-for-ios-and-android-configuration-with-microsoft-intune#smime-settings).
 - The LDAP endpoint configuration is supported using the following formats:
     - `ldaps://contoso.com`
     - `ldap://contoso.com`
@@ -238,6 +240,6 @@ Here's how S/MIME options appear in Outlook for Android:
 
 ![Screenshots of Outlook for Android S/MIME options.](../../exchangeonline/media/sensitive-android-smime-options.png)
 
-Outlook for iOS and Android evaluates all recipients before sending an encrypted message and confirm that a valid public certificate key exists for each recipient. The Global Address List (GAL) is checked first; if a certificate for the recipient doesn't exist in the GAL, Outlook queries the Microsoft publisher keychain in iOS or the system KeyStore in Android to locate the recipient's public certificate key. For recipients without a public certificate key (or an invalid key), Outlook prompts for their removal. The message is sent encrypted to any recipient unless the sender disables the encryption option during composition.
+Outlook for iOS and Android evaluates all recipients before sending an encrypted message and confirms that a valid public certificate key exists for each recipient. The Global Address List (GAL) is checked first; if a certificate for the recipient doesn't exist in the GAL, Outlook queries the Microsoft publisher keychain in iOS or the system KeyStore in Android to locate the recipient's public certificate key. For recipients without a public certificate key (or an invalid key), Outlook prompts for their removal. The message is sent encrypted to any recipient unless the sender disables the encryption option during composition.
 
 ![Screenshot of Outlook for iOS warning about recipient certificates.](../../exchangeonline/media/sensitive-ios-no-cert-warning.png)

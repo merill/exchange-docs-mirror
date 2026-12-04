@@ -14,8 +14,8 @@ feedback_product_url: ''
 ms.localizationpriority: medium
 description: The Microsoft Exchange Remote Connectivity Analyzer (ExRCA) helps you make sure that connectivity for your Exchange servers is set up correctly. If you're having problems, it can also help you find and fix these problems. The ExRCA website can run tests to check for Microsoft Exchange ActiveSync, Exchange Web Services, Microsoft Outlook, and internet email connectivity.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 251505e6-0907-44cd-859f-bd9402e6a397
 ms.reviewer: 
 ms.collection: exchange-online
@@ -23,7 +23,7 @@ audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00.0000000Z
 locale: en-us
 document_id: 21b5e59e-b1df-376c-22f3-fedf3a1e2fe9
 document_version_independent_id: 459dc342-6e86-2a47-3552-bfafdf968710
@@ -42,12 +42,12 @@ item_type: Content
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/remote-connectivity-analyzer-tests.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
+- https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
+- https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
 platformId: bd90101f-37a6-5d6f-cc8c-74607ea240ff
 ---
 
@@ -79,9 +79,13 @@ You can run the following tests for Exchange ActiveSync:
 
 ### Exchange Web Services connectivity tests
 
+Note
+
+Exchange Web Services (EWS) is being retired in Exchange Online. EWS functionality and related connectivity tests may be unavailable as the retirement progresses. For supported application integration scenarios, migrate to Microsoft Graph.
+
 The Exchange Web Services tests check the settings for many of the Exchange Web Services. You can run the following tests for Exchange Web Services:
 
-- **Synchronization, Notification, Availability, and Automatic Replies**: These tests walk through many basic Exchange Web Services tasks to confirm that they're working. This is useful for IT administrators who want to troubleshoot external access using Entourage EWS or other Web Services clients.
+- **Synchronization, Notification, Availability, and Automatic Replies**: These tests walk through many basic Exchange Web Services tasks to confirm that they're working. This is useful for IT administrators who want to troubleshoot external access using Exchange Web Services clients in supported environments.
 - **Service Account Access (Developers)**: This test verifies a service account's ability to access a specified mailbox, create and delete items in it, and access it via Exchange impersonation. This test is primarily used by application developers to test the ability to access mailboxes with alternate credentials.
 - **Free/Busy (only available in the Office 365 tab)**: This test verifies that an Office 365 mailbox can access the free/busy information of an on-premises mailbox, and vice versa (one direction per test run).
 
@@ -89,7 +93,7 @@ The Exchange Web Services tests check the settings for many of the Exchange Web 
 
 You can run the following tests for Outlook connectivity:
 
-- **Outlook Connectivity**: This test walks through the steps Outlook uses to connect from the internet. It tests connectivity using both the RPC over HTTP and the MAPI over HTTP protocols.
+- **Outlook Connectivity**: This test checks Outlook connectivity from the internet. Exchange Online supports MAPI over HTTP; [RPC over HTTP is no longer supported for Exchange Online](/en-us/troubleshoot/exchange/administration/rpc-over-http-end-of-support).
 
 ### Internet email tests
 

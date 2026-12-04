@@ -26,7 +26,7 @@ ms.collection:
 audience: ITPro
 ms.service: exchange-online
 ms.custom: seo-marvel-apr2020
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: 871b8dd8-981b-fb2a-f237-3add128e7c12
 document_version_independent_id: c71fa9f4-c432-4433-9125-e1b4aebbdd19
@@ -56,10 +56,10 @@ platformId: 9bf7fcf2-602a-910e-5ccf-591df2496f8f
 
 The permissions required to perform tasks to manage Microsoft Exchange Online vary depending on the procedure being performed or the cmdlet you want to run.
 
-To find out what permissions you need to perform the procedure or run the cmdlet, do the following:
+To find out what permissions you need so as to perform the procedure or run the cmdlet, do the following:
 
-1. In the table below, find the feature that is most related to the procedure you want to perform or the cmdlet you want to run.
-2. Next, look at the permissions required for the feature. You must be assigned one of those role groups, an equivalent custom role group, or an equivalent management role. You can also click on a role group to see its management roles. If a feature lists more than one role group, you only need to be assigned one of the role groups to use the feature. For more information about role groups and management roles, see [Understanding Role Based Access Control](../understanding-role-based-access-control-exchange-2013-help).
+1. In the table below, find the feature that's most related to the procedure you want to perform or the cmdlet you want to run.
+2. Next, look at the permissions required for the feature. You must be assigned one of those role groups, an equivalent custom role group, or an equivalent management role. You can also select a role group to see its management roles. If a feature lists more than one role group, you only need to be assigned one of the role groups to use the feature. For more information about role groups and management roles, see [Understanding Role Based Access Control](../understanding-role-based-access-control-exchange-2013-help).
 3. Now, run the **Get-ManagementRoleAssignment** cmdlet to look at the role groups or management roles assigned to you to see if you have the permissions that are necessary to manage the feature.
 
     Note
@@ -83,8 +83,6 @@ You can use the features in the following table to manage your Exchange Online o
 | Distribution groups | Organization Management <br> Recipient Management |
 | Domains | Organization Management |
 | Microsoft 365 or Office 365 connectors | Organization Management |
-| In-Place eDiscovery | Discovery Management <br>**Note**: By default, the Discovery Management role group doesn't have any members. No users, including admins, have the required permissions to search mailboxes. For more information, see [Assign eDiscovery permissions in Exchange](../security-and-compliance/in-place-ediscovery/assign-ediscovery-permissions). |
-| In-Place Hold | Discovery Management <br> Organization Management <br><br>**Notes**: <br><br>- To create a query-based In-Place Hold, a user requires both the Mailbox Search and Legal Hold roles to be assigned via membership in a role group that has both roles assigned. To create an In-Place Hold without using a query, which places all mailbox items on hold, you must have the Legal Hold role assigned. The Discovery Management role group is assigned both roles.<br>- The Organization Management role group is assigned the Legal Hold role. Members of the Organization Management role group can place an In-Place Hold on all items in a mailbox, but can't create a query-based In-Place Hold. |
 | Journal archiving | Organization Management <br> Recipient Management |
 | Journaling | Organization Management <br> Records Management |
 | Linked user | Organization Management <br> Recipient Management |
@@ -105,7 +103,6 @@ You can use the features in the following table to manage your Exchange Online o
 | Retention policies | Organization Management <br> Recipient Management <br><br> Records Management |
 | Role assignments | Organization Management |
 | Supervision | Organization Management |
-| Unified Messaging | Organization Management <br> Unified Messaging Management |
 | View-only administrator audit logging | Organization Management <br> Records Management |
 | View reports | Organization Management: Users have access to mailbox reports and mail protection reports. <br> View-Only Organization Management: Users have access to mailbox reports. <br><br> View-Only Recipients: Users have access to mail protection reports. <br><br> Compliance Management: Users have access to mail protection reports and data loss prevention (DLP) reports (if their subscription has DLP capabilities). |
 

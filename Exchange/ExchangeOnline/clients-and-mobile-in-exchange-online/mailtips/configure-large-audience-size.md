@@ -16,8 +16,8 @@ ms.custom:
 - has-azure-ad-ps-ref
 description: You can use Exchange Online PowerShell to configure various settings that define how you use MailTips in your organization.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 8a37911c-4339-4921-b5d3-0a5a774d4517
 ms.reviewer: 
 ms.collection:
@@ -27,7 +27,7 @@ audience: ITPro
 ms.service: exchange-online
 f1.keywords:
 - NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00.0000000Z
 locale: en-us
 document_id: b67b8c64-fa44-e6bf-98d9-ddc71cbd6042
 document_version_independent_id: fd2dfd7a-19b3-348e-0cb5-644593d01679
@@ -46,8 +46,10 @@ item_type: Content
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/mailtips/configure-large-audience-size.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
 platformId: a6425d72-691c-d7cb-c246-ccbc2a235373
 ---
 
@@ -58,9 +60,8 @@ You can use Exchange Online PowerShell to configure various settings that define
 ## What do you need to know before you begin?
 
 - Estimated time to complete: 5 minutes
-- You need to be assigned permissions before you can perform this procedure or procedures. To see what permissions you need, see the "MailTips" entry in the [Feature permissions in Exchange Online](../../permissions-exo/feature-permissions) topic.
+- You must have the required permissions before you can perform this procedure. To see what permissions you need, see the "Organization configuration" entry in the [Feature permissions in Exchange Online](../../permissions-exo/feature-permissions) topic.
 - You can only use Exchange Online PowerShell to perform this procedure.
-- For information about keyboard shortcuts that may apply to the procedures in this topic, see [Keyboard shortcuts for the Exchange admin center](../../accessibility/keyboard-shortcuts-in-admin-center).
 
 Tip
 
@@ -74,4 +75,4 @@ You use the **Set-OrganizationConfig** cmdlet to configure the large audience si
 Set-OrganizationConfig -MailTipsLargeAudienceThreshold 50
 ```
 
-For detailed syntax and parameter information, see [set-OrganizationConfig](/en-us/powershell/module/exchangepowershell/set-organizationconfig).
+For detailed syntax and parameter information, see [Set-OrganizationConfig](/en-us/powershell/module/exchangepowershell/set-organizationconfig).
