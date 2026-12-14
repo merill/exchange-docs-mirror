@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Create user mailboxes in Exchange Online | Microsoft Learn
+description: Admins can learn how to create mailboxes in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/create-user-mailboxes
+platformId: 58cd38f7-e9b6-1295-b2e0-9b66f623230b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn how to create mailboxes in Exchange Online.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Dansimp
+ms.author: dansimp
 ms.assetid: 6ed2f969-6c03-4b45-8e2d-05de787de48d
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2026-12-08T00:00:00Z
 document_id: 296cbb00-c2d3-1b29-fddd-545440f71103
 document_version_independent_id: 39910e33-72e9-e281-bf9f-c7416db8746e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/create-user-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/create-user-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/create-user-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 58cd38f7-e9b6-1295-b2e0-9b66f623230b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/create-user-mailboxes.md
 ---
 
-# Create user mailboxes in Exchange Online | Microsoft Learn
+# Create user mailboxes in Exchange Online
 
 You have to use the Microsoft 365 admin center or Exchange Online PowerShell to create an Exchange Online user mailbox. **You can't create new user mailboxes using the new Exchange admin center (EAC)**. However, after Exchange Online mailboxes are created, you can manage them using the new EAC. For more information on adding users in Microsoft 365 admin center, see [Add users and assign licenses](/en-us/microsoft-365/admin/add-users/add-users).
 
@@ -63,7 +56,7 @@ After you create a new mailbox using Exchange Online PowerShell, you have to ass
 
 - Estimated time to complete: 3 minutes.
 - You need permissions before you can perform this procedure or procedures. To see what permissions you need, see the "Recipients" entry in the [Feature permissions in Exchange Online](../permissions-exo/feature-permissions) article.
-- It's a good idea to use strong passwords that are at least eight characters long, and combine uppercase and lowercase letters, numbers, and symbols.
+- It's a good idea to use strong passwords that are at least eight characters long and combine uppercase and lowercase letters, numbers, and symbols.
 - To learn how to use Windows PowerShell to connect to Exchange Online, see [Connect to Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell).
 - For information about keyboard shortcuts that may apply to the procedures in this article, see [Keyboard shortcuts for the Exchange admin center](../accessibility/keyboard-shortcuts-in-admin-center).
 

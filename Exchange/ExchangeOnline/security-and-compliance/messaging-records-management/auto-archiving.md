@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Auto-archiving in Exchange Online | Microsoft Learn
+description: Auto-archiving in Exchange Online automatically moves oldest mailbox items to archive when usage exceeds 96% of quota.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/messaging-records-management/auto-archiving
-Manager: laurawi
+platformId: e0febc8b-7d3b-4298-8121-a77b8c6da0b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: purview-data-lifecycle-management
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
+manager: laurawi
 ms.reviewer: lusassl-msft
 ms.service: purview
 ms.topic: overview
-ms.date: 2026-06-26T00:00:00.0000000Z
-description: Auto-archiving in Exchange Online automatically moves oldest mailbox items to archive when usage exceeds 96% of quota.
-locale: en-us
+ms.date: 2026-06-26T00:00:00Z
 document_id: 960e320f-d3f1-977e-cfea-3054a97fb944
 document_version_independent_id: 1407fd7a-b79c-dc66-d109-a234d0f4e9c7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/auto-archiving.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/messaging-records-management/auto-archiving
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/auto-archiving.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: e0febc8b-7d3b-4298-8121-a77b8c6da0b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/auto-archiving.md
 ---
 
-# Auto-archiving in Exchange Online | Microsoft Learn
+# Auto-archiving in Exchange Online
 
 Auto-archiving is a new feature for Exchange Online that enters public preview in November 2025. Currently in private preview for selected customers, this feature is designed to prevent disruptions in mail flow when a user's mailbox exceeds 96% of its quota. Auto-archiving automatically moves the oldest items, excluding those items tagged with "Never Move to Archive" from the primary mailbox to the archive mailbox, keeping mailbox usage below the safe threshold of 96%.
 

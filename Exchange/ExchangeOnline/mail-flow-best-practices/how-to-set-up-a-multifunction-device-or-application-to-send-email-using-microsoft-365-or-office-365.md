@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: How to set up a multifunction device or application to send email using Microsoft 365 or Office 365 | Microsoft Learn
+description: Learn how to set up printers, scanners, LOB applications to send email using Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365
+platformId: e44dae4d-c132-7eb5-9f34-b0fb3ea2d089
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: install-set-up-deploy
 author: ArindamT
 ms.author: arindamt
 ms.reviewer: arindamt
-description: Learn how to set up printers, scanners, LOB applications to send email using Microsoft 365 or Office 365.
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -24,38 +26,29 @@ search.appverid:
 - MOE150
 - MET150
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: MiniMaven
 ms.service: exchange-online
+manager: serdars
 ms.localizationpriority: high
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-16T00:00:00Z
 document_id: f1e4e3f0-bb9c-cca0-9343-49926262caba
 document_version_independent_id: 75645bf5-f9a5-b5b9-d9e6-856e32ffc97f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: e44dae4d-c132-7eb5-9f34-b0fb3ea2d089
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365.md
 ---
 
-# How to set up a multifunction device or application to send email using Microsoft 365 or Office 365 | Microsoft Learn
+# How to set up a multifunction device or application to send email using Microsoft 365 or Office 365
 
 This article explains how you can send email from devices and business applications when all of your mailboxes are in Microsoft 365 or Office 365. These devices and applications *create* email messages, but are incapable of *sending* those messages without help, because they aren't email servers. For example:
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Convert Exchange 2003 mailboxes to mail-enabled users in Exchange Online | Microsoft Learn
+description: Convert Exchange 2003 mailboxes to mail enabled users.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes
+platformId: 207847e6-7ccc-84a5-88fb-eadad9e35fed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: how-to
 author: AshaIyengar21
 ms.author: lusassl
 ms.assetid: 5296a30b-00cb-44be-8855-ed9d14d93e17
-ms.reviewer: 
-description: Convert Exchange 2003 mailboxes to mail enabled users.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -31,39 +33,28 @@ search.appverid:
 - GEA150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2018-08-16T00:00:00Z
 document_id: c6ccb7e0-b189-1164-2ddf-1bda22806ae9
 document_version_independent_id: 202536f7-50bf-b1da-27ab-9a3f46e0f8a8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 207847e6-7ccc-84a5-88fb-eadad9e35fed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes.md
 ---
 
-# Convert Exchange 2003 mailboxes to mail-enabled users in Exchange Online | Microsoft Learn
+# Convert Exchange 2003 mailboxes to mail-enabled users in Exchange Online
 
 After you've completed a staged migration, convert the on-premises mailboxes to mail-enabled users so the on-premises users can automatically connect to their cloud mailboxes.
 

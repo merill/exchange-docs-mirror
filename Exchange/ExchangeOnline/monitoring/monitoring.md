@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Monitoring, reporting, and message tracing in Exchange Online | Microsoft Learn
+description: Exchange Online offers many different reports that can help you determine the overall status and health of your organization. There are also tools to help you troubleshoot specific events (such as a message not arriving to its intended recipients), and auditing reports to aid with compliance requirements. The following table describes the reports and troubleshooting tools that are available to Exchange Online administrators.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/monitoring
+platformId: ce33fdff-a9f2-17fd-d282-8b14049dedf6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Exchange Online offers many different reports that can help you determine the overall status and health of your organization. There are also tools to help you troubleshoot specific events (such as a message not arriving to its intended recipients), and auditing reports to aid with compliance requirements. The following table describes the reports and troubleshooting tools that are available to Exchange Online administrators.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: 87bdeeae-bd80-4a3b-95c5-62fbaf97c2e8
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 206471ee-963a-333f-6941-415a443b273c
 document_version_independent_id: c0cd8f8a-5cdd-24f3-eace-3cb0930d65b5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/monitoring.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ce33fdff-a9f2-17fd-d282-8b14049dedf6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/monitoring.md
 ---
 
-# Monitoring, reporting, and message tracing in Exchange Online | Microsoft Learn
+# Monitoring, reporting, and message tracing in Exchange Online
 
 Exchange Online offers many different reports that can help you determine the overall status and health of your organization. There are also tools to help you troubleshoot specific events (such as a message not arriving to its intended recipients), and auditing reports to aid with compliance requirements. The following table describes the reports and troubleshooting tools that are available to Exchange Online administrators.
 

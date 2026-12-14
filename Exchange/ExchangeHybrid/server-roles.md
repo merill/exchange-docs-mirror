@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Server roles in Exchange hybrid deployments | Microsoft Learn
+description: You can configure hybrid deployments based on Exchange 2013 and Exchange 2016. The roles that need to be configured to support a hybrid deployment depend on the version of Exchange you're using.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/server-roles
+platformId: 0c21ea7f-a20e-557d-bc3a-405eb5eec445
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,35 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 7a7eaf17-d2b0-4d62-90a2-45a0d2faca54
-ms.reviewer: 
-description: You can configure hybrid deployments based on Exchange 2013 and Exchange 2016. The roles that need to be configured to support a hybrid deployment depend on the version of Exchange you're using.
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2018-06-26T00:00:00Z
 document_id: f8afcb27-e11d-f444-97a9-43ce9aa5be8e
 document_version_independent_id: e56741d0-e43d-423c-9af7-405736d0691b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/server-roles.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: server-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/server-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 0c21ea7f-a20e-557d-bc3a-405eb5eec445
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/server-roles.md
 ---
 
-# Server roles in Exchange hybrid deployments | Microsoft Learn
+# Server roles in Exchange hybrid deployments
 
 You can configure hybrid deployments based on Exchange 2013 and Exchange 2016. The roles that need to be configured to support a hybrid deployment depend on the version of Exchange you're using.
 

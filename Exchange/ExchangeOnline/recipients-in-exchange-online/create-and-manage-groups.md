@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Create and manage groups in the Exchange admin center in Exchange Online | Microsoft Learn
+description: Create and manage groups in the Exchange admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/create-and-manage-groups
-Manager: Serdars
+platformId: 7c33d172-b78b-791a-34b8-87eb9ac55eca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: adbhale
 author: Benny-54
+manager: adbhale
 audience: ITPro
 ms.reviewer: akprakash
-f1.keywords: 
+f1.keywords: ''
 ms.topic: how-to
 ms.service: exchange-online
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection: 
-ms.custom: 
-description: Create and manage groups in the Exchange admin center.
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
+search.appverid: ''
+ms.collection: ''
+ms.custom: ''
+ms.date: 2026-11-30T00:00:00Z
 document_id: c4e662ce-9c12-d268-3a0d-8434895b5453
 document_version_independent_id: 6786e7cf-d2ae-efc3-d02f-6c96f5c00a9b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/create-and-manage-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/create-and-manage-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/create-and-manage-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 7c33d172-b78b-791a-34b8-87eb9ac55eca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/create-and-manage-groups.md
 ---
 
-# Create and manage groups in the Exchange admin center in Exchange Online | Microsoft Learn
+# Create and manage groups in the Exchange admin center in Exchange Online
 
 Use the Exchange admin center (EAC) to create, modify, export, or remove groups in your Exchange Online organization.
 

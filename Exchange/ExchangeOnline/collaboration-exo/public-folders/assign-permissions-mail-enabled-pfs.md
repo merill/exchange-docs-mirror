@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Assign "Send As" or "Send on Behalf" permissions for mail-enabled public folders in Exchange Online | Microsoft Learn
+description: 'Summary: How to assign "Send As" or "Send on Behalf" permissions to your Exchange Online public folders.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/assign-permissions-mail-enabled-pfs
+platformId: 18b8501e-558f-c6db-5e39-f9bd2303f1b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.topic: how-to
 author: AshaIyengar21
 ms.service: exchange-online
-description: 'Summary: How to assign "Send As" or "Send on Behalf" permissions to your Exchange Online public folders.'
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-09-09T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-12-03T00:00:00Z
 document_id: 2c3b94c4-3bbf-f63c-bb69-b1cb646179d5
 document_version_independent_id: 32778712-d072-242d-4372-190ae6f37eb7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/assign-permissions-mail-enabled-pfs.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/assign-permissions-mail-enabled-pfs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/assign-permissions-mail-enabled-pfs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 18b8501e-558f-c6db-5e39-f9bd2303f1b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/assign-permissions-mail-enabled-pfs.md
 ---
 
-# Assign "Send As" or "Send on Behalf" permissions for mail-enabled public folders in Exchange Online | Microsoft Learn
+# Assign "Send As" or "Send on Behalf" permissions for mail-enabled public folders in Exchange Online
 
 You can assign either "Send As" or "Send on Behalf" permissions for mail-enabled public folders to users in Microsoft Exchange Online.
 

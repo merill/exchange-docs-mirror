@@ -1,24 +1,26 @@
 ---
-layout: Conceptual
 title: Move mailboxes between on-premises and Exchange Online organizations in hybrid deployments | Microsoft Learn
+description: With an Exchange-based hybrid deployment, you can choose to either move on-premises Exchange mailboxes to the Exchange Online organization or move Exchange Online mailboxes to the Exchange organization. When you move mailboxes between the on-premises and Exchange Online organizations, you use migration batches to perform the remote mailbox move request. This approach allows you to move existing mailboxes instead of creating new user mailboxes and importing user information. This approach is different than migrating user mailboxes from an on-premises Exchange organization to Exchange Online as part of a complete Exchange migration to the cloud. The mailbox moves discussed in this article are part of administrative Exchange management in a longer-term coexistence relationship between on-premises Exchange and Exchange Online organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/move-mailboxes
+platformId: d4caf620-1b3b-7580-9288-96b952d1e600
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
+manager: serdars
 audience: ITPro
 ms.topic: install-set-up-deploy
-f1.keywords:
-- CSH
-ms.custom:
-- O365E_HRCMoveRequest_FL312271
+f1.keywords: CSH
+ms.custom: O365E_HRCMoveRequest_FL312271
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -27,33 +29,25 @@ ms.collection:
 - M365-email-calendar
 - M365-email-calendar
 ms.assetid: d6289f7b-f67e-48db-9570-9fd3c9547548
-ms.reviewer: 
-description: With an Exchange-based hybrid deployment, you can choose to either move on-premises Exchange mailboxes to the Exchange Online organization or move Exchange Online mailboxes to the Exchange organization. When you move mailboxes between the on-premises and Exchange Online organizations, you use migration batches to perform the remote mailbox move request. This approach allows you to move existing mailboxes instead of creating new user mailboxes and importing user information. This approach is different than migrating user mailboxes from an on-premises Exchange organization to Exchange Online as part of a complete Exchange migration to the cloud. The mailbox moves discussed in this article are part of administrative Exchange management in a longer-term coexistence relationship between on-premises Exchange and Exchange Online organizations.
-ms.date: 2024-10-03T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2024-10-03T00:00:00Z
 document_id: 35bd8438-69fb-3da3-1c75-25576fc92fd4
 document_version_independent_id: 4dd5a61d-ef30-f893-00c7-bdb9132e074d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/move-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: d4caf620-1b3b-7580-9288-96b952d1e600
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes.md
 ---
 
-# Move mailboxes between on-premises and Exchange Online organizations in hybrid deployments | Microsoft Learn
+# Move mailboxes between on-premises and Exchange Online organizations in hybrid deployments
 
 With an Exchange-based hybrid deployment, you can choose to either move on-premises Exchange mailboxes to the Exchange Online organization or move Exchange Online mailboxes to the Exchange organization. When you move mailboxes between the on-premises and Exchange Online organizations, you use migration batches to perform the remote mailbox move request. This approach allows you to move existing mailboxes instead of creating new user mailboxes and importing user information. This approach is different than migrating user mailboxes from an on-premises Exchange organization to Exchange Online as part of a complete Exchange migration to the cloud. The mailbox moves discussed in this article are part of administrative Exchange management in a longer-term coexistence relationship between on-premises Exchange and Exchange Online organizations.
 

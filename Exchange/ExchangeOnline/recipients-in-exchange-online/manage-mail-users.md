@@ -1,25 +1,25 @@
 ---
-layout: Conceptual
 title: Manage mail users in Exchange Online | Microsoft Learn
+description: Mail users are similar to mail contacts. Both have external email addresses and both contain information about people outside your Exchange or Exchange Online organization that can be displayed in the shared address book and other address lists. However, unlike a mail contact, a mail user has sign in credentials in your Exchange, Microsoft 365, or Office 365 organization and can access resources. For more information, see Recipients.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-mail-users
+platformId: d84a81bc-3e71-efbe-fa08-7d7f3d24a43e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Mail users are similar to mail contacts. Both have external email addresses and both contain information about people outside your Exchange or Exchange Online organization that can be displayed in the shared address book and other address lists. However, unlike a mail contact, a mail user has sign in credentials in your Exchange, Microsoft 365, or Office 365 organization and can access resources. For more information, see Recipients.
 ms.topic: how-to
 author: AshaIyengar21
-f1.keywords:
-- CSH
-ms.custom:
-- Microsoft.Exchange.Management.SnapIn.Esm.Recipients.NewMailUserWizardForm.NewMailUserIntroductionWizardPage
-ms.author: serdars
+f1.keywords: CSH
+ms.custom: Microsoft.Exchange.Management.SnapIn.Esm.Recipients.NewMailUserWizardForm.NewMailUserIntroductionWizardPage
+ms.author: adbhale
 ms.assetid: bb8b8804-f730-4ad7-9173-896a4965b90f
 ms.reviewer: AkshayaPrakash-PM
 ms.collection:
@@ -27,31 +27,25 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-05-22T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 3fa08719-f07a-a792-4ef3-9f9f8ae8a498
 document_version_independent_id: d649e94b-e464-a4a0-b6b9-6d8ed31c2e73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-mail-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-mail-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-mail-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: d84a81bc-3e71-efbe-fa08-7d7f3d24a43e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-mail-users.md
 ---
 
-# Manage mail users in Exchange Online | Microsoft Learn
+# Manage mail users in Exchange Online
 
 In Exchange Online organizations, mail users are similar to mail contacts. Both have external email addresses and both contain information about people outside your Exchange Online organization that can be displayed in the shared address book and other address lists. However, unlike a mail contact, a mail user has sign in credentials in your Microsoft 365 organization and can access resources. For more information about mail contacts and mail users, see [Recipients in Exchange Online](recipients-in-exchange-online).
 

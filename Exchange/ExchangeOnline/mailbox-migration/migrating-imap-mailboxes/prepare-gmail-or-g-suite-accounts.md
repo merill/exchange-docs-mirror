@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Prepare your Gmail or Google Workspace account for connecting to Outlook and Microsoft 365 or Office 365 | Microsoft Learn
+description: Before you connect to your Gmail account from Outlook on the web, or add a Gmail account to Outlook, you need to prepare your Gmail account. You need to turn on 2-step verification for Gmail and then create an app password that Microsoft 365 or Office 365 uses with your Gmail address to make the connection.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/prepare-gmail-or-g-suite-accounts
+platformId: c29630e3-24eb-1e1b-05ca-e3fc157fcbec
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: b650957d-4446-425a-ab78-01b89cbead93
-ms.reviewer: 
-description: Before you connect to your Gmail account from Outlook on the web, or add a Gmail account to Outlook, you need to prepare your Gmail account. You need to turn on 2-step verification for Gmail and then create an app password that Microsoft 365 or Office 365 uses with your Gmail address to make the connection.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -34,43 +36,32 @@ search.appverid:
 - ZOL160
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365_Setup
 - O365P_MigrationsIMAPGmailAppPass
 - O365M_MigrationsIMAPGmailAppPass
 - O365E_MigrationsIMAPGmailAppPass
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: e62f5860-4f99-6794-f8d6-2207b7f19979
 document_version_independent_id: c28b87f8-1984-6522-021f-bae92e46d08c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/prepare-gmail-or-g-suite-accounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrating-imap-mailboxes/prepare-gmail-or-g-suite-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/prepare-gmail-or-g-suite-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: c29630e3-24eb-1e1b-05ca-e3fc157fcbec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/prepare-gmail-or-g-suite-accounts.md
 ---
 
-# Prepare your Gmail or Google Workspace account for connecting to Outlook and Microsoft 365 or Office 365 | Microsoft Learn
+# Prepare your Gmail or Google Workspace account for connecting to Outlook and Microsoft 365 or Office 365
 
 Important
 

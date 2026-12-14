@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Manage resource mailboxes in Exchange Online | Microsoft Learn
+description: Learn how to create and modify resource mailboxes (room mailboxes and equipment mailboxes) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-resource-mailboxes
+platformId: 779d840e-ca21-df06-e1d5-4dd69d7a705a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to create and modify resource mailboxes (room mailboxes and equipment mailboxes) in Exchange Online.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: f70752ad-fce0-4e14-8428-fc5ac63f6c54
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2025-02-07T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: aaf2b324-b835-5deb-346a-f1364a20becd
 document_version_independent_id: 6e1a47a4-70f7-c8ca-4f1a-190d230b4707
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-resource-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-resource-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-resource-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 779d840e-ca21-df06-e1d5-4dd69d7a705a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-resource-mailboxes.md
 ---
 
-# Manage resource mailboxes in Exchange Online | Microsoft Learn
+# Manage resource mailboxes in Exchange Online
 
 Resource mailboxes are special mailboxes that users can include in meeting requests to easily reserve resources. Two types of resources mailboxes are available:
 

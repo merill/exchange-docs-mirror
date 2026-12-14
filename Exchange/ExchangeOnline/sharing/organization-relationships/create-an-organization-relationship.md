@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Create an organization relationship in Exchange Online | Microsoft Learn
+description: Set up an organization relationship to share calendar information with an external business partner. Microsoft 365 and Office 365 admins can set up an organization relationship with another Microsoft 365 or Office 365 organization or with an Exchange on-premises organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/organization-relationships/create-an-organization-relationship
-Manager: dansimp
+platformId: 6c8a2bdb-46a3-1910-1d85-d8f1a64c8b3b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: outlook-services
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Set up an organization relationship to share calendar information with an external business partner. Microsoft 365 and Office 365 admins can set up an organization relationship with another Microsoft 365 or Office 365 organization or with an Exchange on-premises organization.
 ms.topic: how-to
 author: alexcotsalas
 ms.author: alexcotsalas
 ms.assetid: 8b9a1782-f6be-46bc-bec9-49633be0dc1f
 ms.reviewer: AkshayaPrakash-PM
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-02-28T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2024-02-28T00:00:00Z
 document_id: e64e56f9-fbf4-f072-637b-5fa8e827a399
 document_version_independent_id: 32a37550-af95-a0ce-2941-ff9ce7ba9150
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/organization-relationships/create-an-organization-relationship.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/organization-relationships/create-an-organization-relationship
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/organization-relationships/create-an-organization-relationship.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 6c8a2bdb-46a3-1910-1d85-d8f1a64c8b3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/organization-relationships/create-an-organization-relationship.md
 ---
 
-# Create an organization relationship in Exchange Online | Microsoft Learn
+# Create an organization relationship in Exchange Online
 
 Set up an organization relationship to share calendar information with an external business partner. Microsoft 365 and Office 365 admins can set up an organization relationship with another Microsoft 365 or Office 365 organization or with an Exchange on-premises organization.
 

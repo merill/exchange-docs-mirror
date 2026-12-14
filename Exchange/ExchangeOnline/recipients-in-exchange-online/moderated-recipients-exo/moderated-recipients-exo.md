@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Manage message approval in Exchange Online | Microsoft Learn
+description: Learn about message approval in Exchange Online
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/moderated-recipients-exo/moderated-recipients-exo
+platformId: f03d50ac-8263-3dbe-39c1-69f18ec057b2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about message approval in Exchange Online
 ms.topic: overview
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: 43a89f71-8002-4cb0-b3c8-1c2b2597f227
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2021-05-05T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: f9389be9-edde-da61-e370-7939c1d7cf4f
 document_version_independent_id: 98df220c-0e27-9498-7cee-86d8ef0f91e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/moderated-recipients-exo/moderated-recipients-exo.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/moderated-recipients-exo/moderated-recipients-exo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/moderated-recipients-exo/moderated-recipients-exo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: f03d50ac-8263-3dbe-39c1-69f18ec057b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/moderated-recipients-exo/moderated-recipients-exo.md
 ---
 
-# Manage message approval in Exchange Online | Microsoft Learn
+# Manage message approval in Exchange Online
 
 Sometimes it makes sense to have a second set of eyes on a message before the message is delivered. As an Exchange Online admin, you can set this up. Requiring approval before a message is delivered is called *moderation*, and the approver of the message is called the *moderator*.
 

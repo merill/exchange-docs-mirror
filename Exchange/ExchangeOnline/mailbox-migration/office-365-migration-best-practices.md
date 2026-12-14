@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Microsoft 365 and Office 365 migration performance and best practices | Microsoft Learn
+description: There are many paths to migrate data from an on-premises email organization to Microsoft 365 or Office 365. When planning a migration to Microsoft 365 or Office 365, a common question is about how to improve the performance of data migration and optimize migration velocity.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/office-365-migration-best-practices
+platformId: db5ce835-478e-3042-815c-294640c8757e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: best-practice
 author: AshaIyengar21
-ms.author: serdars
-ms.reviewer: 
-description: There are many paths to migrate data from an on-premises email organization to Microsoft 365 or Office 365. When planning a migration to Microsoft 365 or Office 365, a common question is about how to improve the performance of data migration and optimize migration velocity.
+ms.author: mchollinger
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -26,37 +28,28 @@ search.appverid:
 - MED150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 77c518bc-12b9-6ee8-362d-70ac54983dd6
 document_version_independent_id: 102cd602-f1a6-acf9-a9b8-f47f57de3708
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/office-365-migration-best-practices.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/office-365-migration-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/office-365-migration-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: db5ce835-478e-3042-815c-294640c8757e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/office-365-migration-best-practices.md
 ---
 
-# Microsoft 365 and Office 365 migration performance and best practices | Microsoft Learn
+# Microsoft 365 and Office 365 migration performance and best practices
 
 There are many paths to migrate email data for an organization hosted on-premises to Microsoft 365 or Office 365. When planning a migration to Microsoft 365 or Office 365, a clear understanding of data migration process and velocity helps the admins to plan better.
 

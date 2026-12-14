@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Archive, Client, and Compliance & Security feature details | Microsoft Learn
+description: Learn about the archive features available in Microsoft Exchange Online Archiving.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/archive-client-and-compliance-&-security-feature-details
-Manager: gailw
+platformId: a29d8daa-c729-6c3c-c6fe-c58df31c0ba6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: office365servicedesc
 author: pamelaar
+manager: gailw
 audience: ITPro
 ms.topic: reference
 ms.service: o365-administration
@@ -21,32 +25,24 @@ ms.custom:
 - Adm_ServiceDesc
 - Adm_ServiceDesc_top
 ms.assetid: 38abfbd2-5aaa-444a-a431-5e71c566f3e4
-description: Learn about the archive features available in Microsoft Exchange Online Archiving.
-ms.date: 2022-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-10-27T00:00:00Z
 document_id: 9e59fb3d-02c2-04f0-0df6-b5c951c636a0
 document_version_independent_id: 9b1b37ac-475e-0822-a635-1da99a5a3dc3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/archive-client-and-compliance-&-security-feature-details.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/archive-client-and-compliance-&-security-feature-details
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/archive-client-and-compliance-&-security-feature-details.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: a29d8daa-c729-6c3c-c6fe-c58df31c0ba6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/archive-client-and-compliance-&-security-feature-details.md
 ---
+
+# Archive, Client, and Compliance & Security feature details
 
 # [Archive features](#tab/Archive-features)
 The following sections describe the archive features of Microsoft Exchange Online Archiving.

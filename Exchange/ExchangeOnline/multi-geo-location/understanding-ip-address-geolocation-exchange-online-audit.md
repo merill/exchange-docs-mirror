@@ -1,46 +1,42 @@
 ---
-layout: Conceptual
 title: Understand IP address geolocation in Exchange Online audit logs | Microsoft Learn
+description: Learn why private backend IP addresses in Exchange Online audit records can map to unexpected public geolocations and how Microsoft validates server region.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit
-Manager: jeffmeal
+platformId: c005ba26-9f29-ecad-9835-6d6bd78b4ce4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn why private backend IP addresses in Exchange Online audit records can map to unexpected public geolocations and how Microsoft validates server region.
 author: obulabsup
 ms.author: obulab
+manager: jeffmeal
 ms.service: exchange-online
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f7c64f12-95ca-74c7-c9f2-9de9b3e00a25
 document_version_independent_id: 219f7d6b-64fb-c301-d7af-af332d97dfd1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: c005ba26-9f29-ecad-9835-6d6bd78b4ce4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit.md
 ---
 
-# Understand IP address geolocation in Exchange Online audit logs | Microsoft Learn
+# Understand IP address geolocation in Exchange Online audit logs
 
 Exchange Online audit records may include a Microsoft-managed backend server’s private IP address. Microsoft treats these addresses as private and doesn't advertise them globally or register them for geolocation. So public IP geolocation services may report a location that differs from the server’s physical location.
 

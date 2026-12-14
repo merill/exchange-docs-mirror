@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Exchange admin center in Exchange Online | Microsoft Learn
+description: You use the Exchange admin center to manage email settings for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-admin-center
+platformId: 0c8266be-618d-6d4e-925e-250463d063b8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: You use the Exchange admin center to manage email settings for your organization.
 ms.topic: overview
 author: AshaIyengar21
 ms.author: srvar
 ms.assetid: ace44f6b-4084-4f9c-89b3-e0317962472b
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 - essentials-manage
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-07-08T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-07-08T00:00:00Z
 document_id: 976461b6-15d0-f117-db02-8bee894e8ab4
 document_version_independent_id: 267d58b0-005e-4876-caf7-8fbcbc89101e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/exchange-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/exchange-admin-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 0c8266be-618d-6d4e-925e-250463d063b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/exchange-admin-center.md
 ---
 
-# Exchange admin center in Exchange Online | Microsoft Learn
+# Exchange admin center in Exchange Online
 
 The Exchange admin center (EAC) is a modern, web-based management console for managing Exchange Online. The design of the EAC in Exchange Online aligns with the overall Microsoft 365 admin experience. The EAC replaces the Exchange Control Panel (ECP) that was formerly used.
 

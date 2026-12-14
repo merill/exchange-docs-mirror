@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Configure mail flow using connectors in Exchange Online | Microsoft Learn
+description: Learn how to use connectors to control mail flow with Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow
+platformId: a23fa023-c3a0-b212-1fe2-41d95906e2ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to use connectors to control mail flow with Exchange Online.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: 854b5a50-4462-4836-a092-37e208d29624
-ms.reviewer: 
-f1.keywords:
-- CSH
-ms.custom:
-- ms.exch.eac.ConnectorSelection
+ms.reviewer: ''
+f1.keywords: CSH
+ms.custom: ms.exch.eac.ConnectorSelection
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-08-27T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 5cc74a5d-5f48-0d14-d80b-d654dd33c934
 document_version_independent_id: 2eb3f77f-f4e2-03c9-9bb2-e108aadce39f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a23fa023-c3a0-b212-1fe2-41d95906e2ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow.md
 ---
 
-# Configure mail flow using connectors in Exchange Online | Microsoft Learn
+# Configure mail flow using connectors in Exchange Online
 
 Connectors are a collection of instructions that customize the way your email flows to and from your Microsoft 365 or Office 365 organization. Actually, most Microsoft 365 and Office 365 organizations don't need connectors for regular mail flow. This article describes the mail flow scenarios that require connectors.
 

@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Migrate mail from Google Workspace to Microsoft 365 (automated method) | Microsoft Learn
+description: Learn how to migrate your mail from Google Workspace to Microsoft 365 using the automated method.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrate-google-mail-automated-method
+platformId: d45c41ce-84cd-2e51-04dc-97fc58f27a8b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 author: MachelleTranMSFT
 ms.author: dansimp
+manager: serdars
 audience: admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to migrate your mail from Google Workspace to Microsoft 365 using the automated method.
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-09-25T00:00:00Z
 document_id: 9b0dc2f2-2858-42b0-bca7-2c5f10347013
 document_version_independent_id: c7a7a259-6b77-c986-2ce2-cb81637037ee
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-automated-method.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrate-google-mail-automated-method
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-automated-method.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d45c41ce-84cd-2e51-04dc-97fc58f27a8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-automated-method.md
 ---
 
-# Migrate mail from Google Workspace to Microsoft 365 (automated method) | Microsoft Learn
+# Migrate mail from Google Workspace to Microsoft 365 (automated method)
 
 The Batch Migration Tool can perform different types of migrations like IMAP, staged migration or cutover migration. For this scenario, we focus on the Google Workspace migration type.
 

@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Use a screen reader to export and review audit logs in the Classic Exchange admin center in Exchange Online | Microsoft Learn
+description: Admins can learn how to use a screen reader to review and export the mailbox audit logs in the Classic Exchange admin center (Classic EAC) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/accessibility/use-screen-reader-to-export-and-review-audit-logs-in-exchange-admin-center
+platformId: 4b285ca6-aaf6-a308-f149-5509e49e7cbb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: 14828015-1e64-42eb-9814-2a8bc5b80bef
-ms.reviewer: 
-description: Admins can learn how to use a screen reader to review and export the mailbox audit logs in the Classic Exchange admin center (Classic EAC) in Exchange Online.
+ms.reviewer: ''
+manager: serdars
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: A11y_UseSR
 ms.service: exchange-online
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-26T00:00:00Z
 document_id: 13cbc699-f7ff-f8d1-3122-9a888aa10ddd
 document_version_independent_id: 1600223e-b5b6-de02-f0c8-7469af854fda
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-export-and-review-audit-logs-in-exchange-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility/use-screen-reader-to-export-and-review-audit-logs-in-exchange-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/accessibility/use-screen-reader-to-export-and-review-audit-logs-in-exchange-admin-center.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 4b285ca6-aaf6-a308-f149-5509e49e7cbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-export-and-review-audit-logs-in-exchange-admin-center.md
 ---
 
-# Use a screen reader to export and review audit logs in the Classic Exchange admin center in Exchange Online | Microsoft Learn
+# Use a screen reader to export and review audit logs in the Classic Exchange admin center in Exchange Online
 
 You can export and review mailbox audit logs by using your screen reader in the Classic Exchange admin center (Classic EAC) in Exchange Online. When enabled, Exchange mailbox auditing logs information in the mailbox audit log whenever a user other than the owner accesses the mailbox. Each log entry includes information about who accessed the mailbox and the actions performed.
 

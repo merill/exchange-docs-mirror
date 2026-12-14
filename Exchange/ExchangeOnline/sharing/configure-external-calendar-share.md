@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Configure external calendar sharing in Exchange Online | Microsoft Learn
+description: Learn how to choose Cross-Tenant Access Policy or federation-based configuration and troubleshoot calendar sharing between Exchange organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/configure-external-calendar-share
-Manager: dcscontentpm
+platformId: 1f9d647f-195a-3218-45dd-d46510f0e082
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: sharing
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to choose Cross-Tenant Access Policy or federation-based configuration and troubleshoot calendar sharing between Exchange organizations.
 author: Cloud-Writer
 ms.author: meerak
+manager: dcscontentpm
 audience: ITPro
 ms.reviewer: shanefe
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2026-10-27T00:00:00.0000000Z
+ms.date: 2026-10-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b92cac02-dd0e-0e37-fbdc-4f064711d468
 document_version_independent_id: 2cb675d0-b2bd-1a59-2aa7-2aa924575bf6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/configure-external-calendar-share.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/configure-external-calendar-share
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/configure-external-calendar-share.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1f9d647f-195a-3218-45dd-d46510f0e082
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/configure-external-calendar-share.md
 ---
 
-# Configure external calendar sharing in Exchange Online | Microsoft Learn
+# Configure external calendar sharing in Exchange Online
 
 External calendar sharing lets users share calendar information between separate Exchange organizations. The organization that owns the calendar controls the permitted access and level of detail. The required configuration depends on where the mailboxes are hosted and whether Microsoft 365 Cross-Tenant Access Policy (XTAP) is available.
 

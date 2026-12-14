@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Use mail flow rules to block messages with executable attachments in Exchange Online | Microsoft Learn
+description: Admins can learn how to create mail flow rules (transport rules) to block messages that contain executable attachments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/use-rules-to-block-executable-attachments
+platformId: e2cd0994-74d0-3441-6378-6d4ce87b5889
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
-ms.date: 2026-03-11T00:00:00.0000000Z
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: c4fb4a86-b772-49d0-8773-e8ee897e175d
-ms.custom:
-- seo-marvel-apr2020
-description: Admins can learn how to create mail flow rules (transport rules) to block messages that contain executable attachments.
+ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: cdb0f87f-103c-e6ea-1ffb-ee929902010e
 document_version_independent_id: 63b1ee98-a4a6-1485-1ebf-1978ad398f77
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-block-executable-attachments.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/use-rules-to-block-executable-attachments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-block-executable-attachments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: e2cd0994-74d0-3441-6378-6d4ce87b5889
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-block-executable-attachments.md
 ---
 
-# Use mail flow rules to block messages with executable attachments in Exchange Online | Microsoft Learn
+# Use mail flow rules to block messages with executable attachments in Exchange Online
 
 In cloud-based organizations, anti-malware policies block messages with harmful attachments (including executable attachments). For more information, see [Anti-malware protection](/en-us/defender-office-365/anti-malware-protection-about).
 

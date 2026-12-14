@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Change the default offline address book in Exchange Online | Microsoft Learn
+description: Admins can learn how to specify the default offline address book (OAB) in Exchange Online
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/offline-address-books/change-default-offline-address-book
+platformId: f6c9ac5c-6ab1-0fc9-4945-6b9fb0765c96
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn how to specify the default offline address book (OAB) in Exchange Online
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: martri
 ms.assetid: 61abf78e-2543-4431-acc8-839e3c7a4548
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: c8785a1b-2d72-5801-8dab-fcb0d377411b
 document_version_independent_id: 6e61a23b-e6f5-1cf3-09a3-f4f23c2e71e7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/offline-address-books/change-default-offline-address-book.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/offline-address-books/change-default-offline-address-book
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/offline-address-books/change-default-offline-address-book.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f6c9ac5c-6ab1-0fc9-4945-6b9fb0765c96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/offline-address-books/change-default-offline-address-book.md
 ---
 
-# Change the default offline address book in Exchange Online | Microsoft Learn
+# Change the default offline address book in Exchange Online
 
 By default, the automatically-created OAB named Default Offline Address Book is the default OAB. You can set any OAB in your Exchange Online organization as the default OAB. The default OAB is used by:
 

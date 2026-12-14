@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: Get started | Microsoft Learn
+description: Learn how to make successful calls in the Exchange Online Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/admin-api-get-started
-Manager: bagol
+platformId: 1b8263c6-3a9a-2a23-32ff-2936f6bb82e0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: chrisda
 ms.author: chrisda
+manager: bagol
 ms.reviewer: vivepai
-description: Learn how to make successful calls in the Exchange Online Admin API.
-ms.collection:
-- exchange-online
-search.appverid: 
+ms.collection: exchange-online
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-25T00:00:00Z
 document_id: 370e4528-47c6-6af6-5b35-6931edbcd6fd
 document_version_independent_id: fbb1b81a-20b0-f958-ef12-2dbf0954d64a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-get-started.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/admin-api-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/admin-api-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1b8263c6-3a9a-2a23-32ff-2936f6bb82e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-get-started.md
 ---
 
-# Get started | Microsoft Learn
+# Get started
 
 Note
 

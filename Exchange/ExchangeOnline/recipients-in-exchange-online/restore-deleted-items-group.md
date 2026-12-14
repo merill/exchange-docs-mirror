@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Restore deleted email conversations from Microsoft 365 Groups | Microsoft Learn
+description: Learn how to restore deleted items from Microsoft Group.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/restore-deleted-items-group
-Manager: Serdars
+platformId: 40e61732-2edb-b7b9-f631-aa1f7fbb5070
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: odocspr
 author: Benny-54
+manager: Serdars
 audience: ITPro
-f1.keywords: 
+f1.keywords: ''
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection: 
-ms.custom: 
-description: Learn how to restore deleted items from Microsoft Group.
-ms.date: 2023-05-14T00:00:00.0000000Z
-locale: en-us
+search.appverid: ''
+ms.collection: ''
+ms.custom: ''
+ms.date: 2023-05-14T00:00:00Z
 document_id: 54e82104-829f-d66b-2833-0c106875f752
 document_version_independent_id: c5464236-1a57-9641-3592-7c8f27c6bb3a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/restore-deleted-items-group.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/restore-deleted-items-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/restore-deleted-items-group.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 40e61732-2edb-b7b9-f631-aa1f7fbb5070
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/restore-deleted-items-group.md
 ---
 
-# Restore deleted email conversations from Microsoft 365 Groups | Microsoft Learn
+# Restore deleted email conversations from Microsoft 365 Groups
 
 If you have accidentally deleted any email conversations from Microsoft 365 Group and are looking for a way to restore the email conversation, you can restore them using one of the following options:
 

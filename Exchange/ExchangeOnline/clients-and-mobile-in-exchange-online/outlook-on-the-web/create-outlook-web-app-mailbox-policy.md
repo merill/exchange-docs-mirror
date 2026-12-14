@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Create a mailbox policy in Exchange Online for Outlook on the web and the new Outlook for Windows | Microsoft Learn
+description: You can create an Outlook on the web mailbox policy to apply a common set of policy settings. Outlook on the web mailbox policies is useful for applying and standardizing settings, for example, attachment settings, for specific groups of users.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/outlook-on-the-web/create-outlook-web-app-mailbox-policy
+platformId: e2d705ca-d778-c2a5-edc9-34b0acc38ef3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: outlook-services
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: You can create an Outlook on the web mailbox policy to apply a common set of policy settings. Outlook on the web mailbox policies is useful for applying and standardizing settings, for example, attachment settings, for specific groups of users.
 ms.topic: how-to
 author: officedocspr
 ms.author: odocspr
@@ -22,35 +24,26 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2023-11-17T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2023-11-17T00:00:00Z
 document_id: 458f1476-ddd9-d2cc-885c-256c50d7207c
 document_version_independent_id: c816274c-2300-993b-1e01-ed85989c1ab7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/create-outlook-web-app-mailbox-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/outlook-on-the-web/create-outlook-web-app-mailbox-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/create-outlook-web-app-mailbox-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e2d705ca-d778-c2a5-edc9-34b0acc38ef3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/create-outlook-web-app-mailbox-policy.md
 ---
 
-# Create a mailbox policy in Exchange Online for Outlook on the web and the new Outlook for Windows | Microsoft Learn
+# Create a mailbox policy in Exchange Online for Outlook on the web and the new Outlook for Windows
 
 You can create mailbox policies to apply settings to users in Outlook on the web (formerly known as Outlook Web App) and the new Outlook for Windows. Outlook on the web mailbox policies are useful for applying and standardizing settings, for example, attachment settings, for specific groups of users.
 

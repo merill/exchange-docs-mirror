@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Add an SSL certificate to Exchange 2010 for migration to Exchange Online | Microsoft Learn
+description: Steps to add an SSL certificate to Exchange 2010.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/add-an-ssl-certificate-to-exchange-2010
+platformId: 612cf3c2-2cd6-174d-99dd-4f30e92366fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 8c1b16e6-475d-406d-a80c-1956fa781789
-ms.reviewer: 
-description: Steps to add an SSL certificate to Exchange 2010.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,39 +30,28 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 34f87d50-019e-e0f0-1777-e21e09e4e18f
 document_version_independent_id: 42f1ed49-5c28-7b59-4e76-b1ff8aa85e9a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2010.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/add-an-ssl-certificate-to-exchange-2010
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2010.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 612cf3c2-2cd6-174d-99dd-4f30e92366fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2010.md
 ---
 
-# Add an SSL certificate to Exchange 2010 for migration to Exchange Online | Microsoft Learn
+# Add an SSL certificate to Exchange 2010 for migration to Exchange Online
 
 Some services, such as Outlook Anywhere, Cutover migration to Microsoft 365 or Office 365, and Exchange ActiveSync, require certificates to be configured on your Exchange 2010 server. This article shows you how to configure an SSL certificate from a third-party certificate authority (CA).
 

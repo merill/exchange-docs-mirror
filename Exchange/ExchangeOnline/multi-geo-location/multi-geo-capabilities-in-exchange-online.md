@@ -1,49 +1,45 @@
 ---
-layout: Conceptual
 title: Exchange Multi-Geo | Microsoft Learn
+description: Learn about multi-geo capabilities in Exchange Online, such as feature limitations and mailbox placement.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/multi-geo-location/multi-geo-capabilities-in-exchange-online
-Manager: deniseb
+platformId: 58a5e959-bdda-411a-2d81-92bfde962605
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: multi-tenant
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.reviewer: adwood
-ms.date: 2023-06-20T00:00:00.0000000Z
+ms.date: 2023-06-20T00:00:00Z
 ms.author: chrisda
 author: chrisda
+manager: deniseb
 ms.topic: article
 ms.service: microsoft-365-enterprise
 ms.custom: seo-marvel-apr2020
 ms.localizationpriority: medium
-description: Learn about multi-geo capabilities in Exchange Online, such as feature limitations and mailbox placement.
-locale: en-us
 document_id: 673f2593-e857-d763-b788-d0600589dfb1
 document_version_independent_id: ead37ead-80fc-3242-d70c-b77a5331e260
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/multi-geo-location/multi-geo-capabilities-in-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: multi-geo-location/multi-geo-capabilities-in-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/multi-geo-location/multi-geo-capabilities-in-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 58a5e959-bdda-411a-2d81-92bfde962605
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/multi-geo-location/multi-geo-capabilities-in-exchange-online.md
 ---
 
-# Exchange Multi-Geo | Microsoft Learn
+# Exchange Multi-Geo
 
 In a multi-geo environment, you can select the location of Exchange Online mailbox content (data at rest) on a per-user basis.
 

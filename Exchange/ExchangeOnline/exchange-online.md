@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Exchange Online | Microsoft Learn
+description: Exchange Online is part of the Microsoft 365 and Office 365 suite of products.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-online
+platformId: 813873ec-e336-95e7-5e1c-dda64b3ee121
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: overview
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: d0f509be-ee4b-46a2-9dc6-3bc3512a0a2d
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 - essentials-navigation
 - essentials-overview
 ms.custom: intro-overview
-description: Exchange Online is part of the Microsoft 365 and Office 365 suite of products.
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-05-06T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 59effb60-c4d8-2672-e228-908a412ce802
 document_version_independent_id: 99be4c5a-e1a6-db61-1e7f-ebb9c08066b3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 813873ec-e336-95e7-5e1c-dda64b3ee121
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/exchange-online.md
 ---
 
-# Exchange Online | Microsoft Learn
+# Exchange Online
 
 Microsoft Exchange Online is a cloud based messaging platform that delivers email, calendar, contacts, and tasks. Users connect to Exchange Online using apps like Outlook, Outlook on the web, or Outlook mobile app to access email and collaboration functionality, including shared mailboxes, shared calendars and global address lists.
 

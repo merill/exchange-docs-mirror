@@ -1,61 +1,51 @@
 ---
-layout: Conceptual
 title: Use Directory-Based Edge Blocking to reject messages sent to invalid recipients in Exchange Online | Microsoft Learn
+description: Admins can learn how to configure Directory-Based Edge Blocking (DBDB) to reject messages sent to invalid recipients in Microsoft 365 during a migration.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-directory-based-edge-blocking
+platformId: 0792ba99-17e9-be66-cfb5-3b0d83cbe8ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-ms.author: serdars
+ms.custom: has-azure-ad-ps-ref
+ms.author: ericacho
+manager: serdars
 ms.topic: how-to
 author: AshaIyengar21
 ms.service: exchange-online
 ms.assetid: ca7b7416-92ed-40ad-abdb-695be46ea2e4
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-description: Admins can learn how to configure Directory-Based Edge Blocking (DBDB) to reject messages sent to invalid recipients in Microsoft 365 during a migration.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
-ms.date: 2024-06-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: eeb394c8-1004-a253-7806-71fdc9406478
 document_version_independent_id: 1f4e3200-3025-5def-851e-3d56f815c2ff
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-directory-based-edge-blocking.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/use-directory-based-edge-blocking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/use-directory-based-edge-blocking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 0792ba99-17e9-be66-cfb5-3b0d83cbe8ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-directory-based-edge-blocking.md
 ---
 
-# Use Directory-Based Edge Blocking to reject messages sent to invalid recipients in Exchange Online | Microsoft Learn
+# Use Directory-Based Edge Blocking to reject messages sent to invalid recipients in Exchange Online
 
 Directory-Based Edge Blocking (DBEB) lets you reject messages for invalid recipients at the service network perimeter in Microsoft 365.
 

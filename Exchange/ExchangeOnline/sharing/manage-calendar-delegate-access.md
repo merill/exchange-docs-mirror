@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: Manage calendar sharing and delegate access with Microsoft Graph | Microsoft Learn
+description: Learn how to use Microsoft Graph to manage calendar permissions, access shared calendars, create events, and troubleshoot common API responses.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/manage-calendar-delegate-access
-Manager: dcscontentpm
+platformId: 2485e91d-9389-e2c5-9223-b602fe4b0805
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: sharing
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to use Microsoft Graph to manage calendar permissions, access shared calendars, create events, and troubleshoot common API responses.
 author: Cloud-Writer
 ms.author: meerak
+manager: dcscontentpm
 audience: ITPro
 ms.reviewer: shanefe
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-27T00:00:00Z
 document_id: 58633a5a-17f0-1158-c5e6-4458fbb8afd4
 document_version_independent_id: d942930e-3e7e-7ce4-c1ec-69d0cb79d91a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/manage-calendar-delegate-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/manage-calendar-delegate-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/manage-calendar-delegate-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 2485e91d-9389-e2c5-9223-b602fe4b0805
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/manage-calendar-delegate-access.md
 ---
 
-# Manage calendar sharing and delegate access with Microsoft Graph | Microsoft Learn
+# Manage calendar sharing and delegate access with Microsoft Graph
 
 Microsoft Graph can read and manage shared or delegated Outlook calendars. Use the Microsoft Graph v1.0 endpoints for new integrations.
 

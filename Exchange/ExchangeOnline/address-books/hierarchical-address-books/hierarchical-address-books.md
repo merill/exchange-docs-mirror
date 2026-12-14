@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Hierarchical address books in Exchange Online | Microsoft Learn
+description: Admins can learn about hierarchical address books that reflect the organization hierarchy in the address book in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/hierarchical-address-books/hierarchical-address-books
+platformId: 1cf24575-6d23-06b3-5c17-296ce7f094f8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about hierarchical address books that reflect the organization hierarchy in the address book in Exchange Online.
 ms.topic: overview
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: a1d277a0-5437-40af-aade-e4730a0d1308
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-27T00:00:00Z
 document_id: 6f1c6ced-4d52-df69-b492-8a6a47e793ec
 document_version_independent_id: acb719f5-1828-d101-bf8f-af6f7fc03758
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/hierarchical-address-books/hierarchical-address-books.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/hierarchical-address-books/hierarchical-address-books
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/hierarchical-address-books/hierarchical-address-books.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-platformId: 1cf24575-6d23-06b3-5c17-296ce7f094f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/hierarchical-address-books/hierarchical-address-books.md
 ---
 
-# Hierarchical address books in Exchange Online | Microsoft Learn
+# Hierarchical address books in Exchange Online
 
 The hierarchical address book (HAB) allows users to look for recipients in their address book using an organizational hierarchy. Normally, users are limited to the default global address list (GAL) and its recipient properties and the structure of the GAL often doesn't reflect the management or seniority relationships of recipients in your organization. Being able to customize an HAB that maps to your organization's unique business structure provides your users with an efficient method for locating internal recipients.
 

@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Shared mailboxes in Exchange Online | Microsoft Learn
+description: 'Summary: About shared mailboxes in Exchange Online, and how to create them.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-mailboxes
+platformId: 42d3855c-adf3-4157-fd38-09f2ffe5ae82
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: About shared mailboxes in Exchange Online, and how to create them.'
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: fdce3587-ed95-4433-9931-4cf74b52e8e0
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 488ecf85-5f6d-3abd-4253-8527b5082340
 document_version_independent_id: ec414c0f-4ee4-bbd1-3851-3e4db0c97593
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/shared-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/shared-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 42d3855c-adf3-4157-fd38-09f2ffe5ae82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-mailboxes.md
 ---
 
-# Shared mailboxes in Exchange Online | Microsoft Learn
+# Shared mailboxes in Exchange Online
 
 Shared mailboxes make it easy for a group of people in your company to monitor and send email from a common account, such as `info@contoso.com` or `support@contoso.com`. When a person in the group replies to a message sent to the shared mailbox, the email looks like it was sent by the shared mailbox, not from the individual user.
 

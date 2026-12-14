@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Perform automated migration of large mailboxes from Google or IMAP to Microsoft 365 Exchange | Microsoft Learn
+description: Learn how to automatically migrate large mail data from Google or other IMAP source to Microsoft 365 Exchange primary and archive mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/automated-large-mailbox-migration-from-imap-sources
+platformId: 66711544-d6c3-cefb-7d72-b21ced9aca88
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: mchollinger
 author: serdars
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to automatically migrate large mail data from Google or other IMAP source to Microsoft 365 Exchange primary and archive mailboxes.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2024-02-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 94c54597-d19a-de4d-c561-a55496feeb5f
 document_version_independent_id: 6c1d3006-3cf1-def0-81ad-0c9f26bb8f02
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/automated-large-mailbox-migration-from-imap-sources.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/automated-large-mailbox-migration-from-imap-sources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/automated-large-mailbox-migration-from-imap-sources.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 66711544-d6c3-cefb-7d72-b21ced9aca88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/automated-large-mailbox-migration-from-imap-sources.md
 ---
 
-# Perform automated migration of large mailboxes from Google or IMAP to Microsoft 365 Exchange | Microsoft Learn
+# Perform automated migration of large mailboxes from Google or IMAP to Microsoft 365 Exchange
 
 ## Introduction
 

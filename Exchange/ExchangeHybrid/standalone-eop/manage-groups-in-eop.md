@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Manage groups in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn how to create, modify, and remove distribution groups and mail-enabled security groups in the Exchange admin center (EAC) and in PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/manage-groups-in-eop
-Manager: deniseb
+platformId: d8b48734-3b00-faca-6255-ca403c015505
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2025-07-21T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2025-07-21T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 212e68ac-6330-47e9-a169-6cf5e2f21e13
-ms.custom:
-- seo-marvel-apr2020
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn how to create, modify, and remove distribution groups and mail-enabled security groups in the Exchange admin center (EAC) and in PowerShell.
+ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: 901f5a4c-0d5a-75c9-079c-579779dab855
 document_version_independent_id: cb9d83e6-8fc3-1711-ae94-c84815ace2dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/manage-groups-in-eop.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/manage-groups-in-eop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/manage-groups-in-eop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d8b48734-3b00-faca-6255-ca403c015505
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/manage-groups-in-eop.md
 ---
 
-# Manage groups in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Manage groups in the Built-in security add-on for on-premises mailboxes
 
 If you use the Built-in security add-on for on-premises mailboxes, you can create, modify, and remove the following types of groups in the add-on:
 

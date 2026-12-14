@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Email issues for priority accounts report in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Email issues for priority accounts monitoring in the new Exchange admin center to see delayed and failed email messages that were sent to or from priority accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-email-issues-for-priority-accounts-report
+platformId: 3c6d2ccb-3f4f-1338-dc34-1a000224768a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-ms.custom: 
-description: Admins can learn how to use the Email issues for priority accounts monitoring in the new Exchange admin center to see delayed and failed email messages that were sent to or from priority accounts.
-ms.date: 2020-07-30T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 4bd4f3b5-d4cb-f815-56a5-3d0b62d5c904
 document_version_independent_id: a5a5c668-6c55-c792-9b38-773dbeaccc7d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-email-issues-for-priority-accounts-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/mfr-email-issues-for-priority-accounts-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-email-issues-for-priority-accounts-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 3c6d2ccb-3f4f-1338-dc34-1a000224768a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-email-issues-for-priority-accounts-report.md
 ---
 
-# Email issues for priority accounts report in the new EAC in Exchange Online | Microsoft Learn
+# Email issues for priority accounts report in the new EAC in Exchange Online
 
 Note
 

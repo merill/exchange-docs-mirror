@@ -1,52 +1,47 @@
 ---
-layout: Conceptual
 title: Mail flow reports in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn about the mail flow reports that are available in the new Exchange admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mail-flow-reports
+platformId: 62423583-c1b8-0a4d-e6cc-d5b511af6db2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn about the mail flow reports that are available in the new Exchange admin center.
-ms.custom: 
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 17d04b61-f141-9dba-598d-cb341873d2c7
 document_version_independent_id: 69dc98b5-9d48-48a7-c7c9-ed0cbe0586bd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mail-flow-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/mail-flow-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/mail-flow-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 62423583-c1b8-0a4d-e6cc-d5b511af6db2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mail-flow-reports.md
 ---
 
-# Mail flow reports in the new EAC in Exchange Online | Microsoft Learn
+# Mail flow reports in the new EAC in Exchange Online
 
 Administrators can use mail flow reports in the new Exchange admin center (new EAC) to establish baselines and discover trends to fix issues related to mail flow in their organization.
 

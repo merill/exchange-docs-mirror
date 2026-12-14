@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Simplified Gmail Migration (SGM) for Small and Medium Businesses | Microsoft Learn
+description: Documentation for small business admins looking to migrate their email from Google Gmail to Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/custom-migration-small-business-from-gmail
-Manager: jtremper
+platformId: 5c5eeb84-ad58-1549-be77-d732177bf00f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Documentation for small business admins looking to migrate their email from Google Gmail to Exchange Online.
 author: MicrosoftHeidi
 ms.author: heidip
-ms.date: 2024-09-03T00:00:00.0000000Z
+manager: jtremper
+ms.date: 2024-09-03T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: Medium
-ms.collection: 
+ms.collection: ''
 ms.reviewer: tonymathew
 search.appverid: MET150
-f1.keywords: 
+f1.keywords: ''
 audience: ITAdmin
-locale: en-us
 document_id: 4d5f063e-f0af-3316-829d-a24a8c52fe75
 document_version_independent_id: e789d634-ac4f-b9bf-4d9e-15bb5a5275a9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/custom-migration-small-business-from-gmail.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/custom-migration-small-business-from-gmail
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/custom-migration-small-business-from-gmail.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 5c5eeb84-ad58-1549-be77-d732177bf00f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/custom-migration-small-business-from-gmail.md
 ---
 
-# Simplified Gmail Migration (SGM) for Small and Medium Businesses | Microsoft Learn
+# Simplified Gmail Migration (SGM) for Small and Medium Businesses
 
 Note
 

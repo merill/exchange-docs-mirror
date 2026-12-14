@@ -1,59 +1,51 @@
 ---
-layout: Conceptual
 title: Bifurcation and its technicalities with implications | Microsoft Learn
+description: Learn about bifurcation and its technicalities, and about the implications when bifurcation occurs.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/bifurcation
+platformId: c6567e62-1fc2-b1f4-bc47-4137b557c4cd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: v-smandalika
-ms.author: serdars
-ms.reviewer: 
-description: Learn about bifurcation and its technicalities, and about the implications when bifurcation occurs.
+ms.author: ericacho
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-search.appverid: 
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
+manager: serdars
 ms.localizationpriority: high
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 3d15f63d-152f-04bb-127d-cc994338fff9
 document_version_independent_id: 3893f783-9474-1a59-b976-2b14144501b8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/bifurcation.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/bifurcation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/bifurcation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c6567e62-1fc2-b1f4-bc47-4137b557c4cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/bifurcation.md
 ---
 
-# Bifurcation and its technicalities with implications | Microsoft Learn
+# Bifurcation and its technicalities with implications
 
 Bifurcation (also known as forking) refers to the process of creating multiple copies of a given message. All these copies will have the same message content, but different envelopes.
 

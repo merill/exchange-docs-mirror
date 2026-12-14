@@ -1,58 +1,49 @@
 ---
-layout: Conceptual
 title: Calendar sharing in Exchange Online | Microsoft Learn
+description: Learn how to choose, configure, and troubleshoot calendar sharing scenarios for users, delegates, external organizations, and internet recipients.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/calendar-share-overview
-Manager: dcscontentpm
+platformId: 52f16608-2bf5-c192-a650-f3f2e6151cf3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: sharing
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to choose, configure, and troubleshoot calendar sharing scenarios for users, delegates, external organizations, and internet recipients.
 author: Cloud-Writer
 ms.author: meerak
+manager: dcscontentpm
 audience: ITPro
 ms.reviewer: shanefe
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 ms.service: exchange-online
 ms.topic: concept-article
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-27T00:00:00Z
 document_id: 0bad3ac6-51e2-2a30-1432-3d891dfb5371
 document_version_independent_id: e321e706-fb3e-7bce-ce5f-6a4ca967eee9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/calendar-share-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/calendar-share-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/calendar-share-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 52f16608-2bf5-c192-a650-f3f2e6151cf3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/calendar-share-overview.md
 ---
 
-# Calendar sharing in Exchange Online | Microsoft Learn
+# Calendar sharing in Exchange Online
 
 ## Overview
 

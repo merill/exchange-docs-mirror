@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Configure Microsoft 365 Groups with on-premises Exchange hybrid | Microsoft Learn
+description: Learn how to enable on-premises Exchange users to use Microsoft 365 Groups in a hybrid deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/set-up-microsoft-365-groups
+platformId: 5181a853-4027-3913-f1f9-98d036de8254
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: how-to
 ms.service: exchange-server-it-pro
@@ -24,35 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 184dfcfe-4b8e-450a-adc6-e647213b9501
-ms.reviewer: 
-description: Learn how to enable on-premises Exchange users to use Microsoft 365 Groups in a hybrid deployment.
-ms.date: 2020-06-21T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2020-06-21T00:00:00Z
 document_id: 459e11a9-aa70-1757-15d6-45e3292aad09
 document_version_independent_id: 13a6d8d0-1a41-1c75-6042-f96d1855facf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-microsoft-365-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/set-up-microsoft-365-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/set-up-microsoft-365-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 5181a853-4027-3913-f1f9-98d036de8254
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-microsoft-365-groups.md
 ---
 
-# Configure Microsoft 365 Groups with on-premises Exchange hybrid | Microsoft Learn
+# Configure Microsoft 365 Groups with on-premises Exchange hybrid
 
 Learn how to enable on-premises Exchange users to use Microsoft 365 Groups in a hybrid deployment.
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Convert Exchange 2007 mailboxes to mail-enabled users in Exchange Online | Microsoft Learn
+description: Convert Exchange 2007 mailboxes to mail enabled users
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes
+platformId: e320bf95-9433-3413-8fe2-9a6109eabe33
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: how-to
 author: AshaIyengar21
 ms.author: lusassl
 ms.assetid: a1f79f3c-4967-4a15-8b3a-f4933aac0c34
-ms.reviewer: 
-description: Convert Exchange 2007 mailboxes to mail enabled users
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -30,37 +32,28 @@ search.appverid:
 - GEA150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2018-08-16T00:00:00Z
 document_id: c9e3b4d0-a18c-2cef-f81e-26535a0cdadc
 document_version_independent_id: 381d80b9-9223-4928-0b95-1326402a0116
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: e320bf95-9433-3413-8fe2-9a6109eabe33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes.md
 ---
 
-# Convert Exchange 2007 mailboxes to mail-enabled users in Exchange Online | Microsoft Learn
+# Convert Exchange 2007 mailboxes to mail-enabled users in Exchange Online
 
 After you've completed a staged migration, convert the on-premises mailboxes to mail-enabled users so the on-premises users can automatically connect to their cloud mailboxes.
 

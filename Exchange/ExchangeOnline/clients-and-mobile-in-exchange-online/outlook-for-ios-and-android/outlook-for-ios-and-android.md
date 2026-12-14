@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Outlook for iOS and Android in Exchange Online | Microsoft Learn
+description: 'Summary: This article contains architectural and security information for administrators about Outlook for iOS and Android.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android
+platformId: 0f6a734b-764f-13c2-a9f0-d6063b5d66b5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: This article contains architectural and security information for administrators about Outlook for iOS and Android.'
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: b5cf21f4-57d2-4bfc-abc6-1f0689826af8
 ms.collection:
 - exchange-online
@@ -23,37 +25,26 @@ ms.collection:
 ms.reviewer: smithre4
 audience: ITPro
 ms.service: outlook
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2018-06-25T00:00:00Z
 document_id: ca9af29f-c472-ebfd-e166-66a7d2b8bf0c
 document_version_independent_id: 958cc7b8-3330-52a0-26fd-5717cba1df2f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 0f6a734b-764f-13c2-a9f0-d6063b5d66b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android.md
 ---
 
-# Outlook for iOS and Android in Exchange Online | Microsoft Learn
+# Outlook for iOS and Android in Exchange Online
 
 The Outlook app for iOS and Android is designed to bring together email, calendar, contacts, and other files, enabling users in your organization to do more from their mobile devices. This article provides an overview of the architecture, so that administrators can deploy and maintain Outlook for iOS and Android in their organizations.
 

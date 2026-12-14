@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Turn on address book policy routing in Exchange Online | Microsoft Learn
+description: Admins can learn how to turn on address book policy routing in Exchange Online to enable virtual organizations within an organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/address-book-policies/turn-on-address-book-policy-routing
+platformId: b3accc9b-f7f3-c678-f0f6-e71fb668031a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn how to turn on address book policy routing in Exchange Online to enable virtual organizations within an organization.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: martri
 ms.assetid: 5627b8ac-0551-4558-b3b6-25c402698426
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2025-07-22T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: 6ea8ab60-59e5-200d-b048-9ff0d06c26f6
 document_version_independent_id: 2dd67ab1-d489-3579-8922-db28f842ea32
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-book-policies/turn-on-address-book-policy-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/address-book-policies/turn-on-address-book-policy-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/address-book-policies/turn-on-address-book-policy-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: b3accc9b-f7f3-c678-f0f6-e71fb668031a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-book-policies/turn-on-address-book-policy-routing.md
 ---
 
-# Turn on address book policy routing in Exchange Online | Microsoft Learn
+# Turn on address book policy routing in Exchange Online
 
 Address book policies (ABPs) allow you to segment users into specific groups to give them customized global address lists (GALs) in Outlook and Outlook on the web (formerly known as Outlook Web App). For more information about ABPs, see [Address book policies in Exchange Online](address-book-policies).
 

@@ -1,25 +1,25 @@
 ---
-layout: Conceptual
 title: Troubleshoot dynamic distribution group membership issues | Microsoft Learn
+description: Learn how to troubleshoot dynamic distribution groups membership issues.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-dynamic-distribution-groups/troubleshoot-ddg-membership-issues
+platformId: ec12e119-5f80-3f3a-2393-c420c8a1de91
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to troubleshoot dynamic distribution groups membership issues.
 ms.topic: troubleshooting-general
 author: SerdarSoysal
-f1.keywords:
-- CSH
-ms.custom:
-- Microsoft.Exchange.Management.SnapIn.Esm.Recipients.CreateDynamicGroupWizardForm.CreateDynamicGroupInformationWizardPage
-ms.author: serdars
+f1.keywords: CSH
+ms.custom: Microsoft.Exchange.Management.SnapIn.Esm.Recipients.CreateDynamicGroupWizardForm.CreateDynamicGroupInformationWizardPage
+ms.author: odocspr
 ms.assetid: 8ef85d0a-41df-4b5c-b8e7-ca8d09c048ca
 ms.reviewer: AkshayaPrakash-PM
 ms.collection:
@@ -27,31 +27,25 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-09-08T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: fff0f079-f2d9-7903-5f23-a96b5f176827
 document_version_independent_id: b3cd3389-12d6-bfdf-6802-2a8775c02cee
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/troubleshoot-ddg-membership-issues.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-dynamic-distribution-groups/troubleshoot-ddg-membership-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/troubleshoot-ddg-membership-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: ec12e119-5f80-3f3a-2393-c420c8a1de91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/troubleshoot-ddg-membership-issues.md
 ---
 
-# Troubleshoot dynamic distribution group membership issues | Microsoft Learn
+# Troubleshoot dynamic distribution group membership issues
 
 This article describes the remedies that can be applied when troubleshooting issues related to the membership of a dynamic distribution group (DDG).
 

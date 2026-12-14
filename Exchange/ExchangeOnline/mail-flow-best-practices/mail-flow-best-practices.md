@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Mail flow best practices for Exchange Online, Microsoft 365, and Office 365 (overview) | Microsoft Learn
+description: Use Microsoft Exchange Online and Microsoft 365 or Office 365 to manage mail flow. Find out how, and get tips and best practices for setting up and managing your email.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/mail-flow-best-practices
+platformId: 9f606eff-c11c-e19e-884b-695266884a57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: best-practice
 author: AshaIyengar21
 ms.service: exchange-online
 ms.assetid: 0e6cd9d5-ad3e-418a-8ea9-3bf33332c491
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords:
-- NOCSH
-description: Use Microsoft Exchange Online and Microsoft 365 or Office 365 to manage mail flow. Find out how, and get tips and best practices for setting up and managing your email.
+f1.keywords: NOCSH
 audience: ITPro
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 48c969ec-e02c-70b0-59ba-a4a868a522ce
 document_version_independent_id: b01cc2c1-bb5b-b443-ecfb-77a45ae7a693
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/mail-flow-best-practices.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/mail-flow-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/mail-flow-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 9f606eff-c11c-e19e-884b-695266884a57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/mail-flow-best-practices.md
 ---
 
-# Mail flow best practices for Exchange Online, Microsoft 365, and Office 365 (overview) | Microsoft Learn
+# Mail flow best practices for Exchange Online, Microsoft 365, and Office 365 (overview)
 
 Use Microsoft Exchange Online and Microsoft 365 or Office 365 to manage mail flow. Find out how, and get tips and best practices for setting up and managing your email.
 

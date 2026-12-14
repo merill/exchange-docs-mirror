@@ -1,57 +1,56 @@
 ---
-layout: Conceptual
 title: Client Access Rules in Exchange Online | Microsoft Learn
+description: 'Summary: Learn how administrators can use Client Access Rules to allow or block different types of client connections to Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules
+platformId: e98f3e14-4ef8-ba82-f04b-3f521a1f4c5f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: Learn how administrators can use Client Access Rules to allow or block different types of client connections to Exchange Online.'
 ms.topic: overview
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 3792312e-882c-40b5-add4-a7bc17af4c58
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2025-09-12T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-08T00:00:00Z
 document_id: b9cdf39f-da71-43ab-0ceb-a816bdc19d04
 document_version_independent_id: 1fff6b28-f8d8-d9b3-1730-db2cac7835a0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e98f3e14-4ef8-ba82-f04b-3f521a1f4c5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/client-access-rules.md
 ---
 
-# Client Access Rules in Exchange Online | Microsoft Learn
+# Client Access Rules in Exchange Online
 
-**Summary**: Learn how administrators can use Client Access Rules to allow or block different types of client connections to Exchange Online.
+Note
+
+As of September 2025, Client Access Rules in Exchange Online are fully deprecated and no longer supported across all organizations. This marks the completion of the phased retirement that began in October 2022. For historical context and details, see our original [announcement](https://techcommunity.microsoft.com/blog/exchange/deprecation-of-client-access-rules-in-exchange-online/3638563) and the [Update on Client Access Rules Deprecation in Exchange Online](https://techcommunity.microsoft.com/blog/exchange/update-on-client-access-rules-deprecation-in-exchange-online/4354809).
+
+**Summary**: Learn how Client Access Rules were used to allow or block client connections to Exchange Online. Client Access Rules were retired in September 2025 and are no longer supported. For current access-control requirements, use Microsoft Entra Conditional Access with continuous access evaluation (CAE), as appropriate.
 
 Client Access Rules help you control access to your Exchange Online organization based on client properties or client access requests. Client Access Rules are like mail flow rules (also known as transport rules) for client connections to your Exchange Online organization. You can prevent clients from connecting to Exchange Online based on their IP address (IPv4 and IPv6), authentication type, and user property values, and the protocol, application, service, or resource that they're using to connect. For example:
 
@@ -62,11 +61,7 @@ Client Access Rules help you control access to your Exchange Online organization
 - Prevent client access using Exchange Online PowerShell.
 - Block access to the classic Exchange admin center (EAC) for users in a specific country or region.
 
-For Client Access Rule procedures, see [Procedures for Client Access Rules in Exchange Online](procedures-for-client-access-rules).
-
-Note
-
-As of September 2025, Client Access Rules in Exchange Online are fully deprecated and no longer supported across all organizations. This marks the completion of the phased retirement that began in October 2022. For historical context and details, see our original [announcement](https://techcommunity.microsoft.com/blog/exchange/deprecation-of-client-access-rules-in-exchange-online/3638563) and the [Update on Client Access Rules Deprecation in Exchange Online](https://techcommunity.microsoft.com/blog/exchange/update-on-client-access-rules-deprecation-in-exchange-online/4354809).
+For historical configuration information, see [Procedures for Client Access Rules in Exchange Online](procedures-for-client-access-rules). Client Access Rules are no longer supported in Exchange Online. For current access-control requirements, see Microsoft Entra Conditional Access.
 
 ## Client Access Rule components
 
@@ -107,7 +102,7 @@ Client Access Rules are evaluated after authentication and cannot be used to blo
 
 #### Client connections from your internal network
 
-Connections from your local network aren't automatically allowed to bypass Client Access Rules. Therefore, when you create Client Access Rules that block client connections to Exchange Online, you need to consider how connections from your internal network might be affected. The preferred method to allow internal client connections to bypass Client Access Rules is to create a highest priority rule that allows client connections from your internal network (all or specific IP addresses). That way, the client connections are always allowed, regardless of any other blocking rules that you create in the future.
+Client Access Rules are no longer supported in Exchange Online. To control access based on network location or IP address ranges, use [Microsoft Entra Conditional Access policies](/en-us/entra/identity/conditional-access/policy-block-by-location). Configure named locations and appropriate policy conditions to meet your organization's access requirements. Test policies in report-only mode before enabling enforcement. That way, the client connections are always allowed, regardless of any other blocking rules that you create in the future.
 
 #### Client Access Rules and middle-tier applications
 
@@ -121,13 +116,7 @@ To improve overall performance, Client Access Rules use a cache, which means cha
 
 #### Administration
 
-You can only use PowerShell to manage Client Access Rules, so you need to be careful about rules that block your access to remote PowerShell. If you create a rule that blocks your access to remote PowerShell, or if you create a rule that blocks all protocols for everyone, you'll lose the ability to fix the rules yourself. You'll need to call Microsoft Customer Service and Support, and they will create a rule that gives you remote PowerShell access from anywhere so you can fix your own rules. Note that it can take up to one hour for this new rule to take effect.
-
-As a best practice, create a Client Access Rule with the highest priority to preserve your access to remote PowerShell. For example:
-
-```PowerShell
-New-ClientAccessRule -Name "Always Allow Remote PowerShell" -Action Allow -AnyOfProtocols RemotePowerShell -Priority 1
-```
+Client Access Rules can no longer be used to manage access to Exchange Online PowerShell. Use supported [Microsoft Entra Conditional Access controls](/en-us/entra/identity/conditional-access/policy-block-example) to manage administrative access where applicable. When configuring access restrictions, exclude designated emergency access accounts to reduce the risk of administrator lockout. Test policies before enabling enforcement.
 
 #### Authentication types and protocols in Client Access Rules
 

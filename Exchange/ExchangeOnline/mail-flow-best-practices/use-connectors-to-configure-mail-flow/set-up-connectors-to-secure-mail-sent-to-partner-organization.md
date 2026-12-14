@@ -1,57 +1,48 @@
 ---
-layout: Conceptual
 title: Set up a connector to apply security restrictions to mail sent from Microsoft 365 or Office 365 to your partner organization | Microsoft Learn
+description: You can set up connectors to apply security restrictions for mails sent from Microsoft 365 or Office 365 to your partner organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/set-up-connectors-to-secure-mail-sent-to-partner-organization
+platformId: 23e5ee8b-5b90-5740-e391-bf5221a8fff3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: You can set up connectors to apply security restrictions for mails sent from Microsoft 365 or Office 365 to your partner organization.
 ms.topic: install-set-up-deploy
 author: v-smandalika
 ms.author: v-smandalika
 ms.assetid: 1ce4d6a4-41ba-4d1e-9ca9-e826252c1041
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-10-20T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2023-10-20T00:00:00Z
 document_id: ce0f13ce-ba34-f19c-c741-8d64aa87a9d6
 document_version_independent_id: 0d15903f-098d-2467-4e64-cc76a90f091e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/set-up-connectors-to-secure-mail-sent-to-partner-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/use-connectors-to-configure-mail-flow/set-up-connectors-to-secure-mail-sent-to-partner-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/set-up-connectors-to-secure-mail-sent-to-partner-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 23e5ee8b-5b90-5740-e391-bf5221a8fff3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/set-up-connectors-to-secure-mail-sent-to-partner-organization.md
 ---
 
-# Set up a connector to apply security restrictions to mail sent from Microsoft 365 or Office 365 to your partner organization | Microsoft Learn
+# Set up a connector to apply security restrictions to mail sent from Microsoft 365 or Office 365 to your partner organization
 
 This section describes the process of setting up a connector in both the New Exchange admin center (EAC) and the Classic EAC. Before you set up a new connector, do the following tasks:
 

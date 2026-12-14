@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Track and Prevent Migration Data Loss in Exchange Online | Microsoft Learn
+description: 'Summary: Track and prevent migration data loss with DataConsistencyScore'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/track-prevent-data-loss-dcs
+platformId: 8994d9aa-6284-0419-9dbc-44ccd7f39221
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: Track and prevent migration data loss with DataConsistencyScore'
 ms.topic: overview
 author: AshaIyengar21
-ms.author: serdars
-ms.assetid: 
-ms.reviewer: 
+ms.author: srvar
+ms.assetid: ''
+ms.reviewer: ''
 ms.collection: exchange-server
 audience: ITPro
 ms.service: exchange-server-it-pro
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2024-03-15T00:00:00Z
 document_id: b40bce01-0b1f-1952-5198-d5a15211b533
 document_version_independent_id: 3f0ac568-cfbd-5255-d803-b7883c32c50f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/track-prevent-data-loss-dcs.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/track-prevent-data-loss-dcs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/track-prevent-data-loss-dcs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 8994d9aa-6284-0419-9dbc-44ccd7f39221
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/track-prevent-data-loss-dcs.md
 ---
 
-# Track and Prevent Migration Data Loss in Exchange Online | Microsoft Learn
+# Track and Prevent Migration Data Loss in Exchange Online
 
 When migrating to Exchange Online, the migration process might reveal inconsistencies that pose a risk of data loss. Such inconsistencies can occur during almost any migration, whether from on-premises Exchange Server, Public Folders, PST file imports, Google Workspace (formerly G Suite), or third-party IMAP servers. The migration process tracks and reports on any possible instances of data loss by generating a **DataConsistencyScore**.
 

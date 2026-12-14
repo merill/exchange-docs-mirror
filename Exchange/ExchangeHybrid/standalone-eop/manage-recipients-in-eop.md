@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Manage recipients in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn about the different types of recipient objects in the add-on.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/manage-recipients-in-eop
-Manager: deniseb
+platformId: c526b095-2f13-9c62-144b-9c1c16116932
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2024-05-22T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-07T00:00:00Z
 audience: ITPro
 ms.topic: overview
 ms.localizationpriority: medium
 ms.assetid: 2921f544-8257-4bae-8e3a-ce9250e9f162
-ms.custom:
-- seo-marvel-apr2020
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn about the different types of recipient objects in the add-on.
+ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: 2382f9c5-6ada-023c-edf1-bc64df8c0799
 document_version_independent_id: b205cd64-6406-f285-529d-fd0cfd7e7a26
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/manage-recipients-in-eop.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/manage-recipients-in-eop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/manage-recipients-in-eop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: c526b095-2f13-9c62-144b-9c1c16116932
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/manage-recipients-in-eop.md
 ---
 
-# Manage recipients in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Manage recipients in the Built-in security add-on for on-premises mailboxes
 
 If you use the Built-in security add-on for on-premises mailboxes, the following types of recipients are available in the add-on:
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Enable or disable modern authentication for Outlook in Exchange Online | Microsoft Learn
+description: Admins can learn how to require Modern Auth or require Basic Auth for connections to Exchange Online by Outlook 2013 or later.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/enable-or-disable-modern-authentication-in-exchange-online
+platformId: 6e685ea3-34fe-09db-a354-1f4a845d600c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: high
@@ -17,7 +20,6 @@ author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 58018196-f918-49cd-8238-56f57f38d662
 ms.reviewer: akprakash
-description: Admins can learn how to require Modern Auth or require Basic Auth for connections to Exchange Online by Outlook 2013 or later.
 ms.collection:
 - Adm_O365
 - exchange-online
@@ -28,40 +30,31 @@ search.appverid:
 - MED150
 - MET150
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - Adm_O365_FullSet
 - MiniMaven
 ms.service: exchange-online
-ms.date: 2026-12-02T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-02T00:00:00Z
 document_id: e3595c01-2eb7-a6e0-0424-12d7628fa25b
 document_version_independent_id: 2368964f-83cb-e16f-c04c-832361e18c63
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/enable-or-disable-modern-authentication-in-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/enable-or-disable-modern-authentication-in-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/enable-or-disable-modern-authentication-in-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 6e685ea3-34fe-09db-a354-1f4a845d600c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/enable-or-disable-modern-authentication-in-exchange-online.md
 ---
 
-# Enable or disable modern authentication for Outlook in Exchange Online | Microsoft Learn
+# Enable or disable modern authentication for Outlook in Exchange Online
 
 Modern authentication in Exchange Online enables authentication features like multifactor authentication (MFA), smart cards, certificate-based authentication (CBA), and non-Microsoft SAML identity providers. Modern authentication uses OAuth 2.0. Microsoft recommends the [Microsoft Authentication Library (MSAL)](/en-us/entra/identity-platform/msal-migration) for applications that need to acquire authentication tokens.
 

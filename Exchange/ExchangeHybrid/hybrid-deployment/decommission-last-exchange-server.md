@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Decommission the last Exchange Server after transferring SOA to cloud | Microsoft Learn
+description: Learn how to uninstall the last on-premises Exchange Server in a hybrid environment after transferring Exchange-attribute Source of Authority to the cloud through cloud-based management of Exchange attributes or User SOA transfer.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/decommission-last-exchange-server
-Manager: srvar
+platformId: fc734320-a015-8e18-6603-eb1716700025
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: mukeshHCW
 ms.author: mukkum
-description: Learn how to uninstall the last on-premises Exchange Server in a hybrid environment after transferring Exchange-attribute Source of Authority to the cloud through cloud-based management of Exchange attributes or User SOA transfer.
+manager: srvar
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -22,35 +25,24 @@ ms.collection:
 - Ent_O365_Hybrid
 - Hybrid
 - M365-email-calendar
-ms.date: 2026-05-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-10T00:00:00Z
 document_id: b00aa84e-1940-b974-2331-ddf5a2940fe6
 document_version_independent_id: 53c86a43-4a42-63be-3855-b6d33740c11a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/decommission-last-exchange-server.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/decommission-last-exchange-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/decommission-last-exchange-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: fc734320-a015-8e18-6603-eb1716700025
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/decommission-last-exchange-server.md
 ---
 
-# Decommission the last Exchange Server after transferring SOA to cloud | Microsoft Learn
+# Decommission the last Exchange Server after transferring SOA to cloud
 
 ## Overview
 

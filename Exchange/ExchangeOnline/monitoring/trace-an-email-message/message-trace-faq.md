@@ -1,59 +1,52 @@
 ---
-layout: Conceptual
 title: Message Trace FAQ in Exchange Online | Microsoft Learn
+description: Frequently asked questions about message trace.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-faq
+platformId: ae0a0845-3bf3-19a0-618c-6ad8e7bb4143
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Frequently asked questions about message trace.
 ms.topic: faq
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: aa49e3f9-a5b1-4410-aac2-ddbbf3f5bfb2
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
+manager: serdars
 ms.custom: msecd-doc-authoring-1015
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-12-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 902a5afc-2c7b-b41e-18ab-c31c87ef885c
 document_version_independent_id: 698c4ad4-e857-1eda-7908-79d1d8325bf3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/message-trace-faq.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/trace-an-email-message/message-trace-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/trace-an-email-message/message-trace-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: ae0a0845-3bf3-19a0-618c-6ad8e7bb4143
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/message-trace-faq.md
 ---
 
-# Message Trace FAQ in Exchange Online | Microsoft Learn
+# Message Trace FAQ in Exchange Online
 
 This article presents messaging questions that a user might have, along with possible answers. It also describes how to use the message trace tool in order to get those answers and troubleshoot specific mail delivery issues.
 

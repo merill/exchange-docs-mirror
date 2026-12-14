@@ -1,64 +1,55 @@
 ---
-layout: Conceptual
 title: Remote domains in Exchange Online | Microsoft Learn
+description: Admins can learn about remote domains (message formatting settings for external domains) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/remote-domains/remote-domains
+platformId: 8d7749b7-17ed-12ee-7d11-ae0620767e71
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about remote domains (message formatting settings for external domains) in Exchange Online.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: f191e052-658d-4c74-bfe7-bcb1d525e4e3
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-07T00:00:00Z
 document_id: 3f41f96e-25f1-b5b2-0183-973d1f8e511e
 document_version_independent_id: 22a4972e-4bab-c38f-0a96-5c9d97728f38
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/remote-domains/remote-domains.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/remote-domains/remote-domains
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/remote-domains/remote-domains.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 8d7749b7-17ed-12ee-7d11-ae0620767e71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/remote-domains/remote-domains.md
 ---
 
-# Remote domains in Exchange Online | Microsoft Learn
+# Remote domains in Exchange Online
 
 There are many reasons why you might want to control the types and the format of messages that your users send from Exchange Online to recipients in external domains. For example:
 
-- You don't want to let your users forward messages to recipients in other domains.
-- You work with an organization that you don't want to receive automatic messages from (for example, non-delivery reports and out-of-office replies).
+- You don't want to let your users automatically forward messages to recipients in other domains.
+- You work with an organization that you don't want to send automatic messages from (for example, non-delivery reports and out-of-office replies).
 - You have a business partner that's outside your organization, and you'd like that partner to receive the same out-of-office replies as those received by people inside your organization.
 - Your users frequently send email to a company that supports limited email formats, and you'd like to make sure all emails sent to that organization are sent in a format that they can read.
 
@@ -83,7 +74,7 @@ The following table shows the types of replies you can control in a remote domai
 | Automatic replies | Allow or prevent automatic replies to senders on the remote domain. The default is to allow automatic replies. | This setting overrides automatic replies set up by admins using the [Set-MailboxAutoReplyConfiguration](/en-us/powershell/module/exchangepowershell/set-mailboxautoreplyconfiguration) cmdlet. |
 | Automatic forwards | Allow or prevent automatically forwarded messages to be sent to people on the remote domain. The default is to allow automatic forwarding. | When users configure automatic forwarding to recipients on a remote domain, the remote domain settings override users' automatic forwarding settings (messages are blocked if automatic forwards are disabled for the remote domain). Users can configure automatic forwarding by using these methods: <br>- Inbox rules in Outlook or Outlook on the web to forward messages. Learn more about Inbox rules in [Outlook](https://support.microsoft.com/office/c24f5dea-9465-4df4-ad17-a50704d66c59) and [Outlook on the web](https://support.microsoft.com/office/8400435c-f14e-4272-9004-1548bb1848f2).<br>- Forwarding options in Outlook on the web. For more information, see [Forward email from Office 365 to another email account](https://support.microsoft.com/office/ecafbc06-e812-4b9e-a7af-5074a9c7abd0).<br><br><br>**Note**: When admins use other methods to configure automatic forwarding for users, the forwarded messages aren't affected by the remote domain settings (messages are forwarded to recipients on the remote domain even if automatic forwards are disabled for the remote domain). For example: <br><br>- Mail forwarding for a user. For more information, see [Configure email forwarding for a mailbox](../../recipients-in-exchange-online/manage-user-mailboxes/configure-email-forwarding).<br>- Mail flow rules (also known as transport rules) to forward messages. For more information, see [Mail flow rules (transport rules) in Exchange Online](../../security-and-compliance/mail-flow-rules/mail-flow-rules)<br><br>. |
 | Delivery reports | Allow or prevent a delivery receipt to be sent to people on the remote domain. The default is to allow sending delivery reports. | An email sender on the remote domain can request a delivery receipt on a message. This remote domain setting can override the sender's request for a delivery receipt and prevent the delivery receipt from being sent. For more information about requesting a delivery receipt, see [Add delivery receipt to track an e-mail message](https://support.microsoft.com/office/69cd1b39-2300-482d-96c6-22e2f4a96848). |
-| Non-delivery report | Allow or prevent non-delivery reports (also known a NDRs or bounce messages) to be sent to people on the remote domain. The default is to allow sending non-delivery reports. | This remote domain setting is the only way to prevent non-delivery reports from being sent when a message can't be delivered. |
+| Non-delivery report | Allow or prevent non-delivery reports (also known as NDRs or bounce messages) to be sent to people on the remote domain. The default is to allow sending non-delivery reports. | This remote domain setting is the only way to prevent non-delivery reports from being sent when a message can't be delivered. |
 | Meeting forward notifications | Prevent or allow meeting forward notifications to be sent to people on the remote domain. The default is to prevent sending meeting forward notifications. | Meeting forward notifications are automatically created and sent to the meeting organizer when a meeting participant forwards a meeting. Typically, they're sent to meeting organizers only on domains that are part of your Exchange Online organization. Admins can enable them to be sent to meeting organizers on the remote domain. |
 
 ## Specifying message format

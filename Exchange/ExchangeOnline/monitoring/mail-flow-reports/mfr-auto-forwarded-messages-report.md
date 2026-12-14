@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Auto forwarded messages report in the new Exchange admin center (EAC) in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Auto forwarded messages report in the new Exchange admin center to see the internal senders and external recipients of forwarded messages from your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-auto-forwarded-messages-report
+platformId: df4fb246-ad30-7b34-0266-b4deab8f8802
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: srvar
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn how to use the Auto forwarded messages report in the new Exchange admin center to see the internal senders and external recipients of forwarded messages from your organization.
-ms.date: 2026-07-09T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.date: 2026-07-09T00:00:00Z
 document_id: c10f6e93-cb4a-1f68-36b9-0a86a8c07df0
 document_version_independent_id: c077a7ba-44ed-c8dc-80de-4f0944417476
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-auto-forwarded-messages-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/mfr-auto-forwarded-messages-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-auto-forwarded-messages-report.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: df4fb246-ad30-7b34-0266-b4deab8f8802
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-auto-forwarded-messages-report.md
 ---
 
-# Auto forwarded messages report in the new Exchange admin center (EAC) in Exchange Online | Microsoft Learn
+# Auto forwarded messages report in the new Exchange admin center (EAC) in Exchange Online
 
 The **Auto-forwarded messages** report in the new Exchange admin center (new EAC) displays information on messages that are automatically forwarded from your organization to recipients in external domains. You can use this report to look for potential data leaks.
 

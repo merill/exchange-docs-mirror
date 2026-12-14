@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Migrate other types of IMAP mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+description: Admins can learn how to migrate mailboxes from email systems other than Exchange to Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/migrate-other-types-of-imap-mailboxes
-Manager: jtremper
+platformId: 7acf93e9-54fc-12fa-179a-5ea7f74e4d9e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -17,7 +20,6 @@ author: MicrosoftHeidi
 ms.author: heidip
 ms.assetid: 58890ccd-ce5e-4d94-be75-560a3b70a706
 ms.reviewer: tonymathew
-description: Admins can learn how to migrate mailboxes from email systems other than Exchange to Microsoft 365 or Office 365.
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -31,41 +33,30 @@ search.appverid:
 - GEA150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - Adm_O365_Setup
 ms.service: exchange-online
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+manager: jtremper
+ms.date: 2024-03-15T00:00:00Z
 document_id: 4a62d4e4-616e-3f98-e5b6-5544f923480d
 document_version_independent_id: 3f90a7c2-6130-6b55-1cfa-d7a9f4386cd5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-other-types-of-imap-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrating-imap-mailboxes/migrate-other-types-of-imap-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-other-types-of-imap-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60932d05-feee-4685-a73b-595e25dd9318
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c43bb58b-1190-419b-8d18-e6052371b599
-platformId: 7acf93e9-54fc-12fa-179a-5ea7f74e4d9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-other-types-of-imap-mailboxes.md
 ---
 
-# Migrate other types of IMAP mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+# Migrate other types of IMAP mailboxes to Microsoft 365 or Office 365
 
 As part of the process of deploying Microsoft 365 or Office 365, you can choose to migrate the contents of user mailboxes from an Internet Mail Access Protocol (IMAP) email service to Microsoft 365 or Office 365.
 

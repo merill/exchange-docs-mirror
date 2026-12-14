@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Perform a staged migration of email in Exchange Online | Microsoft Learn
+description: Use a staged migration to migrate the contents of user mailboxes from an Exchange 2003 or Exchange 2007 email to Microsoft 365 or Office 365 over time.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration
-Manager: jtremper
+platformId: cfaf9a09-ea76-1bd7-0d46-b275e7ecd61b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: upgrade-and-migration-article
 author: MicrosoftHeidi
 ms.author: heidip
 ms.assetid: 83bc0b69-de47-4cc4-a57d-47e478e4894e
-ms.reviewer: 
-description: Use a staged migration to migrate the contents of user mailboxes from an Exchange 2003 or Exchange 2007 email to Microsoft 365 or Office 365 over time.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,39 +30,28 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: jtremper
+ms.date: 2018-08-16T00:00:00Z
 document_id: d5de7d44-2a25-a86f-0bc2-a2c4c8faed31
 document_version_independent_id: 14d8d4d5-297c-43d2-c528-372aeda717e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/perform-a-staged-migration/perform-a-staged-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: cfaf9a09-ea76-1bd7-0d46-b275e7ecd61b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration.md
 ---
 
-# Perform a staged migration of email in Exchange Online | Microsoft Learn
+# Perform a staged migration of email in Exchange Online
 
 Important
 

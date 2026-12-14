@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Migrate large mailboxes from on-premises Exchange to Microsoft 365 Exchange via Large Mailbox Onboarding with XML mappings | Microsoft Learn
+description: Learn how to automatically migrate large mail data from Exchange On-Premises to Microsoft 365 Exchange primary and archive mailboxes using Large Mailbox Onboarding with XML mappings.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/large-mailbox-migration-from-onpremises-xml-mapping
-Manager: aleeming
+platformId: b1516ace-47ea-db75-4dab-76c2b04f8321
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: rahu
 author: rahu-microsoft
+manager: aleeming
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to automatically migrate large mail data from Exchange On-Premises to Microsoft 365 Exchange primary and archive mailboxes using Large Mailbox Onboarding with XML mappings.
-ms.date: 2026-08-26T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-08-26T00:00:00Z
 document_id: 5bf2aee7-6e74-87ef-ec5b-9ae7ecdf31a4
 document_version_independent_id: e84da4f4-a71e-a207-4fd1-ce3514292880
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/large-mailbox-migration-from-onpremises-xml-mapping.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/large-mailbox-migration-from-onpremises-xml-mapping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/large-mailbox-migration-from-onpremises-xml-mapping.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b1516ace-47ea-db75-4dab-76c2b04f8321
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/large-mailbox-migration-from-onpremises-xml-mapping.md
 ---
 
-# Migrate large mailboxes from on-premises Exchange to Microsoft 365 Exchange via Large Mailbox Onboarding with XML mappings | Microsoft Learn
+# Migrate large mailboxes from on-premises Exchange to Microsoft 365 Exchange via Large Mailbox Onboarding with XML mappings
 
 This document provides comprehensive guidance for tenant administrators on migrating mailboxes from on-premises Exchange servers, to Microsoft 365 Primary and Archive mailboxes. Administrator will use XML mappings to define how mailbox content is distributed across target mailbox locations and use **Large Mailbox Onboarding (LMO)** with XML mappings to move mailboxes smoothly to Microsoft 365.
 

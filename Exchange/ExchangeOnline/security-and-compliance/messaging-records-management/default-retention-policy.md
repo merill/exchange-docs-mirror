@@ -1,63 +1,54 @@
 ---
-layout: Conceptual
 title: Default Retention Policy in Exchange Online | Microsoft Learn
+description: Learn how the Default MRM Policy in Exchange Online and on-premises Exchange works, how to manage retention for users, and best practices for compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/messaging-records-management/default-retention-policy
-Manager: laurawi
+platformId: 582d2ce7-870d-0e43-9ba0-0404f583b1fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how the Default MRM Policy in Exchange Online and on-premises Exchange works, how to manage retention for users, and best practices for compliance.
 customer-intent: As an admin, I want to understand and manage the Default MRM Policy so that I can meet my organization's retention and compliance needs.
 ms.topic: overview
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: bcf31b2d-463b-4623-b488-c8ac40f14f62
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: Admin
 search.appverid: MET150
 ms.service: exchange-online
+manager: laurawi
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-ms.date: 2026-05-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-29T00:00:00Z
 document_id: f5be8284-bc52-a254-97eb-ef44b3cb002a
 document_version_independent_id: 25c499c9-c274-933d-6c56-ae126c32079e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-retention-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/messaging-records-management/default-retention-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-retention-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 582d2ce7-870d-0e43-9ba0-0404f583b1fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-retention-policy.md
 ---
 
-# Default Retention Policy in Exchange Online | Microsoft Learn
+# Default Retention Policy in Exchange Online
 
 Important
 

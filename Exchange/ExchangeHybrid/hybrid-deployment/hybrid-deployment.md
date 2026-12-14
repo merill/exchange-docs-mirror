@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Hybrid deployment procedures | Microsoft Learn
+description: Admins can learn about the steps to configure a hybrid deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/hybrid-deployment
+platformId: f8056e0f-3db3-1f78-f7db-782d6340b426
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,33 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: cbbe558d-1ae2-49ed-bd97-2013349fef35
-ms.reviewer: 
-description: Admins can learn about the steps to configure a hybrid deployment.
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2018-06-25T00:00:00Z
 document_id: 1e6af13d-f417-d8f8-f1f5-2237858f00f2
 document_version_independent_id: 481596cb-7223-19c0-42a5-768accc96b54
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/hybrid-deployment.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/hybrid-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/hybrid-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f8056e0f-3db3-1f78-f7db-782d6340b426
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/hybrid-deployment.md
 ---
 
-# Hybrid deployment procedures | Microsoft Learn
+# Hybrid deployment procedures
 
 Configuring and managing hybrid deployments are easier than ever with the latest improvements to the Hybrid Configuration wizard. You configure a hybrid deployment as the first step in either of the following scenarios:
 

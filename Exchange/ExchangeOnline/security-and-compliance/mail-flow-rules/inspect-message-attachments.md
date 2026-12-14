@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Use mail flow rules to inspect message attachments in Exchange Online | Microsoft Learn
+description: Admins can learn how to configure mail flow rules to inspect message attachments in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/inspect-message-attachments
+platformId: 796e6392-7f7a-d808-8053-32a5af2c2ec9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn how to configure mail flow rules to inspect message attachments in Exchange Online.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: 874d1c78-a8ec-4938-b388-d3208c2fa971
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2025-07-28T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 4dd230cd-1717-a932-a5c9-02db4f1b050c
 document_version_independent_id: 24dcb706-d0d9-61d3-e99d-289db401ffaa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/inspect-message-attachments.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/inspect-message-attachments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/inspect-message-attachments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 796e6392-7f7a-d808-8053-32a5af2c2ec9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/inspect-message-attachments.md
 ---
 
-# Use mail flow rules to inspect message attachments in Exchange Online | Microsoft Learn
+# Use mail flow rules to inspect message attachments in Exchange Online
 
 In cloud-based organizations, you can inspect email attachments by setting up Exchange mail flow rules (also known as transport rules). Mail flow rules allow you to examine email attachments as a part of your messaging security and compliance needs. When you inspect attachments, you can then take action on the messages based on the content or characteristics of the attachments. Here are some attachment-related tasks you can do by using mail flow rules:
 

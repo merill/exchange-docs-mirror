@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: Sender Rewriting Scheme (SRS) in Microsoft 365 | Microsoft Learn
+description: Describes Sender Rewriting Scheme (SRS) in Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/sender-rewriting-scheme
+platformId: 20b3bb8d-7b30-a720-07d0-e6ce37f2bb87
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Describes Sender Rewriting Scheme (SRS) in Office 365.
 author: Benny-54
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.localizationpriority: medium
 ms.service: exchange-online
-ms.assetid: 
-ms.reviewer: 
+ms.assetid: ''
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords: 
-ms.date: 2025-09-24T00:00:00.0000000Z
-locale: en-us
+f1.keywords: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 81a08e5b-9e6f-35d9-477d-e2c4c6921e16
 document_version_independent_id: ffd42698-bf1f-01de-c8a7-3430f8a57909
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/sender-rewriting-scheme.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/sender-rewriting-scheme
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/sender-rewriting-scheme.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7cbaac1e-1137-4825-819f-cd751d73c036
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eda7d4a5-11e2-4d6f-b379-0d496f2a17a5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 20b3bb8d-7b30-a720-07d0-e6ce37f2bb87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/sender-rewriting-scheme.md
 ---
 
-# Sender Rewriting Scheme (SRS) in Microsoft 365 | Microsoft Learn
+# Sender Rewriting Scheme (SRS) in Microsoft 365
 
 The Sender Rewriting Scheme (SRS) feature rewrites the MAIL FROM address (also known as the `5321.MailFrom` address, P1 sender, or envelope sender) for all applicable messages sent from Microsoft 365 to external recipients. SRS was added to Microsoft 365 to resolve a problem where autoforwarding is incompatible with the [Sender Policy Framework (SPF)](/en-us/defender-office-365/email-authentication-spf-configure).
 

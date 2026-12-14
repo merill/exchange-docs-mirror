@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Configure the external postmaster address in Exchange Online | Microsoft Learn
+description: Admins can learn how to configure the external postmaster email address in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/configure-external-postmaster-address
+platformId: 3e3dde48-dc6b-765d-4b9d-36922790a041
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn how to configure the external postmaster email address in Exchange Online.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: ece00da0-743b-4e26-83f5-a2eb68c7de4e
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-12-02T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 71830733-a67d-6563-d5e4-12b86872c765
 document_version_independent_id: 251fde83-4e81-e5ac-d032-b05b8a46cb9c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/configure-external-postmaster-address.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/configure-external-postmaster-address
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/configure-external-postmaster-address.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 3e3dde48-dc6b-765d-4b9d-36922790a041
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/configure-external-postmaster-address.md
 ---
 
-# Configure the external postmaster address in Exchange Online | Microsoft Learn
+# Configure the external postmaster address in Exchange Online
 
 The external postmaster address is used as the sender for system-generated messages and notifications sent to message senders that exist outside your Microsoft Exchange Online organization. An external sender is any sender that has an email address in a domain that isn't configured as an accepted domain in your organization.
 

@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Use favorite public folders in Outlook on the web in Exchange Online | Microsoft Learn
+description: In the Outlook client, users in your organization can add public folders to their Favorites folders. Then, depending on your organization's policies, they can use Outlook on the web to add those same public folders to their Favorites and perform certain functions in Outlook on the web that they use in the Outlook client.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/use-favorite-public-folders
+platformId: 3bd4b244-26fc-3f88-089b-a234a1c249e7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: In the Outlook client, users in your organization can add public folders to their Favorites folders. Then, depending on your organization's policies, they can use Outlook on the web to add those same public folders to their Favorites and perform certain functions in Outlook on the web that they use in the Outlook client.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: f6f1db72-4465-4eb8-b525-ac2c1fa10a69
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: outlook
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2018-06-25T00:00:00Z
 document_id: 1322ea00-e4ee-5858-c224-c8b886f6a7d0
 document_version_independent_id: 059da329-0f7f-cd54-31d7-cdec5eda9141
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/use-favorite-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/use-favorite-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/use-favorite-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 3bd4b244-26fc-3f88-089b-a234a1c249e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/use-favorite-public-folders.md
 ---
 
-# Use favorite public folders in Outlook on the web in Exchange Online | Microsoft Learn
+# Use favorite public folders in Outlook on the web in Exchange Online
 
 In the Outlook client, users in your organization can add public folders to their **Favorites** folders. Then, depending on your organization's policies, they can use Outlook on the web or the new Outlook for Windows to add those same public folders to their Favorites and perform certain functions in Outlook on the web that they use in the Outlook client.
 

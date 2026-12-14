@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Simplify the Outlook Web App URL for Microsoft 365 or Office 365 Hybrid | Microsoft Learn
+description: Learn how to configure a URL for Outlook on the web (Outlook Web App) for cloud mailbox users in a hybrid environment.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/simplify-owa-url
+platformId: 97b942ed-2796-7365-645c-799d2f502928
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: how-to
 ms.service: exchange-server-it-pro
@@ -23,37 +26,25 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: 19449aee-3796-4298-90c6-c7579b8d2f7a
-ms.reviewer: 
-description: Learn how to configure a URL for Outlook on the web (Outlook Web App) for cloud mailbox users in a hybrid environment.
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2018-06-25T00:00:00Z
 document_id: f30c4fd6-0e69-cb9a-6a21-327f0ebae3a7
 document_version_independent_id: d0217aa4-a37b-8837-4310-108fbf533a5d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/simplify-owa-url.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/simplify-owa-url
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/simplify-owa-url.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 97b942ed-2796-7365-645c-799d2f502928
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/simplify-owa-url.md
 ---
 
-# Simplify the Outlook Web App URL for Microsoft 365 or Office 365 Hybrid | Microsoft Learn
+# Simplify the Outlook Web App URL for Microsoft 365 or Office 365 Hybrid
 
 Learn how to configure a URL for Outlook on the web (Outlook Web App) for cloud mailbox users in a hybrid environment.
 

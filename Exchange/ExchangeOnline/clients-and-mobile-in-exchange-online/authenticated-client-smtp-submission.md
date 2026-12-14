@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Enable or disable SMTP AUTH in Exchange Online | Microsoft Learn
+description: 'Summary: An overview of SMTP AUTH in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission
-Manager: tmechelke
+platformId: 4327484b-3daa-be3c-c706-4f8722f47cdf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: An overview of SMTP AUTH in Exchange Online.'
 ms.topic: how-to
 author: srvar
 ms.author: srvar
-ms.assetid: 
+ms.assetid: ''
 ms.reviewer: akprakash
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: tmechelke
+ms.date: 2026-09-16T00:00:00Z
 document_id: 4f463d2b-dfa3-1061-4e34-01fdfd8b5032
 document_version_independent_id: a1d6d284-1c4c-438d-caaa-b06f7a7fb8a8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 4327484b-3daa-be3c-c706-4f8722f47cdf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission.md
 ---
 
-# Enable or disable SMTP AUTH in Exchange Online | Microsoft Learn
+# Enable or disable SMTP AUTH in Exchange Online
 
 SMTP client email submissions (also known as *authenticated SMTP submissions* or *SMTP AUTH*) are used in the following scenarios in Office 365 and Microsoft 365:
 

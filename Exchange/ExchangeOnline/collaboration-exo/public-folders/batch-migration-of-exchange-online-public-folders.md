@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Use batch migration to migrate Exchange Online public folders to Microsoft 365 Groups | Microsoft Learn
+description: How to move your Exchange Online public folders to Microsoft 365 Groups.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/batch-migration-of-exchange-online-public-folders
+platformId: 2be212b5-c856-9b09-c66d-4521dbc09dd7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
 ms.service: exchange-online
 ms.assetid: e0be0727-f27f-4673-8a6f-af6ab5dbdace
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - Strat_EX_EXOBlocker
 - exchange-online
 - M365-email-calendar
-description: How to move your Exchange Online public folders to Microsoft 365 Groups.
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-06-03T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-12-03T00:00:00Z
 document_id: 8a64bc33-37b2-5448-76b4-ec6bdb7a5f5a
 document_version_independent_id: 1da420e5-5ad8-3484-5a3b-5f1d44ca97f0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-exchange-online-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/batch-migration-of-exchange-online-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-exchange-online-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 2be212b5-c856-9b09-c66d-4521dbc09dd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-exchange-online-public-folders.md
 ---
 
-# Use batch migration to migrate Exchange Online public folders to Microsoft 365 Groups | Microsoft Learn
+# Use batch migration to migrate Exchange Online public folders to Microsoft 365 Groups
 
 **Summary**: How to move your Exchange Online public folders to Microsoft 365 Groups.
 

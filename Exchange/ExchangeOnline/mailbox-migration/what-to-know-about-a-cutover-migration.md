@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: What you need to know about a cutover email migration in Exchange Online | Microsoft Learn
+description: Learn what happens and what you need to do to prepare for a cutover migration to Microsoft 365 and Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/what-to-know-about-a-cutover-migration
+platformId: 3b1541e6-17a8-e5f0-0212-ea761252958d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 961978ef-f434-472d-a811-1801733869da
-ms.reviewer: 
-description: Learn what happens and what you need to do to prepare for a cutover migration to Microsoft 365 and Office 365.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,39 +30,30 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - O365E_ExchSetupMigrStepsCutover
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 7da1d7fb-89d4-855c-93ca-c7927128dc04
 document_version_independent_id: d5a90737-6486-5f9a-2a64-6be76c97838c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/what-to-know-about-a-cutover-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/what-to-know-about-a-cutover-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/what-to-know-about-a-cutover-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 3b1541e6-17a8-e5f0-0212-ea761252958d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/what-to-know-about-a-cutover-migration.md
 ---
 
-# What you need to know about a cutover email migration in Exchange Online | Microsoft Learn
+# What you need to know about a cutover email migration in Exchange Online
 
 As part of a Microsoft 365 or Office 365 deployment, you can migrate the contents of user mailboxes from a source email system to Microsoft 365 or Office 365. When you do this all at one time, it's called a cutover migration. Additionally, this migration method moves mail users, mail contacts, and mail-enabled groups with their membership. Choosing a cutover migration is suggested when:
 

@@ -1,53 +1,46 @@
 ---
-layout: Conceptual
 title: Reply-all storm protection report in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Reply-all storm protection report in the new Exchange admin center to identify and troubleshoot mail flow in your email domains.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/reply-all-storm-protection-report
+platformId: ed67f405-8640-ad02-37dd-b3bab91fe563
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: Benny-54
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn how to use the Reply-all storm protection report in the new Exchange admin center to identify and troubleshoot mail flow in your email domains.
-ms.date: 2022-02-24T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: bff78b83-f707-3b06-9c52-3eeff269ab0c
 document_version_independent_id: c8693d47-49c8-0fe0-ff66-52921f006281
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/reply-all-storm-protection-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/reply-all-storm-protection-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/reply-all-storm-protection-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ed67f405-8640-ad02-37dd-b3bab91fe563
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/reply-all-storm-protection-report.md
 ---
 
-# Reply-all storm protection report in the new EAC in Exchange Online | Microsoft Learn
+# Reply-all storm protection report in the new EAC in Exchange Online
 
 The Reply-all storm protection report in the new Exchange admin center (new EAC), **Reports** &gt; **Mail flow** section displays information about detected reply-all storms in your organization and the reply-all messages that were blocked.
 

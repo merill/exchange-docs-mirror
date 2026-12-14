@@ -1,60 +1,52 @@
 ---
-layout: Conceptual
 title: Troubleshoot a hybrid deployment | Microsoft Learn
+description: Admins can learn about common issues in Exchange hybrid deployments and how to fix them.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/troubleshoot-a-hybrid-deployment
+platformId: ea6e4c5e-6b67-f580-3e73-f782f22722d0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: troubleshooting-general
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - Hybrid
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: bbae72f3-6a1e-4cbf-80da-d8f73d969c6b
-ms.reviewer: 
-description: Admins can learn about common issues in Exchange hybrid deployments and how to fix them.
-ms.date: 2025-10-28T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-28T00:00:00Z
 document_id: bbe9b5a0-e41d-b92a-b221-cc12a3945618
 document_version_independent_id: 6ff00d15-7376-c2b6-0d3f-c71a5ff1c7dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/troubleshoot-a-hybrid-deployment.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/troubleshoot-a-hybrid-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/troubleshoot-a-hybrid-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: ea6e4c5e-6b67-f580-3e73-f782f22722d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/troubleshoot-a-hybrid-deployment.md
 ---
 
-# Troubleshoot a hybrid deployment | Microsoft Learn
+# Troubleshoot a hybrid deployment
 
 Configuring an Exchange hybrid deployment with the Hybrid Configuration wizard greatly reduces potential problems with the hybrid deployment. However, there are some typical areas outside the scope of the Hybrid Configuration wizard that, if misconfigured, might present problems. This article discusses the following common problem areas and outlines basic steps to verify or correct issues:
 

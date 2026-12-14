@@ -1,59 +1,52 @@
 ---
-layout: Conceptual
 title: Best practices for configuring mail flow rules in Exchange Online | Microsoft Learn
+description: Learn about the recommendations for mail flow rules in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/configuration-best-practices
+platformId: 3f2002d8-4cf1-5645-cf7c-7e78a5cb4c25
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about the recommendations for mail flow rules in Exchange Online.
 ms.topic: best-practice
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: abd863c3-c0ce-42f3-9470-a573adc3cbba
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-05-31T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-07T00:00:00Z
 document_id: afb24bb1-b515-0aa4-2164-c8ea3360562f
 document_version_independent_id: f1179e68-e17b-c287-3709-a2d098417e66
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/configuration-best-practices.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/configuration-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/configuration-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 3f2002d8-4cf1-5645-cf7c-7e78a5cb4c25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/configuration-best-practices.md
 ---
 
-# Best practices for configuring mail flow rules in Exchange Online | Microsoft Learn
+# Best practices for configuring mail flow rules in Exchange Online
 
-In cloud-based organizations, follow these best practice recommendations for Exchange mail flow rules (also known as transport rules) in order to avoid common configuration errors. Each recommendation links to a article with an example and step-by-step instructions.
+In cloud-based organizations, follow these best practice recommendations for Exchange mail flow rules (also known as transport rules) in order to avoid common configuration errors. Each recommendation links to an article with an example and step-by-step instructions.
 
 ## Test your rules
 
@@ -64,7 +57,7 @@ To make sure unexpected things don't happen to email messages, and to make sure 
 Make sure your rule applies only to the messages you intend it to. For example:
 
 - **Restrict a rule to messages either coming into or going out of the organization**: By default, a new rule applies to messages that are sent by **and** received by people in your organization. So if you want the rule to apply only one way, be sure to specify that in the conditions for the rule. For examples, see [Use mail flow rules for attachment blocking scenarios in Exchange Online](common-attachment-blocking-scenarios)
-- **Restrict a rule based on the sender's or receiver's domain**: By default, a new rule applies to messages sent from or received by any domain. Sometimes you want a rule to apply to all domains except for one, or to just one domain. See [Create sender blocklists for cloud mailboxes](/en-us/defender-office-365/create-block-sender-lists-in-office-365).
+- **Restrict a rule based on the sender's or recipient's domain**: By default, a new rule applies to messages sent from or received by any domain. Sometimes you want a rule to apply to all domains except for one, or to just one domain. See [Create sender blocklists for cloud mailboxes](/en-us/defender-office-365/create-block-sender-lists-in-office-365).
 
 For a complete list of all the conditions and exceptions that are available for mail flow rules, see [Mail flow rule conditions and exceptions (predicates) in Exchange Online](conditions-and-exceptions).
 
@@ -106,8 +99,8 @@ To learn how to specify patterns using regular expressions, see [Regular Express
 
 ## Don't chain DLP rule actions and mail flow rule conditions
 
-In the transport pipeline, mail flow rules evaluate and act on message before DLP rules. Once a message has been evaluated by mail flow rules, the message isn't evaluated or acted upon by mail flow rules again during delivery.
+In the transport pipeline, mail flow rules evaluate and act on a message before DLP rules. Once a message has been evaluated by mail flow rules, the message isn't evaluated or acted upon by mail flow rules again during delivery.
 
 If a DLP rule changes message properties that affect delivery (for example, by adding recipients), the message is resubmitted into the transport pipeline for delivery. Mail flow rules don't evaluate the message again, because the message has already been evaulated.
 
-So, if a DLP rule add recipients to a message, the message containing those new recipients isn't evaluated by mail flow rules.
+So, if a DLP rule adds recipients to a message, the message containing those new recipients isn't evaluated by mail flow rules.

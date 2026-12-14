@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: 'Outlook for iOS and Android in Exchange Online: FAQ | Microsoft Learn'
+description: Learn about the most common questions asked by customers and administrators about using Outlook for iOS and Android with Exchange Online and Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android-faq
+platformId: d8952b13-06a9-7ffb-1b59-25469030cef0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about the most common questions asked by customers and administrators about using Outlook for iOS and Android with Exchange Online and Microsoft 365 or Office 365.
 ms.topic: faq
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: 747d4875-4b81-4b10-a206-fc2cbab83314
 ms.collection:
 - exchange-online
@@ -23,34 +25,27 @@ ms.collection:
 ms.reviewer: akprakash
 audience: ITPro
 ms.service: outlook
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
+manager: serdars
 ms.custom: seo-marvel-apr2020
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-31T00:00:00Z
 document_id: 398ae9a4-c12a-bbac-80b5-570b653867a5
 document_version_independent_id: ad0617f6-897a-2f94-b109-a5fb6e6f31c1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android-faq.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android-faq.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: d8952b13-06a9-7ffb-1b59-25469030cef0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-for-ios-and-android/outlook-for-ios-and-android-faq.md
 ---
 
-# Outlook for iOS and Android in Exchange Online: FAQ | Microsoft Learn
+# Outlook for iOS and Android in Exchange Online: FAQ
 
 **Summary**: This article covers the most common questions asked by customers and administrators about using Outlook for iOS and Android with Exchange Online and Microsoft 365 or Office 365.
 

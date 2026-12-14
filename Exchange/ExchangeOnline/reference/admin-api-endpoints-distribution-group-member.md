@@ -1,54 +1,49 @@
 ---
-layout: Conceptual
 title: DistributionGroupMember endpoint | Microsoft Learn
+description: Learn about the DistributionGroupMember endpoint in the Exchange Online Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/admin-api-endpoints-distribution-group-member
-Manager: bagol
+platformId: 6a2174fb-8bf3-a56a-85a7-4ce4c6535dc3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: chrisda
 ms.author: chrisda
+manager: bagol
 ms.reviewer: vivepai
-description: Learn about the DistributionGroupMember endpoint in the Exchange Online Admin API.
-ms.collection:
-- exchange-online
-search.appverid: 
+ms.collection: exchange-online
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-25T00:00:00Z
 document_id: 56a5d606-678b-3ce5-bacd-965690c4230b
 document_version_independent_id: 678bad10-43e5-bddf-4446-ccd594f8f48f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-distribution-group-member.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/admin-api-endpoints-distribution-group-member
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/admin-api-endpoints-distribution-group-member.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 6a2174fb-8bf3-a56a-85a7-4ce4c6535dc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-distribution-group-member.md
 ---
 
-# DistributionGroupMember endpoint | Microsoft Learn
+# DistributionGroupMember endpoint
 
 Note
 

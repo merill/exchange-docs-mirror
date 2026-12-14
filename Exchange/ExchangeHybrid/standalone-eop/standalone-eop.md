@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins can learn about using the Built-in security add-on for on-premises mailboxes, including hybrid environments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/standalone-eop
-Manager: deniseb
+platformId: d40ce79e-fd09-63c0-0085-e405ad79217d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2025-12-11T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-09T00:00:00Z
 audience: ITPro
 ms.topic: overview
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn about using the Built-in security add-on for on-premises mailboxes, including hybrid environments.
+ms.assetid: ''
 ms.service: exchange-online
-locale: en-us
 document_id: 99f5438a-2743-f7cd-037c-805971181fe7
 document_version_independent_id: f3c85cbb-19fc-1c72-ce21-5af06966f326
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/standalone-eop.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/standalone-eop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/standalone-eop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: d40ce79e-fd09-63c0-0085-e405ad79217d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/standalone-eop.md
 ---
 
-# Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Built-in security add-on for on-premises mailboxes
 
 The built-in security features for all cloud mailboxes are present in all organizations with cloud mailboxes and help protect your cloud organization against malware, spam, and phishing (spoofing). For more information, see [Built-in security features for all cloud mailboxes](/en-us/defender-office-365/eop-about).
 
-But, these same security features are also available to on-premises email organizations without cloud mailboxes as a separate subscription named **the Built-in security add-on for on-premises mailboxes**. The on-premises email organization can use Microsoft Exchange or other SMTP email products.
+Organizations with on-premises email environments and no cloud mailboxes can use **the Built-in security add-on for on-premises mailboxes** as a separate subscription. The add-on provides core email security features, including anti-malware, anti-spam, and anti-phishing protection. However, some features available for Exchange Online mailboxes aren't supported for on-premises mailboxes. The on-premises email organization can use Microsoft Exchange or other SMTP email products.
 
 Tip
 

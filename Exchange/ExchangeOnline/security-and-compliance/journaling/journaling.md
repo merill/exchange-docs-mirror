@@ -1,59 +1,52 @@
 ---
-layout: Conceptual
 title: Journaling in Exchange Online | Microsoft Learn
+description: Learn how to use journaling in Exchange Online to meet compliance needs or integrate with third-party solutions. Discover best practices and important considerations for secure email archiving.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/journaling/journaling
-Manager: laurawi
+platformId: 5d650127-80be-5e78-5e37-2f572700f6cc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to use journaling in Exchange Online to meet compliance needs or integrate with third-party solutions. Discover best practices and important considerations for secure email archiving.
 ms.topic: article
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: 1e7df155-02a3-4daf-94f9-8ea46f041a3a
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
+manager: laurawi
 ai-usage: ai-assisted
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: b8d4ec80-7a55-398a-22e9-3f5df24a867b
 document_version_independent_id: 4543c414-41d1-b8fe-8a58-4dc61ccf61ff
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/journaling/journaling.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/journaling/journaling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/journaling/journaling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5d650127-80be-5e78-5e37-2f572700f6cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/journaling/journaling.md
 ---
 
-# Journaling in Exchange Online | Microsoft Learn
+# Journaling in Exchange Online
 
 Important
 

@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: 'Exchange Hybrid: Microsoft Copilot and on-premises mailboxes | Microsoft Learn'
+description: This article provides Microsoft's support statement for Microsoft Copilot and on-premises mailboxes and summarizes the expected behavior of Copilot in an Exchange Hybrid environment by Outlook type, license assignment, and mailbox location.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/exchange-hybrid-and-copilot-behaviour
-Manager: dansimp
+platformId: e672d4ad-c20b-d3a8-3456-99c23e39d8dd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: tracyp
+ms.author: dansimp
 author: MSFTTracyP
-f1.keywords:
-- NOCSH
+manager: dansimp
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: article
 ms.service: exchange-server-it-pro
@@ -26,35 +29,25 @@ ms.collection:
 - M365-email-calendar
 - magic-ai-copilot
 ms.assetid: ecc0a687-6c05-47bd-a079-a43d83cba9ea
-ms.reviewer: 
-description: This article provides Microsoft's support statement for Microsoft Copilot and on-premises mailboxes and summarizes the expected behavior of Copilot in an Exchange Hybrid environment by Outlook type, license assignment, and mailbox location.
-ms.date: 2025-11-20T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-11-20T00:00:00Z
 document_id: 05490ff6-981c-82b3-0180-40465010779f
 document_version_independent_id: 1e5edcde-96fc-e4e7-b4ae-c85317f887df
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/exchange-hybrid-and-copilot-behaviour.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/exchange-hybrid-and-copilot-behaviour
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/exchange-hybrid-and-copilot-behaviour.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: e672d4ad-c20b-d3a8-3456-99c23e39d8dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/exchange-hybrid-and-copilot-behaviour.md
 ---
 
-# Exchange Hybrid: Microsoft Copilot and on-premises mailboxes | Microsoft Learn
+# Exchange Hybrid: Microsoft Copilot and on-premises mailboxes
 
 Microsoft Copilot is cloud-based and has no access to on-premises mailboxes. There are hybrid deployment scenarios where a user with a primary mailbox on-premises also has access to Microsoft 365 services and Microsoft Copilot, but in those scenarios, because the primary mailbox is located on-premises and not in the cloud, grounding Copilot with mailbox content, including calendar information, is not supported.
 

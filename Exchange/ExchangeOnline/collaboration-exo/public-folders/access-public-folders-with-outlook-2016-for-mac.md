@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Accessing public folders with Outlook 2016 for Mac in Exchange Online | Microsoft Learn
+description: 'Summary: The most recent supported Exchange topologies that allow users to access public folders with Outlook 2016 for Mac.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/access-public-folders-with-outlook-2016-for-mac
+platformId: 3262e551-ec93-3f1f-9f81-618cf4ffefcf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: The most recent supported Exchange topologies that allow users to access public folders with Outlook 2016 for Mac.'
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: bc9b8226-bd8b-4edc-882b-4f19cfe118eb
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: outlook
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2018-06-25T00:00:00Z
 document_id: c87dbcfc-27e1-fe2f-6414-064aad816237
 document_version_independent_id: d7bce5a2-0f22-7140-80d4-a1a2e7ce0649
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/access-public-folders-with-outlook-2016-for-mac.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/access-public-folders-with-outlook-2016-for-mac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/access-public-folders-with-outlook-2016-for-mac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 3262e551-ec93-3f1f-9f81-618cf4ffefcf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/access-public-folders-with-outlook-2016-for-mac.md
 ---
 
-# Accessing public folders with Outlook 2016 for Mac in Exchange Online | Microsoft Learn
+# Accessing public folders with Outlook 2016 for Mac in Exchange Online
 
 **Summary**: The most recent supported Exchange topologies that allow users to access public folders with Outlook 2016 for Mac.
 

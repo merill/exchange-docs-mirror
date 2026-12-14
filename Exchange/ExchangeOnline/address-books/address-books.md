@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Address books in Exchange Online | Microsoft Learn
+description: Admins can learn about the different methods that Exchange Online uses to organize and configure email addresses.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/address-books
+platformId: 173dc907-8352-7f45-83bc-689bdc209685
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about the different methods that Exchange Online uses to organize and configure email addresses.
 ms.topic: article
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 7c90d413-f978-4af5-8bc5-6b86d897edc3
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-27T00:00:00Z
 document_id: c849fac4-0ec2-9f45-5cdc-8a9bf1ea91e5
 document_version_independent_id: 6e641fc4-a02e-ace0-8875-7ee60b3a55ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-books.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/address-books
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/address-books.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 173dc907-8352-7f45-83bc-689bdc209685
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-books.md
 ---
 
-# Address books in Exchange Online | Microsoft Learn
+# Address books in Exchange Online
 
 Exchange Online uses address books to organize and store email address information for recipients in the organization. The topics that will help you learn about and configure email addresses and address books in Exchange Online are described in the following table.
 

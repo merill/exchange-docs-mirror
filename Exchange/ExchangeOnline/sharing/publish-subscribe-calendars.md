@@ -1,58 +1,49 @@
 ---
-layout: Conceptual
 title: Publish and subscribe to calendars in Exchange Online | Microsoft Learn
+description: Learn how to configure anonymous calendar publishing, distribute HTML or ICS links, subscribe to published calendars, and troubleshoot access.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/publish-subscribe-calendars
-Manager: dcscontentpm
+platformId: 63a1dab6-9632-7596-720b-32bc6bd74dc2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: sharing
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to configure anonymous calendar publishing, distribute HTML or ICS links, subscribe to published calendars, and troubleshoot access.
 author: Cloud-Writer
 ms.author: meerak
+manager: dcscontentpm
 audience: ITPro
 ms.reviewer: shanefe
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-27T00:00:00Z
 document_id: 953fe4f6-6b4a-ad61-0ac3-2f0adc816426
 document_version_independent_id: 29588e6e-b781-2ec4-0cae-1ccd3cbf013a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/publish-subscribe-calendars.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/publish-subscribe-calendars
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/publish-subscribe-calendars.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 63a1dab6-9632-7596-720b-32bc6bd74dc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/publish-subscribe-calendars.md
 ---
 
-# Publish and subscribe to calendars in Exchange Online | Microsoft Learn
+# Publish and subscribe to calendars in Exchange Online
 
 Calendar publishing provides an anonymous, internet-accessible view of a calendar. A published calendar can be viewed in a browser through an HTML link or subscribed to through an ICS link. The subscribing service periodically retrieves data from the ICS endpoint.
 

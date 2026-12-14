@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: EAC in Exchange Online - Get to EAC and Features in Exchange Online | Microsoft Learn
+description: Learn about the features in EAC.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/features-in-new-eac
+platformId: 35671b9b-43a9-5ac9-e59a-3bf263e80ccb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about the features in EAC.
 ms.topic: overview
 author: Benny-54
-ms.author: serdars
-ms.assetid: 
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.author: adbhale
+ms.assetid: ''
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2021-04-14T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: b729e505-d40d-fb06-1b01-ffa2a618b90b
 document_version_independent_id: 05990383-f705-f8ad-ec30-a69f5503cb74
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/features-in-new-eac.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: features-in-new-eac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/features-in-new-eac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 35671b9b-43a9-5ac9-e59a-3bf263e80ccb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/features-in-new-eac.md
 ---
 
-# EAC in Exchange Online - Get to EAC and Features in Exchange Online | Microsoft Learn
+# EAC in Exchange Online - Get to EAC and Features in Exchange Online
 
 The Exchange admin center (EAC) is simple and accessible, and it enables you to perform tasks like restoring mailboxes, migrating data, and much more.
 

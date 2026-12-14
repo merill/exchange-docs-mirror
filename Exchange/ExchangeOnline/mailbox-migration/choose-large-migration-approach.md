@@ -1,47 +1,46 @@
 ---
-layout: Conceptual
 title: Choose a large mailbox migration approach to Microsoft 365 | Microsoft Learn
+description: Learn how to choose a large mailbox migration approach before migrating to Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/choose-large-migration-approach
-Manager: aleeming
+platformId: 220d353b-002c-9e76-7d75-1b121568b367
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: rahu
 author: rahu-microsoft
+manager: aleeming
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to choose a large mailbox migration approach before migrating to Exchange Online.
-ms.date: 2026-08-26T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-08-26T00:00:00Z
 document_id: 6720bdd0-2bd1-a119-d128-5209e3977d38
 document_version_independent_id: 0cb0406f-9f12-8a59-8f33-12f5d550b2a6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/choose-large-migration-approach.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/choose-large-migration-approach
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/choose-large-migration-approach.md
-platformId: 220d353b-002c-9e76-7d75-1b121568b367
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/choose-large-migration-approach.md
 ---
 
-# Choose a large mailbox migration approach to Microsoft 365 | Microsoft Learn
+# Choose a large mailbox migration approach to Microsoft 365
 
 Large mailbox migrations require additional planning because mailbox data might exceed the storage capacity of a single Exchange Online mailbox or require specialized migration procedures. This article helps you choose the appropriate migration approach based on the source system, mailbox characteristics, and migration requirements.
 

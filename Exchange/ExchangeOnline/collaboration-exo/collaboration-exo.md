@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Collaboration in Exchange Online | Microsoft Learn
+description: Microsoft 365 or Office 365 and Exchange Online provide several features that can help your end users easily collaborate in email.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/collaboration-exo
+platformId: fda6cfb4-bab5-5880-aa50-60389e372350
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Microsoft 365 or Office 365 and Exchange Online provide several features that can help your end users easily collaborate in email.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: 7d433daa-c68f-4441-b2f5-1280991185c2
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-09-08T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: 4bd8e7d2-4bf8-46e2-480f-9eca0c71cb65
 document_version_independent_id: 60583132-eadf-5119-fc52-495cec0ba1f5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/collaboration-exo.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/collaboration-exo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/collaboration-exo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: fda6cfb4-bab5-5880-aa50-60389e372350
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/collaboration-exo.md
 ---
 
-# Collaboration in Exchange Online | Microsoft Learn
+# Collaboration in Exchange Online
 
 Microsoft 365 or Office 365 and Exchange Online provide several features that can help your end users easily collaborate in email.
 

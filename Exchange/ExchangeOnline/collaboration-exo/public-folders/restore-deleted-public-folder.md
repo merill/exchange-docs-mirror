@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Restore a deleted public folder in Exchange Online | Microsoft Learn
+description: 'Summary: This article describes how to restore a public folder that was previously deleted in Exchange Online'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/restore-deleted-public-folder
+platformId: 0d75e68e-868d-6693-d1d2-15adac61d9a7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.topic: how-to
 author: AshaIyengar21
 ms.service: exchange-online
-ms.reviewer: 
-ms.collection:
-- exchange-online
-description: 'Summary: This article describes how to restore a public folder that was previously deleted in Exchange Online'
+ms.reviewer: ''
+ms.collection: exchange-online
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-09-09T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-12-03T00:00:00Z
 document_id: c512b78f-0b0e-2a19-9537-820c7643fd0b
 document_version_independent_id: eba02b04-6cd1-e3ed-1c82-171049c7719b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/restore-deleted-public-folder.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/restore-deleted-public-folder
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/restore-deleted-public-folder.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 0d75e68e-868d-6693-d1d2-15adac61d9a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/restore-deleted-public-folder.md
 ---
 
-# Restore a deleted public folder in Exchange Online | Microsoft Learn
+# Restore a deleted public folder in Exchange Online
 
 This article walks you through the steps to restore a deleted public folder in Exchange Online.
 

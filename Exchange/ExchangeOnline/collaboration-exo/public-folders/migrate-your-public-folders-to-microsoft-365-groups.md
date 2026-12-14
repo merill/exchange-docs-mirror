@@ -1,56 +1,51 @@
 ---
-layout: Conceptual
 title: Migrate your public folders to Microsoft 365 Groups in Exchange Online | Microsoft Learn
+description: "Summary: Why you should or shouldn't migrate your public folders to Microsoft 365 Groups."
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/migrate-your-public-folders-to-microsoft-365-groups
-Manager: dansimp
+platformId: 85c76b0d-8fa1-bc50-c890-381a2e675442
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: "Summary: Why you should or shouldn't migrate your public folders to Microsoft 365 Groups."
 ms.topic: upgrade-and-migration-article
 author: Dansimp
 ms.author: dansimp
 ms.assetid: d89e727b-675a-4623-b572-260f8b44b966
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - Strat_EX_EXOBlocker
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-11-25T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2026-11-25T00:00:00Z
 document_id: 4535954e-cc74-c4a4-1405-bfc46ade32eb
 document_version_independent_id: a57944ba-9836-67eb-6849-9f9c01820777
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/migrate-your-public-folders-to-microsoft-365-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/migrate-your-public-folders-to-microsoft-365-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/migrate-your-public-folders-to-microsoft-365-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 85c76b0d-8fa1-bc50-c890-381a2e675442
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/migrate-your-public-folders-to-microsoft-365-groups.md
 ---
 
-# Migrate your public folders to Microsoft 365 Groups in Exchange Online | Microsoft Learn
+# Migrate your public folders to Microsoft 365 Groups in Exchange Online
 
 **Summary**: Why you should or shouldn't migrate your public folders to Microsoft 365 Groups.
 

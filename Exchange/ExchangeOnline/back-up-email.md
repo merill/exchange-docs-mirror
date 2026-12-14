@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Back up email in Exchange Online | Microsoft Learn
+description: Admins can learn about the deleted message recovery options and high-level methods that Exchange Online uses to protect mailbox data.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/back-up-email
+platformId: e1d3771e-0cb7-6a90-3399-ee870cc1761a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about the deleted message recovery options and high-level methods that Exchange Online uses to protect mailbox data.
 ms.topic: article
-author: AshaIyengar21
-ms.author: serdars
+author: Srividyavaranasi
+ms.author: srvar
 ms.assetid: 94d2f62e-5d43-4200-b7ce-33b1f41f1d59
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-08T00:00:00Z
 document_id: 39a1f3ef-3137-603e-65ed-41a0fbd0cbb2
 document_version_independent_id: c2bcddd7-cca5-3118-b810-12fda87b195f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/back-up-email.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: back-up-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/back-up-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e1d3771e-0cb7-6a90-3399-ee870cc1761a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/back-up-email.md
 ---
 
-# Back up email in Exchange Online | Microsoft Learn
+# Back up email in Exchange Online
 
 One of the questions we often hear is "How does Exchange Online back up my data?" You may be asking this because you're concerned about how to recover your data if there is a failure. Alternatively, you may be wondering how to recover your data if it gets accidentally deleted. This topic answers these questions.
 
@@ -75,7 +70,7 @@ For more information about how admins can recover deleted items in Exchange Onli
 
 Note
 
-Point in time restoration of mailbox items is out of scope for the Exchange Online service, though there might be third-party solutions available that provide this functionality. Exchange Online offers great retention and recovery support for your organization's email infrastructure, and your mailbox data is available when you need it, no matter what happens. For more information about additional options, see the following topics:
+Exchange Online provides built-in recovery options for deleted mailbox items. For additional protection, organizations can use Microsoft 365 Backup to recover supported Exchange Online mailbox content from previous restore points, including modified or deleted items. Exchange Online offers great retention and recovery support for your organization's email infrastructure, and your mailbox data is available when you need it, no matter what happens. For more information about additional options, see the following topics:
 
 - [High availability and business continuity](/en-us/office365/servicedescriptions/exchange-online-service-description/high-availability-and-business-continuity)
 - [Exchange Online service description](/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-service-description)
@@ -85,13 +80,13 @@ Point in time restoration of mailbox items is out of scope for the Exchange Onli
 
 ## How do users backup Outlook data?
 
-Exchange Online does not provide a way to perform a traditional backup of mailboxes. That is, there is no way to restore a mailbox to the state the mailbox was in when the backup was taken.
+Exchange Online includes built-in data resiliency and recovery capabilities. Organizations requiring additional backup protection can use Microsoft 365 Backup to protect supported user and shared mailboxes. Microsoft 365 Backup supports restoring modified or deleted mailbox items from available recovery points rather than rolling back an entire mailbox to its exact previous state.
 
-However, if you need to provide additional storage for user emails, the best way is to use Exchange Online Archiving. Using Outlook to backup data into PST files isn't recommended due to the loss of discoverability and control of the content.
+If you need to provide additional storage for user emails, the best way is to use Exchange Online Archiving. Using Outlook to backup data into PST files isn't recommended due to the loss of discoverability and control of the content.
 
 For more information about Exchange Online Archiving, see:
 
-- [Enable archive mailboxes in the compliance portal](/en-us/purview/enable-archive-mailboxes)
+- [Enable archive mailboxes for Microsoft 365](/en-us/purview/enable-archive-mailboxes)
 - [Auto-expanding archiving in Office 365](/en-us/purview/autoexpanding-archiving)
 
 For more information about the licensing requirements for Exchange Online Archiving, see the [Exchange Online Archiving service description](/en-us/office365/servicedescriptions/exchange-online-archiving-service-description/exchange-online-archiving-service-description).
@@ -102,7 +97,7 @@ To learn how the service is protected using Data Resiliency, see [Exchange Onlin
 
 ## When Can I Restore Outlook data on a Microsoft 365 or Office 365 account without a license?
 
-After the expiration or removal of a Microsoft 365 or Office 365 license, your data is not **instantly** removed. The default retention time is 30 days; this means that you can renew or backup your data into PST before the data is entirely removed from Microsoft 365 or Office 365.
+When an Exchange Online license is removed or expires, a regular user mailbox without a hold is immediately disconnected and becomes inaccessible. Administrators can reconnect the mailbox by reassigning an Exchange Online license within 30 days of license removal. After 30 days, Exchange Online permanently deletes the mailbox, and it can no longer be recovered through the standard mailbox recovery process. To export mailbox data to a PST file, restore access to the mailbox before performing the export.
 
 ## How do users restore Outlook data?
 

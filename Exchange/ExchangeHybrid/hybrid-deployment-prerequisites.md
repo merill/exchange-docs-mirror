@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Hybrid deployment prerequisites | Microsoft Learn
+description: What your Exchange environment needs before you can set up a hybrid deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment-prerequisites
+platformId: 31d2cb84-944a-e2b1-1b4a-979f4db2606d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -25,37 +28,25 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: e7454db0-fed4-4662-8890-9501126b1ba2
-ms.reviewer: 
-description: What your Exchange environment needs before you can set up a hybrid deployment.
-ms.date: 2026-10-13T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2026-10-13T00:00:00Z
 document_id: a2ddce84-2ec9-3744-1a3f-20303275affa
 document_version_independent_id: 2c5ba0fc-80c4-8de0-61ba-5e73bf558766
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment-prerequisites.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment-prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 31d2cb84-944a-e2b1-1b4a-979f4db2606d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment-prerequisites.md
 ---
 
-# Hybrid deployment prerequisites | Microsoft Learn
+# Hybrid deployment prerequisites
 
 Before you create and configure a hybrid deployment using the Hybrid Configuration wizard, your existing on-premises Exchange organization needs to meet certain requirements. If you don't meet these requirements, you won't be able to complete the steps within the Hybrid Configuration wizard and you won't be able to configure a hybrid deployment between your on-premises Exchange organization and Exchange Online.
 

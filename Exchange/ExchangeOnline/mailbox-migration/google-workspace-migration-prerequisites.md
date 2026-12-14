@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Google Workspace migration prerequisites in Exchange Online | Microsoft Learn
+description: Procedures that must be performed prior to initiating manual or automated migration to google workspace
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/google-workspace-migration-prerequisites
+platformId: 24b98e10-963e-3686-7ae0-8def9b3578b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: lusassl
 author: AshaIyengar21
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Procedures that must be performed prior to initiating manual or automated migration to google workspace
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2023-08-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-08-16T00:00:00Z
 document_id: c323234c-54e5-b8ac-2473-f7fa2c81a851
 document_version_independent_id: ba7eba66-9871-c6d6-326e-2fdbf9f84734
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/google-workspace-migration-prerequisites.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/google-workspace-migration-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/google-workspace-migration-prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 24b98e10-963e-3686-7ae0-8def9b3578b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/google-workspace-migration-prerequisites.md
 ---
 
-# Google Workspace migration prerequisites in Exchange Online | Microsoft Learn
+# Google Workspace migration prerequisites in Exchange Online
 
 Note
 

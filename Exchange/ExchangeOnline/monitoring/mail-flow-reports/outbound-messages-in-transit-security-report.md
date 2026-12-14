@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Outbound messages in Transit Security report in the Exchange Admin Center for Exchange Online | Microsoft Learn
+description: Outbound messages in Transit Security report in the Exchange Admin Center for Exchange Online includes information about SMTP DANE with DNSSEC, MTA-STS, and Opportunistic TLS.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/outbound-messages-in-transit-security-report
-Manager: dansimp
+platformId: cce79d15-08ac-7e4d-7966-9148fbbb5c4f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: alekyaj
+manager: dansimp
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Outbound messages in Transit Security report in the Exchange Admin Center for Exchange Online includes information about SMTP DANE with DNSSEC, MTA-STS, and Opportunistic TLS.
-ms.date: 2023-01-05T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: bd91f2f7-06f2-515b-f45b-cfa6742e64ce
 document_version_independent_id: 234413fe-d1a9-5b6b-6efd-d4a0e95e7430
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/outbound-messages-in-transit-security-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/outbound-messages-in-transit-security-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/outbound-messages-in-transit-security-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: cce79d15-08ac-7e4d-7966-9148fbbb5c4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/outbound-messages-in-transit-security-report.md
 ---
 
-# Outbound messages in Transit Security report in the Exchange Admin Center for Exchange Online | Microsoft Learn
+# Outbound messages in Transit Security report in the Exchange Admin Center for Exchange Online
 
 The Outbound messages in Transit Security report in the Exchange Admin Center (EAC) displays information about outbound [SMTP DNS-based Authentication of Named Entities (DANE)](/en-us/purview/how-smtp-dane-works), [MTA-Strict Transport Security (STS)](/en-us/purview/enhancing-mail-flow-with-mta-sts), and Opportunistic TLS usage data when being sent from Exchange Online.
 

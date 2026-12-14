@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Use batch migration to migrate legacy public folders to Microsoft 365 | Microsoft Learn
+description: 'Summary: Use these procedures to move your Exchange 2010 public folders to Microsoft 365.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/batch-migration-of-legacy-public-folders
+platformId: d24ea953-7465-e38b-3372-e31cc5c2fe28
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.author: lusassl
+manager: serdars
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
 ms.service: exchange-online
@@ -23,39 +26,26 @@ ms.collection:
 - Strat_EX_EXOBlocker
 - exchange-online
 - M365-email-calendar
-description: 'Summary: Use these procedures to move your Exchange 2010 public folders to Microsoft 365.'
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-06-03T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-06-03T00:00:00Z
 document_id: b4977532-9e3b-a1c3-3d00-563e01892417
 document_version_independent_id: fc52a739-429e-730f-236d-29fe8da80db9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-legacy-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/batch-migration-of-legacy-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-legacy-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: d24ea953-7465-e38b-3372-e31cc5c2fe28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/batch-migration-of-legacy-public-folders.md
 ---
 
-# Use batch migration to migrate legacy public folders to Microsoft 365 | Microsoft Learn
+# Use batch migration to migrate legacy public folders to Microsoft 365
 
 Note
 

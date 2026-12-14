@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Test a mail flow rule in Exchange Online | Microsoft Learn
+description: Learn how to test mail flow rules in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/test-mail-flow-rules
+platformId: 027018ae-74e2-a57a-6106-ed589d93190f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to test mail flow rules in Exchange Online.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: 3d949e2a-8ba4-4261-8cfb-736fd2446ea1
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-03-11T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 0bee3e8b-4bee-48f8-be8e-bf6d67ed524f
 document_version_independent_id: 0d8b0160-b753-e7ca-2f15-cfbef71a45dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/test-mail-flow-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/test-mail-flow-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/test-mail-flow-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 027018ae-74e2-a57a-6106-ed589d93190f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/test-mail-flow-rules.md
 ---
 
-# Test a mail flow rule in Exchange Online | Microsoft Learn
+# Test a mail flow rule in Exchange Online
 
 In cloud-based organizations, you should test new Exchange mail flow rules (also known as transport rules) before you turn them on. If a rule doesn't do exactly what you want or interacts with other rules in unexpected ways, you can avoid any unintended consequences.
 

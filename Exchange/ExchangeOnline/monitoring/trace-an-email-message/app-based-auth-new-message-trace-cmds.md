@@ -1,52 +1,47 @@
 ---
-layout: Conceptual
 title: How to use app-based authentication for the new Message Trace cmdlets | Microsoft Learn
+description: Learn how to use app-based authentication for the new Message Trace cmdlets.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/app-based-auth-new-message-trace-cmds
+platformId: 407e42a7-ba0f-13fd-fa2f-44686f310030
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-ms.custom: 
-description: Learn how to use app-based authentication for the new Message Trace cmdlets.
-ms.date: 2025-06-16T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 7861c55d-16e5-59b5-e471-c737063e18c0
 document_version_independent_id: cc3db681-396c-6a81-88e2-8f997b302921
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/app-based-auth-new-message-trace-cmds.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/trace-an-email-message/app-based-auth-new-message-trace-cmds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/trace-an-email-message/app-based-auth-new-message-trace-cmds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 407e42a7-ba0f-13fd-fa2f-44686f310030
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/app-based-auth-new-message-trace-cmds.md
 ---
 
-# How to use app-based authentication for the new Message Trace cmdlets | Microsoft Learn
+# How to use app-based authentication for the new Message Trace cmdlets
 
 This document provides guidance on using C# code and app-based authentication to call `Get-MessageTraceV2`/`Get-MessageTraceDetailV2` via the Exchange Online PowerShell module.
 

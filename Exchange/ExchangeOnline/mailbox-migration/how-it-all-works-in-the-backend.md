@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Overview of the G Suite migration process in Exchange Online | Microsoft Learn
+description: Overview of the backend process that takes place while you are migrating from G-Suite to Microsoft 365 or Office 365
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/how-it-all-works-in-the-backend
+platformId: ac86da59-a5f4-1ef8-bc94-3f8262492e69
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: mchollinger
 author: AshaIyengar21
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Overview of the backend process that takes place while you are migrating from G-Suite to Microsoft 365 or Office 365
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2021-07-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 6cfce80b-b1bd-e02c-8392-596d8e55e9b9
 document_version_independent_id: 06b48596-0f88-afe1-db71-29973b6582b5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/how-it-all-works-in-the-backend.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/how-it-all-works-in-the-backend
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/how-it-all-works-in-the-backend.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: ac86da59-a5f4-1ef8-bc94-3f8262492e69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/how-it-all-works-in-the-backend.md
 ---
 
-# Overview of the G Suite migration process in Exchange Online | Microsoft Learn
+# Overview of the G Suite migration process in Exchange Online
 
 Before beginning your migration, review the following diagrams to understand how a Google Workspace staged migration works. The diagrams show how a fictitious company named Fabrikam, Inc., with the domain name *fabrikaminc.net* performed their migration.
 

@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Email routing in Exchange hybrid deployments | Microsoft Learn
+description: Admins can learn about message routing options in Exchange hybrid deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/transport-routing
+platformId: 20b53b33-2f01-22b0-bbc9-ff49c396417a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,37 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 36c2cea3-2e2f-40ac-88bd-7e1b6bd27828
-ms.reviewer: 
-description: Admins can learn about message routing options in Exchange hybrid deployments.
-ms.date: 2025-10-17T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-17T00:00:00Z
 document_id: b002f0ce-5397-15cb-4c60-0eaaa87aaf52
 document_version_independent_id: 32e3a594-2d2c-9f8a-9a38-e60e3ffaae85
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/transport-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: transport-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/transport-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 20b53b33-2f01-22b0-bbc9-ff49c396417a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/transport-routing.md
 ---
 
-# Email routing in Exchange hybrid deployments | Microsoft Learn
+# Email routing in Exchange hybrid deployments
 
 This article describes the inbound and outbound mail routing options in Exchange hybrid deployments. For more information about hybrid, see [Exchange Server hybrid deployments](/en-us/exchange/exchange-hybrid).
 

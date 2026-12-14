@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Modern dynamic distribution groups in Exchange Online | Microsoft Learn
+description: Learn about the changes to Modern Dynamic distribution groups in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-dynamic-distribution-groups/modern-dynamic-distribution-groups
+platformId: 3bb5ba4a-192c-625f-5a8a-46dbaa3c265a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: Low
-description: Learn about the changes to Modern Dynamic distribution groups in Exchange Online.
 ms.topic: article
 author: Srividyavaranasi
 ms.author: srvar
-f1.keywords:
-- CSH
-ms.reviewer: 
+f1.keywords: CSH
+ms.reviewer: ''
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-12-01T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-01T00:00:00Z
 document_id: 4b225d9c-90c7-4b93-b66c-47b435c83e90
 document_version_independent_id: 3f6ad047-c00c-df59-4886-9d827f7a147a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/modern-dynamic-distribution-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-dynamic-distribution-groups/modern-dynamic-distribution-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/modern-dynamic-distribution-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 3bb5ba4a-192c-625f-5a8a-46dbaa3c265a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-dynamic-distribution-groups/modern-dynamic-distribution-groups.md
 ---
 
-# Modern dynamic distribution groups in Exchange Online | Microsoft Learn
+# Modern dynamic distribution groups in Exchange Online
 
 Dynamic distribution groups (DDGs) in Exchange Online are modernized to bring a more reliable, predictable, and better performing experience. This change reduces mail delivery latency, improves service reliability, and allows you to see the members of a DDG before sending a message.
 

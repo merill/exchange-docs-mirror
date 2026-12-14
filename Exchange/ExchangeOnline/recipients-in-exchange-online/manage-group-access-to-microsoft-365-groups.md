@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Manage guest access to Microsoft 365 groups in Exchange Online | Microsoft Learn
+description: Learn how to allow or block guest access to Microsoft 365 Groups.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-group-access-to-microsoft-365-groups
+platformId: 6befc65b-7eea-86a1-7247-bf1ca908bb33
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to allow or block guest access to Microsoft 365 Groups.
 ms.topic: how-to
-ms.author: serdars
+ms.author: odocspr
 author: AshaIyengar21
+manager: serdars
 ms.assetid: a86bb46f-0e5b-43a3-b6ef-7394f344a8da
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2020-06-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-06-22T00:00:00Z
 document_id: 28bc43ec-5fbf-f8a1-19c6-06ec377e452e
 document_version_independent_id: 88ed9745-0bc0-08d5-2481-f5e166a6b8ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-group-access-to-microsoft-365-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-group-access-to-microsoft-365-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-group-access-to-microsoft-365-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 6befc65b-7eea-86a1-7247-bf1ca908bb33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-group-access-to-microsoft-365-groups.md
 ---
 
-# Manage guest access to Microsoft 365 groups in Exchange Online | Microsoft Learn
+# Manage guest access to Microsoft 365 groups in Exchange Online
 
 You can allow or block guest users who are using a specific domain. For example, let's say your business (Contoso) has a partnership with another business (Fabrikam). You can add Fabrikam to your allowlist so your users can add those guests to their groups.
 

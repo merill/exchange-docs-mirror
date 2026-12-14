@@ -1,56 +1,51 @@
 ---
-layout: Conceptual
 title: Disable Basic authentication in Exchange Online | Microsoft Learn
+description: Learn how to block Basic auth for client authentication in Exchange Online
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online
+platformId: 19473d1e-ae9d-0be5-7ce0-0b92b84bdc57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.author: lusassl
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
+manager: serdars
 ms.topic: how-to
 author: AshaIyengar21
 ms.service: exchange-online
 ms.assetid: bba2059a-7242-41d0-bb3f-baaf7ec1abd7
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 search.appverid: MET150
-description: Learn how to block Basic auth for client authentication in Exchange Online
 audience: Admin
-ms.date: 2018-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-10-25T00:00:00Z
 document_id: cd0905ff-a481-c566-3869-595e8cf125cb
 document_version_independent_id: 4c688d1c-87ba-9c82-3258-9ee8de0e6b1a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 19473d1e-ae9d-0be5-7ce0-0b92b84bdc57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online.md
 ---
 
-# Disable Basic authentication in Exchange Online | Microsoft Learn
+# Disable Basic authentication in Exchange Online
 
 Important
 

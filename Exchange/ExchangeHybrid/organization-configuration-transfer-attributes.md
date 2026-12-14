@@ -1,21 +1,24 @@
 ---
-layout: Conceptual
 title: Organization Configuration Transfer Attributes | Microsoft Learn
+description: The following attributes can be copied from an on-premises Exchange organization to Exchange Online when the Organization Configuration Transfer option is selected in the Hybrid Configuration wizard.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/organization-configuration-transfer-attributes
+platformId: 20bae45e-9a73-d82c-7406-620805c1afc4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+manager: serdars
+ms.reviewer: ''
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: reference
 ms.service: exchange-server-it-pro
@@ -24,31 +27,23 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: 696bddbc-d86b-4f43-8dc5-bf3d1f10a02c
-description: The following attributes can be copied from an on-premises Exchange organization to Exchange Online when the Organization Configuration Transfer option is selected in the Hybrid Configuration wizard.
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-25T00:00:00Z
 document_id: 0ec1d7a5-d43c-aeb4-8f92-35c2c2f326b2
 document_version_independent_id: fd02d3b6-99f0-c264-78a5-c2231d588531
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/organization-configuration-transfer-attributes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: organization-configuration-transfer-attributes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/organization-configuration-transfer-attributes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 20bae45e-9a73-d82c-7406-620805c1afc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/organization-configuration-transfer-attributes.md
 ---
 
-# Organization Configuration Transfer Attributes | Microsoft Learn
+# Organization Configuration Transfer Attributes
 
 The following attributes can be copied from an on-premises Exchange organization to Exchange Online when the Organization Configuration Transfer option is selected in the Hybrid Configuration wizard.
 

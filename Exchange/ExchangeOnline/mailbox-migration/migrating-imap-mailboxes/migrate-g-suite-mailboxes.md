@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Migrate Google Workspace mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+description: For users who want to migrate their Gmail mailboxes to Microsoft 365 or Office 365 with IMAP and app passwords.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/migrate-g-suite-mailboxes
+platformId: 9ee0a9af-7d7e-5c32-23e8-a533ef57ca4d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -17,7 +20,6 @@ author: MicrosoftHeidi
 ms.author: heidip
 ms.assetid: 665dc56c-581c-4e35-8028-6bc1e8497016
 ms.reviewer: tonymathew
-description: For users who want to migrate their Gmail mailboxes to Microsoft 365 or Office 365 with IMAP and app passwords.
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,41 +30,30 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - Adm_O365_Setup
 ms.service: exchange-online
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2024-03-15T00:00:00Z
 document_id: 75c68b82-8feb-80fd-2e70-49199991dcd7
 document_version_independent_id: 875fbcea-7a00-ca24-2edb-20bbee3744a8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-g-suite-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrating-imap-mailboxes/migrate-g-suite-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-g-suite-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 9ee0a9af-7d7e-5c32-23e8-a533ef57ca4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrate-g-suite-mailboxes.md
 ---
 
-# Migrate Google Workspace mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+# Migrate Google Workspace mailboxes to Microsoft 365 or Office 365
 
 Note
 

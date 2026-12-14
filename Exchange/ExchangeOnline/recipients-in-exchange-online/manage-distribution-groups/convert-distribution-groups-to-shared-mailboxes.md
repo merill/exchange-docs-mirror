@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Convert a distribution list to a shared mailbox in Exchange Online | Microsoft Learn
+description: Use the Exchange admin center (EAC) or Exchange Online PowerShell to convert an existing distribution list to a shared mailbox.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-distribution-groups/convert-distribution-groups-to-shared-mailboxes
+platformId: 056e3547-705c-08a5-8c55-a97856904412
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Use the Exchange admin center (EAC) or Exchange Online PowerShell to convert an existing distribution list to a shared mailbox.
 ms.topic: how-to
 author: serdars
-ms.author: serdars
+ms.author: adbhale
 ms.reviewer: AkshayaPrakash-PM
-f1.keywords:
-- NOCSH
-ms.custom: 
-ms.collection:
-- exchange-online
+f1.keywords: NOCSH
+ms.custom: ''
+ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-05-17T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 16b3a63d-8f65-25c7-0184-2beed561932b
 document_version_independent_id: 580e52c5-5a6a-af59-5802-7e0305c6b355
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/convert-distribution-groups-to-shared-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-distribution-groups/convert-distribution-groups-to-shared-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/convert-distribution-groups-to-shared-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 056e3547-705c-08a5-8c55-a97856904412
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/convert-distribution-groups-to-shared-mailboxes.md
 ---
 
-# Convert a distribution list to a shared mailbox in Exchange Online | Microsoft Learn
+# Convert a distribution list to a shared mailbox in Exchange Online
 
 Use the Exchange admin center (EAC) or Exchange Online PowerShell to convert an existing distribution list to a shared mailbox. Shared mailboxes make it easy for a group of people in your company to monitor and send email from a common account, such as info@contoso.com or support@contoso.com. When a person in the group replies to a message sent to the shared mailbox, the email looks like it was sent by the shared mailbox, and not by the person who replied.
 

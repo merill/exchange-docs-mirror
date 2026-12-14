@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Ways to migrate multiple email accounts to Microsoft 365 or Office 365 | Microsoft Learn
+description: Learn all the ways administrators can use to migrate user mailboxes to Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/mailbox-migration
-Manager: jtremper
+platformId: bd9c669b-9774-183e-6178-5f5ab73f6593
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: upgrade-and-migration-article
 author: MicrosoftHeidi
 ms.author: heidip
 ms.assetid: 0a4913fe-60fb-498f-9155-a86516418842
-ms.reviewer: 
-description: Learn all the ways administrators can use to migrate user mailboxes to Microsoft 365 or Office 365.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -27,41 +29,30 @@ search.appverid:
 - MED150
 - MBS150
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - Adm_O365_Setup
 ms.service: exchange-online
-ms.date: 2026-07-13T00:00:00.0000000Z
-locale: en-us
+manager: jtremper
+ms.date: 2026-07-13T00:00:00Z
 document_id: 54d88bea-98ed-5884-ba22-6343f1737caa
 document_version_independent_id: 40de1e1c-a2c6-590d-375f-c860aa8524d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/mailbox-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/mailbox-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/mailbox-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: bd9c669b-9774-183e-6178-5f5ab73f6593
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/mailbox-migration.md
 ---
 
-# Ways to migrate multiple email accounts to Microsoft 365 or Office 365 | Microsoft Learn
+# Ways to migrate multiple email accounts to Microsoft 365 or Office 365
 
 Your organization can migrate email to Microsoft 365 or Office 365 from other systems. Your administrators can [migrate mailboxes from Exchange Server](mailbox-migration#StagedorCutover) or [migrate email from another IMAP-enabled email system](mailbox-migration#IMAP). And your users can [import their own email](mailbox-migration#Import), contacts, and other mailbox information to a Microsoft 365 or Office 365 mailbox created for them. Your organization can also [work with a partner to migrate email](mailbox-migration#Partner).
 

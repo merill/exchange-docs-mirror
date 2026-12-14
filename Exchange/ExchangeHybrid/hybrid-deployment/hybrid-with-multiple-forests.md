@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Hybrid deployments with multiple forests | Microsoft Learn
+description: Learn about hybrid deployments with multiple on-premises forests and a single Microsoft 365 organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/hybrid-with-multiple-forests
+platformId: 4f95fce2-b6e3-9799-a0d5-1d12585aad2f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
+manager: serdars
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -21,36 +25,25 @@ ms.collection:
 - Hybrid
 - Ent_O365_Hybrid
 - M365-email-calendar
-ms:assetid: d5d77069-f70f-4e85-bbe0-d06bfa73b613
-ms.reviewer: 
-description: Learn about hybrid deployments with multiple on-premises forests and a single Microsoft 365 organization.
-ms.date: 2025-10-28T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-28T00:00:00Z
 document_id: baa1d495-fac4-cd81-06a9-cb031107b1c4
 document_version_independent_id: a20a0eff-0792-a3a2-8aa9-f21979fd0801
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/hybrid-with-multiple-forests.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/hybrid-with-multiple-forests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/hybrid-with-multiple-forests.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 4f95fce2-b6e3-9799-a0d5-1d12585aad2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/hybrid-with-multiple-forests.md
 ---
 
-# Hybrid deployments with multiple forests | Microsoft Learn
+# Hybrid deployments with multiple forests
 
 Hybrid deployments in Exchange 2013 or later support organizations with Exchange servers in multiple Active Directory forests and a single Microsoft 365 organization.
 

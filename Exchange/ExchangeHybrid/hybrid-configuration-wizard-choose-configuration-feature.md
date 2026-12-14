@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: HCW Choose Exchange Hybrid Configuration feature | Microsoft Learn
+description: Admins can learn about how to use the new Exchange Hybrid Configuration 'Choose Exchange Hybrid Configuration' feature.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-configuration-wizard-choose-configuration-feature
+platformId: 252d3240-efed-c3f1-db7f-ad94fc64079f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: how-to
 author: lusassl-msft
 ms.author: lusassl
-description: Admins can learn about how to use the new Exchange Hybrid Configuration 'Choose Exchange Hybrid Configuration' feature.
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -22,33 +24,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - Hybrid
 - M365-email-calendar
-ms.date: 2025-07-24T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2025-07-24T00:00:00Z
 document_id: 9905d135-7960-ab11-1220-8fa9607e7afd
 document_version_independent_id: ddc8a682-7a8f-d587-0c84-8868ceecca0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-configuration-wizard-choose-configuration-feature.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-configuration-wizard-choose-configuration-feature
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-configuration-wizard-choose-configuration-feature.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 252d3240-efed-c3f1-db7f-ad94fc64079f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-configuration-wizard-choose-configuration-feature.md
 ---
 
-# HCW Choose Exchange Hybrid Configuration feature | Microsoft Learn
+# HCW Choose Exchange Hybrid Configuration feature
 
 ## Overview
 

@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Mail flow rule conditions and exceptions (predicates) in Exchange Online | Microsoft Learn
+description: Learn about the conditions and exceptions (predicates) that are available for mail flow rules in cloud-based organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/conditions-and-exceptions
-Manager: anaruxa
+platformId: 314ddab8-1b23-999d-4279-a91b2f7fe9a7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 audience: ITPro
 ms.localizationpriority: medium
-description: Learn about the conditions and exceptions (predicates) that are available for mail flow rules in cloud-based organizations.
 ms.author: lusassl
+manager: anaruxa
 ms.topic: article
 author: AshaIyengar21
 ms.service: exchange-online
@@ -22,40 +25,28 @@ ms.assetid: 7235e5ed-f7f4-41b1-b1a0-47bb96223a2f
 ms.collection:
 - exchange-online
 - M365-email-calendar
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.custom: msecd-doc-authoring-1015
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-08-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4b18f30a-b22b-5f3b-8357-82690321bad0
 document_version_independent_id: cf3ce6c5-bd43-380a-b162-d475032facb8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/conditions-and-exceptions.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/conditions-and-exceptions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/conditions-and-exceptions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 314ddab8-1b23-999d-4279-a91b2f7fe9a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/conditions-and-exceptions.md
 ---
 
-# Mail flow rule conditions and exceptions (predicates) in Exchange Online | Microsoft Learn
+# Mail flow rule conditions and exceptions (predicates) in Exchange Online
 
 Conditions and exceptions in mail flow rules (also known as transport rules) identify the messages that the rule is applied to or not applied to. For example, if the rule adds a disclaimer to messages, you can configure the rule to only apply to messages that contain specific words, messages sent by specific users, or to all messages except those sent by the members of a specific distribution group. Collectively, the conditions and exceptions in mail flow rules are also known as *predicates*, because for every condition, there's a corresponding exception that uses the exact same settings and syntax. The only difference is that conditions specify messages to include, while exceptions specify messages to exclude.
 

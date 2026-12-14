@@ -1,21 +1,24 @@
 ---
-layout: Conceptual
 title: Built-in security add-on for on-premises mailboxes in China | Microsoft Learn
+description: Admins in China using Office 365 operated by 21Vianet can learn how to use the Built-in security add-on for on-premises mailboxes to protect their on-premises mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/standalone-eop-china
-Manager: deniseb
+platformId: c5019527-b385-7a57-fae0-78ab35014db7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2024-05-16T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-07T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
@@ -25,38 +28,26 @@ search.appverid:
 - GPA150
 - MET150
 ms.assetid: c5e95951-da67-4ec7-92c5-982abd477e69
-ms.collection:
-- M365-security-compliance
-ms.custom:
-- seo-marvel-apr2020
-description: Admins in China using Office 365 operated by 21Vianet can learn how to use the Built-in security add-on for on-premises mailboxes to protect their on-premises mailboxes.
+ms.collection: M365-security-compliance
+ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: 4f3131a8-16b3-757b-04fa-2f9abc725595
 document_version_independent_id: 0d8e589c-3c0c-e435-857e-f5230e0373e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/standalone-eop-china.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/standalone-eop-china
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/standalone-eop-china.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c5019527-b385-7a57-fae0-78ab35014db7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/standalone-eop-china.md
 ---
 
-# Built-in security add-on for on-premises mailboxes in China | Microsoft Learn
+# Built-in security add-on for on-premises mailboxes in China
 
 Note
 
@@ -88,7 +79,7 @@ Tip
 
 ### Step 2: Add recipients and configure the domain type
 
-Before configuring your mail to flow to and from Office 365, we recommend adding your recipients to the service. There are different was to add recipients as described in [Manage mail users in Exchange Online](/en-us/exchange/recipients-in-exchange-online/manage-mail-users).
+Before configuring your mail to flow to and from Office 365, we recommend adding your recipients to the service. There are different ways to add recipients as described in [Manage mail users in Exchange Online](/en-us/exchange/recipients-in-exchange-online/manage-mail-users).
 
 Also, if you want Directory Based Edge Blocking (DBEB) to enforce recipient verification, you need to set your domain type to Authoritative. For more information about DBEB, see [Use Directory Based Edge Blocking to Reject Messages Sent to Invalid Recipients](/en-us/exchange/mail-flow-best-practices/use-directory-based-edge-blocking).
 
@@ -110,7 +101,7 @@ Configure settings on the SMTP server with a connection time out of 60 seconds. 
 
 ## Step 5: Ensure that spam is routed to each user's Junk Email folder
 
-To ensure that spam (junk) email identified by cloud email protection is routed correctly to Junk Email folders in on-premises mailboxes, you need to configure two Exchange mail flow rules (also known as transport rules) in your on-premises Exchange organization. For instructions, see [Deliver cloud-detected spam to the Junk Email folder in on-premises mailboxes](configure-eop-spam-protection-hybrid).
+To ensure that spam (junk) email identified by cloud email protection is routed correctly to Junk Email folders in on-premises mailboxes, you need to configure three Exchange mail flow rules (also known as transport rules) in your on-premises Exchange organization. For instructions, see [Deliver cloud-detected spam to the Junk Email folder in on-premises mailboxes](configure-eop-spam-protection-hybrid).
 
 If you don't want messages delivered to the Junk Email folder, you can choose a different action by editing your anti-spam policies. For more information, see [Configure anti-spam policies in cloud organizations](/en-us/defender-office-365/anti-spam-policies-configure).
 
@@ -122,7 +113,7 @@ To test mail flow, see [Test mail flow by validating your Office 365 connectors]
 
 At this point, you verified service delivery for a properly configured Outbound on-premises connector, and you verified that your MX record is pointing to Microsoft 365. You can now choose to run the following tests to further verify that an email can be successfully delivered by the service to your on-premises environment:
 
-- In the Remote Connectivity Analyzer, select the **Office 365** tab, and then run the **Inbound SMTP Email** test located under **Internet Email Tests**.
+- Open the Microsoft Remote Connectivity Analyzer at https://testconnectivity.microsoft.com and select the **Inbound SMTP Email** test.
 - Send an email message from any web-based email account to a mail recipient in your organization whose domain matches the domain you added to the service. Confirm delivery of the message to the on-premises mailbox using Microsoft Outlook or another email client.
 - If you want to run an outbound email test, you can send an email message from a user in your organization to a web-based email account and confirm that the message is received.
 
@@ -132,4 +123,4 @@ If you have on-premises Exchange mailboxes and one or more cloud mailboxes in Ex
 
 You might choose a hybrid scenario to take advantage of cloud-based email for most of your employees. You can do this hybrid scenario while also hosting some mailboxes on-premises; for example, for your legal department.
 
-A hybrid setup can be complex, but it has many benefits. To learn more about setting up hybrid scenarios with Exchange, see (/Exchange/exchange-hybrid)[Exchange Server hybrid deployments](../exchange-hybrid).
+A hybrid setup can be complex, but it has many benefits. To learn more about setting up hybrid scenarios with Exchange, see [Exchange Server hybrid deployments](/en-us/exchange/exchange-hybrid).

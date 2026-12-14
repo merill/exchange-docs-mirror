@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Default folders that support Retention Policy Tags in Exchange Online | Microsoft Learn
+description: You can use Retention tags and retention policies to manage email lifecycle. Retention Policies contain Retention Tags, which are settings you can use to specify when a message should be automatically moved to the archive or when it should be deleted.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/messaging-records-management/default-folders
-Manager: laurawi
+platformId: 403d5d40-37b4-a1b6-9db3-eb2461ab5539
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: You can use Retention tags and retention policies to manage email lifecycle. Retention Policies contain Retention Tags, which are settings you can use to specify when a message should be automatically moved to the archive or when it should be deleted.
 ms.topic: overview
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: d2e2064f-4102-4018-b688-504d09da6d39
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-06-26T00:00:00.0000000Z
-locale: en-us
+manager: laurawi
+ms.date: 2026-06-26T00:00:00Z
 document_id: bd067815-de9f-6c6f-a6f1-eceb78e50366
 document_version_independent_id: 2ef7cd6f-bda3-58ba-c485-afc6102ee5d6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/messaging-records-management/default-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 403d5d40-37b4-a1b6-9db3-eb2461ab5539
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/default-folders.md
 ---
 
-# Default folders that support Retention Policy Tags in Exchange Online | Microsoft Learn
+# Default folders that support Retention Policy Tags in Exchange Online
 
 Note
 

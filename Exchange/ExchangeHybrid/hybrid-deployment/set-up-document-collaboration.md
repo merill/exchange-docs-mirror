@@ -1,62 +1,52 @@
 ---
-layout: Conceptual
 title: Configure document collaboration with Microsoft OneDrive and Microsoft Exchange Server 2016 | Microsoft Learn
+description: Admins can learn how to configure document collaboration with Microsoft OneDrive and Microsoft Exchange Server 2016.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/set-up-document-collaboration
+platformId: ce049dc1-c1d7-363a-fff2-f859e5fef636
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: how-to
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - Hybrid
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 799518aa-7cfe-4708-92ee-98057ff168f5
-ms.reviewer: 
-description: Admins can learn how to configure document collaboration with Microsoft OneDrive and Microsoft Exchange Server 2016.
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2018-06-25T00:00:00Z
 document_id: 5394ebb7-dc48-2e50-dddc-99bf551a1ad0
 document_version_independent_id: 9eb60f34-6da2-958e-5009-123f03768383
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-document-collaboration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/set-up-document-collaboration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/set-up-document-collaboration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: ce049dc1-c1d7-363a-fff2-f859e5fef636
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-document-collaboration.md
 ---
 
-# Configure document collaboration with Microsoft OneDrive and Microsoft Exchange Server 2016 | Microsoft Learn
+# Configure document collaboration with Microsoft OneDrive and Microsoft Exchange Server 2016
 
 **Summary**: How to allow your on-premises Exchange 2016 users to take advantage of using document collaboration with Microsoft OneDrive and SharePoint Online while in a hybrid configuration.
 

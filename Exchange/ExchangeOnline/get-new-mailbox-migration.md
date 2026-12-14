@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Changes to Get-Mailbox and New-Mailbox specifically with the Migration parameter | Microsoft Learn
+description: Learn about properties being removed from the Migration parameter scenario for Get-Mailbox and New-Mailbox in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/get-new-mailbox-migration
-Manager: <manager-alias>
+platformId: 1259ee89-57a9-d494-565f-9be774c2b24f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn about properties being removed from the Migration parameter scenario for Get-Mailbox and New-Mailbox in Exchange Online.
 ms.author: adbhale
 author: Swatyario
+manager: <manager-alias>
 ms.reviewer: <reviewer-alias>
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: high
-locale: en-us
 document_id: 682bbae2-5bab-9f2e-fe6b-11dbd544a049
 document_version_independent_id: 5e4063db-850e-8d9e-1092-7e20c583358f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/get-new-mailbox-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-new-mailbox-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/get-new-mailbox-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 1259ee89-57a9-d494-565f-9be774c2b24f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/get-new-mailbox-migration.md
 ---
 
-# Changes to Get-Mailbox and New-Mailbox specifically with the Migration parameter | Microsoft Learn
+# Changes to Get-Mailbox and New-Mailbox specifically with the Migration parameter
 
 We're simplifying legacy management scenarios and removing some properties from the `Get-Mailbox` and `New-Mailbox``-Migration` scenario.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Deploy dedicated Exchange hybrid app | Microsoft Learn
+description: Admins can learn about how to configure the dedicated Exchange hybrid application.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/deploy-dedicated-hybrid-app
-Manager: anaruxa
+platformId: 84feb238-0b05-aaef-47c1-f4ed35bced1f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: lusassl-msft
 ms.author: lusassl
-description: Admins can learn about how to configure the dedicated Exchange hybrid application.
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -22,34 +24,26 @@ ms.collection:
 - Ent_O365_Hybrid
 - Hybrid
 - M365-email-calendar
-ms.date: 2026-04-17T00:00:00.0000000Z
+manager: anaruxa
+ms.date: 2026-04-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f0c3fa29-7e03-5659-283d-fd9fbc3cfa45
 document_version_independent_id: 533b5944-bd54-100a-fc06-cb68baa6cb24
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/deploy-dedicated-hybrid-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/deploy-dedicated-hybrid-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/deploy-dedicated-hybrid-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 84feb238-0b05-aaef-47c1-f4ed35bced1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/deploy-dedicated-hybrid-app.md
 ---
 
-# Deploy dedicated Exchange hybrid app | Microsoft Learn
+# Deploy dedicated Exchange hybrid app
 
 ## Overview
 

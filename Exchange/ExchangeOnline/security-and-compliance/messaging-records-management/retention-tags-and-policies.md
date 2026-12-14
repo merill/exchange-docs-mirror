@@ -1,61 +1,52 @@
 ---
-layout: Conceptual
 title: Retention tags and retention policies in Exchange Online | Microsoft Learn
+description: Learn how to use retention tags and retention policies in Exchange Online to manage email lifecycle, reduce legal risk, and ensure compliance. Discover best practices and get started today.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/messaging-records-management/retention-tags-and-policies
-Manager: laurawi
+platformId: 4de7cd9d-8484-0c7b-a909-6830db7757a5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to use retention tags and retention policies in Exchange Online to manage email lifecycle, reduce legal risk, and ensure compliance. Discover best practices and get started today.
 ms.custom: msecd-doc-authoring-1012
 ms.topic: article
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: 48c13be5-3f01-4849-a089-766210e54f89
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
+manager: laurawi
 ai-usage: ai-assisted
-ms.date: 2026-05-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-28T00:00:00Z
 document_id: c69230a4-9eaa-16db-ef8c-5e099c93bc42
 document_version_independent_id: 525d597e-07a0-5510-474c-7881934f97ee
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/retention-tags-and-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/messaging-records-management/retention-tags-and-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/retention-tags-and-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 4de7cd9d-8484-0c7b-a909-6830db7757a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/retention-tags-and-policies.md
 ---
 
-# Retention tags and retention policies in Exchange Online | Microsoft Learn
+# Retention tags and retention policies in Exchange Online
 
 Important
 

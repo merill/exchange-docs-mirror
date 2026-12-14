@@ -1,58 +1,49 @@
 ---
-layout: Conceptual
 title: Authentication and authorization | Microsoft Learn
+description: Learn about authentication and authorization for the Exchange Online Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/admin-api-authentication
-Manager: bagol
+platformId: 413abaa8-3950-4789-dc24-0428993e5ae7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: chrisda
 ms.author: chrisda
+manager: bagol
 ms.reviewer: vivepai
-description: Learn about authentication and authorization for the Exchange Online Admin API.
-ms.collection:
-- exchange-online
-search.appverid: 
+ms.collection: exchange-online
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-25T00:00:00Z
 document_id: 243881e3-6eff-8ea3-d863-9aa551110b70
 document_version_independent_id: 3ec5ebfa-0b82-26dd-a5bf-fab73e483ede
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-authentication.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/admin-api-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/admin-api-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 413abaa8-3950-4789-dc24-0428993e5ae7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-authentication.md
 ---
 
-# Authentication and authorization | Microsoft Learn
+# Authentication and authorization
 
 Note
 

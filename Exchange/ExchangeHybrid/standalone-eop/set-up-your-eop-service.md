@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Set up the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn how to set up the add-on.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/set-up-your-eop-service
-Manager: deniseb
+platformId: d96b71bd-b7c2-1a3d-bd45-705f6d0b086d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2024-05-16T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-08T00:00:00Z
 audience: ITPro
 ms.topic: how-to
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 ms.localizationpriority: medium
 ms.assetid: d74c6ddf-11b0-43ee-b298-8bb0340895f0
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn how to set up the add-on.
 ms.service: exchange-online
-locale: en-us
 document_id: 85d2ac2b-2ba4-a1e5-d3a6-cec505fb2e72
 document_version_independent_id: 82fdc5d5-b9c3-b377-1e0c-e04ee41c65ec
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/set-up-your-eop-service.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/set-up-your-eop-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/set-up-your-eop-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: d96b71bd-b7c2-1a3d-bd45-705f6d0b086d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/set-up-your-eop-service.md
 ---
 
-# Set up the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Set up the Built-in security add-on for on-premises mailboxes
 
 If you use the Built-in security add-on for on-premises mailboxes, this article explains how to set up the add-on.
 
@@ -70,6 +60,7 @@ Hosting mailboxes in the cloud and in on-premises Exchange is known as a *hybrid
 
     - [Exchange Online permissions](/en-us/exchange/permissions-exo/permissions-exo): You need the **Remote and Accepted Domains** role, which is assigned to the **Organization Management** and **Mail Flow Administrator** role groups by default.
     - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in the **Global Administrator** role.
+    - **Domain management**: The **Domain Name Administrator** role is required to add, modify, or remove domains in the Microsoft 365 admin center.
 
         Important
 
@@ -86,7 +77,7 @@ Hosting mailboxes in the cloud and in on-premises Exchange is known as a *hybrid
 
 ## Step 2: Add recipients and optionally enable DBEB
 
-Before configuring your mail to flow to and from the cloud, we recommend adding your recipients to the service. There are different was to add recipients as documented in [Manage mail users in Exchange Online](/en-us/exchange/recipients-in-exchange-online/manage-mail-users).
+Before configuring your mail to flow to and from the cloud, we recommend adding your recipients to the service. There are different ways to add recipients as documented in [Manage mail users in Exchange Online](/en-us/exchange/recipients-in-exchange-online/manage-mail-users).
 
 Also, if you want Directory Based Edge Blocking (DBEB) to enforce recipient verification, you need to set your domain type to Authoritative. For more information about DBEB, see [Use Directory Based Edge Blocking to reject messages sent to invalid recipients](/en-us/exchange/mail-flow-best-practices/use-directory-based-edge-blocking).
 

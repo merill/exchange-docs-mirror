@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Prerequisite Step 3 - Provision Microsoft 365 mail users | Microsoft Learn
+description: Learn how to provision mail users in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrate-google-mail-prerequisite-provision-m365-users
+platformId: 038ebc60-8b9f-640f-d3a8-25d724d6f8ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to provision mail users in Microsoft 365.
 author: MachelleTranMSFT
 ms.author: dansimp
+manager: serdars
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2023-08-06T00:00:00.0000000Z
+ms.date: 2023-08-06T00:00:00Z
 ms.custom: template-how-to
-locale: en-us
 document_id: b7d59e13-92c9-dab8-6ba6-16ad8c3882ba
 document_version_independent_id: 39ba2d9c-9bf4-f8ad-e8dd-89c16ce26832
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-provision-M365-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrate-google-mail-prerequisite-provision-m365-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-provision-M365-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 038ebc60-8b9f-640f-d3a8-25d724d6f8ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-provision-M365-users.md
 ---
 
-# Prerequisite Step 3 - Provision Microsoft 365 mail users | Microsoft Learn
+# Prerequisite Step 3 - Provision Microsoft 365 mail users
 
 Note
 

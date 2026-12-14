@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: What's new in the Exchange admin center in Exchange Online | Microsoft Learn
+description: What's new in Exchange admin center
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/whats-new
+platformId: 1b365db8-fd2c-5bd6-6482-332576b91f10
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: What's new in Exchange admin center
 ms.topic: overview
 author: Swatyario
 ms.author: adbhale
-ms.reviewer: 
-f1.keywords:
-- NOCSH
-ms.collection:
-- exchange-online
+ms.reviewer: ''
+f1.keywords: NOCSH
+ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2020-03-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2020-03-16T00:00:00Z
 document_id: aa40ca38-c70b-6f85-b323-76d8205f2d4f
 document_version_independent_id: d4f35834-02c6-84b1-17bc-b50531bc5141
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/whats-new.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 1b365db8-fd2c-5bd6-6482-332576b91f10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/whats-new.md
 ---
 
-# What's new in the Exchange admin center in Exchange Online | Microsoft Learn
+# What's new in the Exchange admin center in Exchange Online
 
 We're continuously adding new features to the Exchange admin center (EAC); fixing issues as we learn about them and making changes based on your feedback. On this page, you can find highlights of all the recent changes we've made. Some features get rolled out at different times to our customers, so if you are not seeing a new feature yet, keep checking back.
 

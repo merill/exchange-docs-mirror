@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Non-accepted domain report in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Non-accepted domain report in the new Exchange admin center to monitor messages from on-premises organizations where the sender's domain isn't configured in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-non-accepted-domain-report
+platformId: 72f2e8e0-73ce-0ccd-436b-af1ced1d85fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn how to use the Non-accepted domain report in the new Exchange admin center to monitor messages from on-premises organizations where the sender's domain isn't configured in Microsoft 365.
-ms.date: 2023-07-28T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 7be584df-feb8-8cf6-f507-dae6e1d51aee
 document_version_independent_id: f74fef1c-04a9-5faf-4d9c-5d59c9b71ff7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-non-accepted-domain-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/mfr-non-accepted-domain-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-non-accepted-domain-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 72f2e8e0-73ce-0ccd-436b-af1ced1d85fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-non-accepted-domain-report.md
 ---
 
-# Non-accepted domain report in the new EAC in Exchange Online | Microsoft Learn
+# Non-accepted domain report in the new EAC in Exchange Online
 
 The **Non-accepted domain** report in the new Exchange admin center (new EAC) displays information about messages from your on-premises email organization where the sender's domain isn't configured as an accepted domain in your Microsoft 365 organization.
 

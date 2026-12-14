@@ -1,60 +1,52 @@
 ---
-layout: Conceptual
 title: Role assignment policies in Exchange Online | Microsoft Learn
+description: Admins can learn about role assignment policies, and how to view, create, modify, remove, and assign them in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/permissions-exo/role-assignment-policies
-Manager: dansimp
+platformId: e6a6357c-ceb4-aae4-e61d-160ee3b5d9e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-roles
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn about role assignment policies, and how to view, create, modify, remove, and assign them in Exchange Online.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: Simonv100
 ms.author: simonklan
-ms.assetid: 
+ms.assetid: ''
 ms.reviewer: serdars
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 - essentials-manage
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2023-10-31T00:00:00Z
 document_id: 8a48f4ef-7c6a-6daa-086d-e664b97ce239
 document_version_independent_id: c734e063-fa2f-6606-c268-d78501cae271
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/role-assignment-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: permissions-exo/role-assignment-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/permissions-exo/role-assignment-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: e6a6357c-ceb4-aae4-e61d-160ee3b5d9e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/role-assignment-policies.md
 ---
 
-# Role assignment policies in Exchange Online | Microsoft Learn
+# Role assignment policies in Exchange Online
 
 A role assignment policy is a collection of one or more end-user roles that enable users to manage their mailbox settings and distribution groups in Exchange Online. End-users roles are part of the role based access control (RBAC) permissions model in Exchange Online. You can assign different role assignment policies to different users to allow or prevent specific self-management features in Exchange Online.
 

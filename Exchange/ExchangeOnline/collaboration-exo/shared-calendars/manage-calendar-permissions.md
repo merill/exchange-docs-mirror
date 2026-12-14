@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Manage calendar permissions in Exchange Online | Microsoft Learn
+description: Add, change, and remove Exchange Online calendar folder permissions with supported PowerShell cmdlets while preserving delegate configuration boundaries.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-calendars/manage-calendar-permissions
-Manager: tpolitis
+platformId: ba87fd69-a9e8-8dcf-b796-ea039ee040a4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Add, change, and remove Exchange Online calendar folder permissions with supported PowerShell cmdlets while preserving delegate configuration boundaries.
 author: Shanefe
 ms.author: shanefe
 ms.service: exchange-online
@@ -20,35 +22,27 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ai-usage: ai-assisted
+manager: tpolitis
 ms.localizationpriority: medium
 ms.topic: how-to
-ms.date: 2026-10-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-07T00:00:00Z
 document_id: d4142503-ac30-08f7-c305-199bd7fa8912
 document_version_independent_id: 43c339cd-05df-0c0c-03af-8a6e4451b84e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-calendars/manage-calendar-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/shared-calendars/manage-calendar-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/shared-calendars/manage-calendar-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: ba87fd69-a9e8-8dcf-b796-ea039ee040a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-calendars/manage-calendar-permissions.md
 ---
 
-# Manage calendar permissions in Exchange Online | Microsoft Learn
+# Manage calendar permissions in Exchange Online
 
 Use Exchange Online PowerShell to add, change, or remove a user's calendar folder permission. Configure complete delegate relationships in Outlook while the calendar owner is signed in.
 

@@ -1,19 +1,23 @@
 ---
-layout: Conceptual
 title: Message format and transmission in Exchange Online | Microsoft Learn
+description: Learn to control email message format and transmission in Exchange Online. Adjust settings for individual users or domains to optimize message readability.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/message-format-and-transmission
+platformId: bfcfa037-bd2d-0482-1861-4e315557fa05
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 audience: ITPro
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: article
 author: AshaIyengar21
 ms.service: exchange-online
@@ -21,37 +25,26 @@ ms.assetid: 828cf844-0f26-44f4-9a76-20bdbd58b992
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords:
-- NOCSH
-ms.reviewer: 
-ms.date: 2018-06-25T00:00:00.0000000Z
-description: Learn to control email message format and transmission in Exchange Online. Adjust settings for individual users or domains to optimize message readability.
-locale: en-us
+f1.keywords: NOCSH
+ms.reviewer: ''
+ms.date: 2026-12-07T00:00:00Z
 document_id: 305b4e17-d851-901f-0313-92e8c9bb208b
 document_version_independent_id: fc575c4f-6f17-452c-465b-9d41715ef29a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/message-format-and-transmission.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/message-format-and-transmission
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/message-format-and-transmission.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: bfcfa037-bd2d-0482-1861-4e315557fa05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/message-format-and-transmission.md
 ---
 
-# Message format and transmission in Exchange Online | Microsoft Learn
+# Message format and transmission in Exchange Online
 
 There are settings in Outlook, Outlook on the web, and Exchange Online that control the format of email messages and how they are sent to people on other domains. The default settings work in most cases. If specific recipients have trouble reading messages sent from your organization, you can adjust the settings for individual users, or for all users on a specific domain. For example, you can prevent recipients from receiving a winmail.dat attachment.
 
@@ -66,9 +59,9 @@ The following list describes the three message formats available in Exchange Onl
 
 | Format | Description | Available in Outlook | Available in Outlook on the web |
 | --- | --- | --- | --- |
-| **Plain text** | A plain text message uses only US-ASCII text as described in RFC 2822. The message can't contain different fonts or other text formatting. | Yes | Yes |
+| **Plain text** | A plain text message uses only US-ASCII text as described in RFC 5322. The message can't contain different fonts or other text formatting. | Yes | Yes |
 | **HTML** | An HTML message supports text formatting, background images, tables, bullet points, and other graphical elements. | Yes | Yes |
-| **Rich text format (RTF)** | RTF supports text formatting and other graphical elements.  Only Outlook, Outlook on the web, and a few other MAPI email clients understand RTF messages. Please note that RTF messages that are encrypted with S/MIME will face limitations and may be prone to face conversion issues (like journaling delivery). | Yes | Can read messages formatted in RTF, but can't format or send this format |
+| **Rich text format (RTF)** | RTF supports text formatting and other graphical elements.  Only Outlook, Outlook on the web, and a few other MAPI email clients understand RTF messages. Please note that RTF messages that are encrypted with S/MIME have limitations and may experience conversion issues, such as issues with journaling delivery. | Yes | Can read messages formatted in RTF, but can't format or send this format |
 
 ## Message transmission formats for mail sent to external recipients
 

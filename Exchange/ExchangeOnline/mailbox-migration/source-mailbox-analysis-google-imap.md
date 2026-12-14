@@ -1,53 +1,46 @@
 ---
-layout: Conceptual
 title: Analyze source mailboxes before migrating from Google Workspace or IMAP to Microsoft 365 | Microsoft Learn
+description: Learn how to analyze Google Workspace or IMAP mailboxes before migrating to Exchange Online. Use the analysis results to generate a content mapping file for large mailbox migrations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/source-mailbox-analysis-google-imap
-Manager: aleeming
+platformId: 9a218c8f-1591-a0a3-66b8-3222e7a00f92
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: rahu
 author: Rahu
+manager: aleeming
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to analyze Google Workspace or IMAP mailboxes before migrating to Exchange Online. Use the analysis results to generate a content mapping file for large mailbox migrations.
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-09-25T00:00:00Z
 document_id: 985f1255-d928-a484-3e02-b47c6bef330f
 document_version_independent_id: e8366af6-15d7-68b0-e405-8ddbef3f837f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-google-imap.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/source-mailbox-analysis-google-imap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-google-imap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 9a218c8f-1591-a0a3-66b8-3222e7a00f92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-google-imap.md
 ---
 
-# Analyze source mailboxes before migrating from Google Workspace or IMAP to Microsoft 365 | Microsoft Learn
+# Analyze source mailboxes before migrating from Google Workspace or IMAP to Microsoft 365
 
 Before migrating mailboxes from Google Workspace or an Internet Message Access Protocol (IMAP) source to Exchange Online (EXO), you can run a **Mailbox Analysis Request** to prescan the source mailbox content. The analysis produces a report of folder paths with item counts and sizes, which helps you:
 

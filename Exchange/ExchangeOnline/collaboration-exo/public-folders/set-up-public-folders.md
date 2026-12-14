@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Set up public folders in a new organization in Exchange Online | Microsoft Learn
+description: 'Summary: How to set up public folders, including assigning permissions to them in the EAC.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/set-up-public-folders
+platformId: e120bcf4-2308-bc51-1b86-84f9e27aa219
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: How to set up public folders, including assigning permissions to them in the EAC.'
 ms.topic: install-set-up-deploy
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: 7b419906-8977-47f0-8687-a87911b5ebec
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: c0f6d99e-005a-235f-dad0-ea1182669ab9
 document_version_independent_id: 7bad943c-d900-84e2-95af-fa1bb0137110
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/set-up-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: e120bcf4-2308-bc51-1b86-84f9e27aa219
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-public-folders.md
 ---
 
-# Set up public folders in a new organization in Exchange Online | Microsoft Learn
+# Set up public folders in a new organization in Exchange Online
 
 **Summary**: How to set up public folders, including assigning permissions to them in the EAC.
 

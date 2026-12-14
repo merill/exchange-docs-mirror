@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Use a screen reader to create a new distribution group in the Exchange admin center in Exchange Online | Microsoft Learn
+description: Admins can learn how to use a screen reader to create distribution groups in the Classic Exchange admin center (Classic EAC) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/accessibility/use-screen-reader-to-create-distribution-group-in-exchange-admin-center
+platformId: e2d29780-74a0-168f-3a48-93ccbc077ee4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: 4de33fbd-00e8-4071-8d2c-2c1a696a8454
-ms.reviewer: 
-description: Admins can learn how to use a screen reader to create distribution groups in the Classic Exchange admin center (Classic EAC) in Exchange Online.
+ms.reviewer: ''
+manager: serdars
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: A11y_UseSR
 ms.service: exchange-online
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-26T00:00:00Z
 document_id: 10cf4c30-e3a6-a724-159f-1db2e5a93c19
 document_version_independent_id: ea28b587-01fc-b185-9cb0-841bf82c6a9f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-create-distribution-group-in-exchange-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility/use-screen-reader-to-create-distribution-group-in-exchange-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/accessibility/use-screen-reader-to-create-distribution-group-in-exchange-admin-center.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e2d29780-74a0-168f-3a48-93ccbc077ee4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-create-distribution-group-in-exchange-admin-center.md
 ---
 
-# Use a screen reader to create a new distribution group in the Exchange admin center in Exchange Online | Microsoft Learn
+# Use a screen reader to create a new distribution group in the Exchange admin center in Exchange Online
 
 Using a screen reader and keyboard shortcuts, you can create a new distribution group in the Classic Exchange admin center (Classic EAC) in Exchange Online. This topic explains how to create a new distribution group in your Exchange organization and how to mail-enable an existing group in Active Directory.
 

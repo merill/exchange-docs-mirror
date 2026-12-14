@@ -1,58 +1,50 @@
 ---
-layout: Conceptual
 title: Managing email apps for user mailboxes | Microsoft Learn
+description: This article explains how to enable or disable Exchange ActiveSync, MAPI, and Outlook on the web for a mailbox using the EAC or Exchange Online PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-user-mailboxes/managing-email-apps-for-user-mailboxes
+platformId: 1c74ca91-3824-c6c5-9371-9f5c463fcc5c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: This article explains how to enable or disable Exchange ActiveSync, MAPI, and Outlook on the web for a mailbox using the EAC or Exchange Online PowerShell.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.author: adbhale
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-05-17T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 132cea42-61d6-c845-e11d-d73fa36d08d1
 document_version_independent_id: dfe7cb45-b26f-ee36-b694-57e54309d13c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/managing-email-apps-for-user-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-user-mailboxes/managing-email-apps-for-user-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/managing-email-apps-for-user-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 1c74ca91-3824-c6c5-9371-9f5c463fcc5c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/managing-email-apps-for-user-mailboxes.md
 ---
 
-# Managing email apps for user mailboxes | Microsoft Learn
+# Managing email apps for user mailboxes
 
 ## Enable or disable email apps for user mailboxes in Exchange Online
 

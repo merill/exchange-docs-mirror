@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Cloud-based management of Exchange attributes for Remote Mailboxes in hybrid environments | Microsoft Learn
+description: Admins can learn how to enable and manage Exchange attributes in the cloud for synchronized users with remote mailboxes in Exchange hybrid deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/enable-exchange-attributes-cloud-management
-Manager: anaruxa
+platformId: c236ddab-bb1d-a888-9f4c-08ea5ae3a78e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: lusassl-msft
 ms.author: lusassl
-description: Admins can learn how to enable and manage Exchange attributes in the cloud for synchronized users with remote mailboxes in Exchange hybrid deployments.
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -22,35 +24,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - Hybrid
 - M365-email-calendar
-ms.date: 2026-08-03T00:00:00.0000000Z
-locale: en-us
+manager: anaruxa
+ms.date: 2026-08-03T00:00:00Z
 document_id: c9d93d45-fe4e-2d07-fa1a-72289a912948
 document_version_independent_id: b1bfdf83-aabd-dca5-61ca-d9cb94214323
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/enable-exchange-attributes-cloud-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/enable-exchange-attributes-cloud-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/enable-exchange-attributes-cloud-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: c236ddab-bb1d-a888-9f4c-08ea5ae3a78e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/enable-exchange-attributes-cloud-management.md
 ---
 
-# Cloud-based management of Exchange attributes for Remote Mailboxes in hybrid environments | Microsoft Learn
+# Cloud-based management of Exchange attributes for Remote Mailboxes in hybrid environments
 
 ## Overview
 

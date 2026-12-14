@@ -1,51 +1,46 @@
 ---
-layout: Conceptual
 title: Fix slow mail flow rules insight in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Fix slow mail flow rules insight in the new Exchange admin center to identify and fix inefficient or broken mail flow rules (also known as transport rules) in their organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-insights/mfi-fix-slow-mail-flow-rules-insight
+platformId: 70165bc6-7132-4a0e-bd3d-4a2479ce141d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: Admins can learn how to use the Fix slow mail flow rules insight in the new Exchange admin center to identify and fix inefficient or broken mail flow rules (also known as transport rules) in their organization.
-ms.date: 2020-07-30T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 61fbe51f-8247-9b0c-6738-4414b59bb0ec
 document_version_independent_id: ba2d4870-df3b-bb1e-ea6a-560e5b979d68
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/mfi-fix-slow-mail-flow-rules-insight.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-insights/mfi-fix-slow-mail-flow-rules-insight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-insights/mfi-fix-slow-mail-flow-rules-insight.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 70165bc6-7132-4a0e-bd3d-4a2479ce141d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/mfi-fix-slow-mail-flow-rules-insight.md
 ---
 
-# Fix slow mail flow rules insight in the new EAC in Exchange Online | Microsoft Learn
+# Fix slow mail flow rules insight in the new EAC in Exchange Online
 
 Inefficient mail flow rules (also known as transport rules) can lead to mail flow delays for your organization. This insight reports mail flow rules that have an impact on your organization's mail flow. Examples of these types of rules are:
 

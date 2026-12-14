@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Understand calendar and delegate permissions in Exchange Online | Microsoft Learn
+description: Learn how Exchange Online calendar roles, special identities, delegate flags, and mailbox-level access differ when you plan calendar access.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-calendars/understand-calendar-delegate-permissions
-Manager: tpolitis
+platformId: c27473fa-d51e-0247-59be-ced879917249
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how Exchange Online calendar roles, special identities, delegate flags, and mailbox-level access differ when you plan calendar access.
 author: Shanefe
 ms.author: shanefe
 ms.service: exchange-online
@@ -20,33 +22,27 @@ ms.collection:
 - M365-email-calendar
 audience: ITPro
 ai-usage: ai-assisted
+manager: tpolitis
 ms.localizationpriority: medium
 ms.topic: concept-article
-ms.date: 2026-10-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-07T00:00:00Z
 document_id: 07d04043-7c85-a229-aa05-5f84543d6b0b
 document_version_independent_id: 94ac212a-1ca8-2702-1f83-0faddf45d2a8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-calendars/understand-calendar-delegate-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/shared-calendars/understand-calendar-delegate-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/shared-calendars/understand-calendar-delegate-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: c27473fa-d51e-0247-59be-ced879917249
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/shared-calendars/understand-calendar-delegate-permissions.md
 ---
 
-# Understand calendar and delegate permissions in Exchange Online | Microsoft Learn
+# Understand calendar and delegate permissions in Exchange Online
 
 Exchange Online calendar access combines folder permissions with optional delegate behavior. Choose the least-permissive role that lets a user complete the required work, and treat mailbox-level access as a separate permission.
 

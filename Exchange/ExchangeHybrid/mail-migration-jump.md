@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Use the Microsoft 365 and Office 365 mail migration advisor | Microsoft Learn
+description: Use the Microsoft 365 and Office 365 mail migration advisor to perform a hybrid, cutover, staged, Gmail, or IMAP, migration to Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-migration-jump
+platformId: 5c36f1ee-db4a-bf63-2e46-7b5c862fd1ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-server-it-pro
@@ -23,36 +26,24 @@ ms.collection:
 - Hybrid
 - Ent_O365_Hybrid
 - M365-email-calendar
-description: Use the Microsoft 365 and Office 365 mail migration advisor to perform a hybrid, cutover, staged, Gmail, or IMAP, migration to Microsoft 365 or Office 365.
-ms.date: 2019-01-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-01-29T00:00:00Z
 document_id: dac90643-c8f6-2d5a-0113-27a48db85d5a
 document_version_independent_id: 29a5b3fb-16df-df30-5eac-7b82b1b55a08
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/mail-migration-jump.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-migration-jump
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/mail-migration-jump.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d9dfd2a0-aa13-46ef-a37d-ed697b490607
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06404839-4766-4799-8cab-c0e1c3b55e48
-platformId: 5c36f1ee-db4a-bf63-2e46-7b5c862fd1ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/mail-migration-jump.md
 ---
 
-# Use the Microsoft 365 and Office 365 mail migration advisor | Microsoft Learn
+# Use the Microsoft 365 and Office 365 mail migration advisor
 
 For migrations from an existing on-premises Exchange Server environment, you can migrate all email, calendar, and contacts from user mailboxes to Microsoft 365 or Office 365. Microsoft 365 and Office 365 provide a [mail migration advisor](https://aka.ms/MailSetupAdvisorFromEDA) to help you move mailboxes from your current mail system to Exchange Online in Microsoft 365 and Office 365 with automated tools and step-by-step guidance. The advisor will recommend the best migration path for your organization based on your current mail system, the number of mailboxes you want to migrate, and how you plan to manage users and user access.
 

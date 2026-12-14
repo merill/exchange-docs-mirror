@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: View statistics for public folders and public folder items in Exchange Online' in Exchange Online | Microsoft Learn
+description: This topic explains how to retrieve statistics about a public folder, such as the display name, creation time, last user modified time, last user access, and item size. You can use this information to make decisions about deleting or retaining public folders.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/view-public-folder-statistics
+platformId: f3b1aebe-230d-2e3e-6dc9-d7265b4ecdbc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: This topic explains how to retrieve statistics about a public folder, such as the display name, creation time, last user modified time, last user access, and item size. You can use this information to make decisions about deleting or retaining public folders.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: 4e412710-9a74-4649-ab01-502e969a7eda
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: 845109c5-1606-c9dc-b583-b846f3ba3663
 document_version_independent_id: 63763f81-2a12-906a-b504-e4c7b1b9f5ee
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/view-public-folder-statistics.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/view-public-folder-statistics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/view-public-folder-statistics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f3b1aebe-230d-2e3e-6dc9-d7265b4ecdbc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/view-public-folder-statistics.md
 ---
 
-# View statistics for public folders and public folder items in Exchange Online' in Exchange Online | Microsoft Learn
+# View statistics for public folders and public folder items in Exchange Online' in Exchange Online
 
 This topic explains how to retrieve statistics about a public folder, such as the display name, creation time, last user modified time, last user access, and item size. You can use this information to make decisions about deleting or retaining public folders.
 

@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Use OAuth authentication for high volume emails for Microsoft 365 | Microsoft Learn
+description: Learn how to use OAuth authentication to connect with SMTP protocols and to access email data for Office 365 users.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/oauth-high-volume-mails-m365
+platformId: 17b9d9d2-6aa4-c3bf-dfef-6285482a54bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: how-to
 author: serdars
 ms.service: exchange-online
@@ -20,40 +24,27 @@ ms.assetid: e1da5f2f-c732-4010-85c9-878b2cef3fb3
 ms.collection:
 - exchange-online
 - M365-email-calendar
-description: Learn how to use OAuth authentication to connect with SMTP protocols and to access email data for Office 365 users.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: mgolda
 audience: ITPro
-ms.date: 2026-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 02ff9797-59fb-efdd-d5ee-0fae2df0f66d
 document_version_independent_id: d461ea62-b786-a4ad-29dc-9b37820b3184
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/oauth-high-volume-mails-m365.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/oauth-high-volume-mails-m365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/oauth-high-volume-mails-m365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 17b9d9d2-6aa4-c3bf-dfef-6285482a54bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/oauth-high-volume-mails-m365.md
 ---
 
-# Use OAuth authentication for high volume emails for Microsoft 365 | Microsoft Learn
+# Use OAuth authentication for high volume emails for Microsoft 365
 
 Learn how to use OAuth authentication to connect with SMTP protocols and to access email data for Office 365 users.
 

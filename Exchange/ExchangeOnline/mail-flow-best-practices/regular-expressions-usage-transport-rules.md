@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: Regular expressions in mail flow rules | Microsoft Learn
+description: How to use regular expressions (RegEx) in mail flow rules (also known as transport rules) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/regular-expressions-usage-transport-rules
+platformId: 4e59a795-c9d6-df54-2956-143d4a54b980
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: high
-description: How to use regular expressions (RegEx) in mail flow rules (also known as transport rules) in Exchange Online.
 ms.topic: overview
 author: v-smandalika
-ms.author: serdars
-ms.reviewer: 
+ms.author: srvar
+ms.reviewer: ''
 ms.collection:
 - Strat_EX_Admin
 - exchange-server
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.service: exchange-server-it-pro
-ms.date: 2023-08-23T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2023-08-23T00:00:00Z
 document_id: 1a511045-a311-16b8-2e16-846bde256b97
 document_version_independent_id: c86503be-7eba-ed56-2f5f-fc3a4928f3df
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/regular-expressions-usage-transport-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/regular-expressions-usage-transport-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/regular-expressions-usage-transport-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 4e59a795-c9d6-df54-2956-143d4a54b980
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/regular-expressions-usage-transport-rules.md
 ---
 
-# Regular expressions in mail flow rules | Microsoft Learn
+# Regular expressions in mail flow rules
 
 You can use regular expressions (RegEx) in conditions and exceptions in mail flow rules (also known as transport rules) to match text patterns in different parts of a message (for example, message headers, sender, recipients, subject, and the message body). Conditions and exceptions determine whether the action in the rule should be applied to an email message.
 

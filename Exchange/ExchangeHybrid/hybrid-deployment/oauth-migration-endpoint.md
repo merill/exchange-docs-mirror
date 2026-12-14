@@ -1,50 +1,42 @@
 ---
-layout: Conceptual
 title: Create migration endpoints with OAuth authentication | Microsoft Learn
+description: The OAuth token exchange described here will allow the Microsoft 365 Mailbox Replication Service to authenticate with the organization’s on-premises Exchange environment using Oauth. This is a secure replacement for the use of basic auth (username and password) credentials of a user who is a member of privileged role groups in the on-premises Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/oauth-migration-endpoint
-Manager: aleeming
+platformId: 11e652a9-eebf-9f7d-4238-d74336a7ce6a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: The OAuth token exchange described here will allow the Microsoft 365 Mailbox Replication Service to authenticate with the organization’s on-premises Exchange environment using Oauth. This is a secure replacement for the use of basic auth (username and password) credentials of a user who is a member of privileged role groups in the on-premises Active Directory.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.service: exchange-server-it-pro
 ms.topic: how-to
 author: soropeza1
+manager: aleeming
 ms.author: sahernan
-locale: en-us
 document_id: 4811174a-41e8-0f41-bdfc-21ab3f8abf8a
 document_version_independent_id: f3f7a9fd-1123-7a67-3566-c88f6855df84
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/oauth-migration-endpoint.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/oauth-migration-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/oauth-migration-endpoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 11e652a9-eebf-9f7d-4238-d74336a7ce6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/oauth-migration-endpoint.md
 ---
 
-# Create migration endpoints with OAuth authentication | Microsoft Learn
+# Create migration endpoints with OAuth authentication
 
 Historically, the Microsoft 365 (M365) Mailbox Replication Service (MRS) has not allowed customers to authenticate using OAuth when migrating mailboxes between Microsoft 365 and an on-premises Exchange environment. That ability is now available. OAuth offers a secure alternative to using a privileged on-premises Active Directory user’s Basic authentication credentials (username and password). You can use the OAuth method for authentication in hybrid and non-hybrid organizations to migrate mailboxes.
 
@@ -175,12 +167,12 @@ You need to register the service principal for the Mailbox Replication Service (
     ```powershell
     $spn1P | fl DisplayName, AppDisplayName, AppId,Id, ServicePrincipalNames, ServicePrincipalType,AppOwnerOrganizationId
     
-    DisplayName            : Mailbox Replication Service
-    AppDisplayName         : Mailbox Replication Service
-    AppId                  : dbcda063-249e-42b8-84a1-5c1b9298c1f3
-    Id                     : d7cd2497-b3a4-4e76-a597-5a59a982f999
-    ServicePrincipalNames  : {dbcda063-249e-42b8-84a1-5c1b9298c1f3}
-    ServicePrincipalType   : Application
+    DisplayName            : Mailbox Replication Service
+    AppDisplayName         : Mailbox Replication Service
+    AppId                  : dbcda063-249e-42b8-84a1-5c1b9298c1f3
+    Id                     : d7cd2497-b3a4-4e76-a597-5a59a982f999
+    ServicePrincipalNames  : {dbcda063-249e-42b8-84a1-5c1b9298c1f3}
+    ServicePrincipalType   : Application
     AppOwnerOrganizationId : f8cdef31-a31e-4b4a-93e4-5f571e91255a
     ```
 
@@ -221,12 +213,12 @@ You need to register the service principal for the Mailbox Replication Service (
 
     ```powershell
     $entry | fl AppRoleId, PrincipalDisplayName, PrincipalId, PrincipalType, ResourceDisplayName, ResourceId
-    AppRoleId            : 291429fd-19c0-459a-b698-3bbc43b98879
+    AppRoleId            : 291429fd-19c0-459a-b698-3bbc43b98879
     PrincipalDisplayName : Mailbox Replication Service
-    PrincipalId          : d7cd2497-b3a4-4e76-a597-5a59a982f999
-    PrincipalType        : ServicePrincipal
-    ResourceDisplayName  : Migration OnPrem API
-    ResourceId           : 745ad0ce-1383-41f0-8c21-e53d96530e01
+    PrincipalId          : d7cd2497-b3a4-4e76-a597-5a59a982f999
+    PrincipalType        : ServicePrincipal
+    ResourceDisplayName  : Migration OnPrem API
+    ResourceId           : 745ad0ce-1383-41f0-8c21-e53d96530e01
     ```
 
 ## Exchange on-premises configuration
@@ -345,7 +337,7 @@ Set-SettingOverride "OAuth MRS Settings" -Parameters ("Enabled=false")
 Or remove the setting entirely:
 
 ```powershell
-Remove-SettingOverride to remove the entire named setting.  
+Remove-SettingOverride to remove the entire named setting.  
 ```
 
 For more information, see [New-SettingOverride](/en-us/powershell/module/exchange/new-settingoverride), [Set-SettingOverride](/en-us/powershell/module/exchange/set-settingoverride), and [Remove-SettingOverride](/en-us/powershell/module/exchange/remove-settingoverride).

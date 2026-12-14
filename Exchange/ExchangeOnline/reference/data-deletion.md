@@ -1,60 +1,50 @@
 ---
-layout: Conceptual
 title: Microsoft 365 Exchange data deletion | Microsoft Learn
+description: Learn how soft and hard data deletions for mailboxes and items within mailboxes are handled in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/data-deletion
-Manager: robertoyms
+platformId: 45fe5ac3-4b11-49aa-af30-3414a4240bac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how soft and hard data deletions for mailboxes and items within mailboxes are handled in Exchange Online.
 author: brenle
 ms.author: brenle
-ms.reviewer: 
+manager: robertoyms
+ms.reviewer: ''
 audience: ITPro
 ms.topic: reference
 ms.service: exchange-online
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - MS-Compliance
 - MS-Compliance-Assurance
 - MCAT
-f1.keywords:
-- NOCSH
-ms.date: 2026-05-28T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-05-28T00:00:00Z
 document_id: eb62f01c-58b7-e5b2-4f06-d08be0c92cd6
 document_version_independent_id: 8636e3e2-3106-1446-8d82-17be4f790b6a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/data-deletion.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/data-deletion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/data-deletion.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 45fe5ac3-4b11-49aa-af30-3414a4240bac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/data-deletion.md
 ---
 
-# Microsoft 365 Exchange data deletion | Microsoft Learn
+# Microsoft 365 Exchange data deletion
 
 Within Exchange, two kinds of deletion exist: soft deletion and hard deletion. This distinction applies to both mailboxes and items within a mailbox.
 

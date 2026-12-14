@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Transport options in Exchange hybrid deployments | Microsoft Learn
+description: Admins can learn about options for mail flow in hybrid environments between on-premises Exchange and Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/transport-options
+platformId: 9770212c-165f-8186-4ffc-7cb067b07b8f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,37 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: da605a78-5429-4de8-8b04-bc4c45a41ba1
-ms.reviewer: 
-description: Admins can learn about options for mail flow in hybrid environments between on-premises Exchange and Exchange Online.
-ms.date: 2025-10-22T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-22T00:00:00Z
 document_id: 05dac701-d68c-429a-4d10-725272b1645c
 document_version_independent_id: 75d81a52-02ad-fa6f-a4d8-76a15d4d737b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/transport-options.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: transport-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/transport-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 9770212c-165f-8186-4ffc-7cb067b07b8f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/transport-options.md
 ---
 
-# Transport options in Exchange hybrid deployments | Microsoft Learn
+# Transport options in Exchange hybrid deployments
 
 A hybrid deployment contains mailboxes in an on-premises Exchange organization and also in an Exchange Online organization. For more information about hybrid, see [Exchange Server hybrid deployments](exchange-hybrid).
 

@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Shared free/busy in Exchange hybrid deployments | Microsoft Learn
+description: Sharing free/busy (calendar availability) information between users located on-premises and in the Exchange Online organization is one of the primary benefits of a hybrid deployment. Users in both organizations can view each other's calendars as if they were located in the same physical organization. This makes scheduling meetings and resources easy and efficient.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/shared-free-busy
+platformId: 6d1e2c27-7bf5-d33c-d38e-47e3a003b109
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,34 +27,26 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: bd3884de-80ee-4ff2-a8a3-eacd5aa3e51b
-ms.reviewer: 
-description: Sharing free/busy (calendar availability) information between users located on-premises and in the Exchange Online organization is one of the primary benefits of a hybrid deployment. Users in both organizations can view each other's calendars as if they were located in the same physical organization. This makes scheduling meetings and resources easy and efficient.
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 59be6f6e-75b7-68cc-e158-c22a7e2508a6
 document_version_independent_id: 4dfeded2-fdb7-3f34-fb81-79d50f71b776
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/shared-free-busy.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-free-busy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/shared-free-busy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 6d1e2c27-7bf5-d33c-d38e-47e3a003b109
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/shared-free-busy.md
 ---
 
-# Shared free/busy in Exchange hybrid deployments | Microsoft Learn
+# Shared free/busy in Exchange hybrid deployments
 
 Sharing free/busy (also known as *calendar availability*) information between users in on-premises Exchange and Exchange Online is one of the primary benefits of a hybrid deployment. Users in both organizations can view each other's calendars as if they were located in the same physical organization. This configuration makes scheduling meetings and resources easy and efficient.
 

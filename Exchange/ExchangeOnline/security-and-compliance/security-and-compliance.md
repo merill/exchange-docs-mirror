@@ -1,23 +1,24 @@
 ---
-layout: Conceptual
 title: Security and compliance for Exchange Online | Microsoft Learn
+description: This article outlines an overview of the security and compliance features in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/security-and-compliance
+platformId: 37c69775-f60a-25c0-e975-fa938c29e7eb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: This article outlines an overview of the security and compliance features in Exchange Online.
 ms.topic: concept-article
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 510524c6-6d3e-416f-9e27-fa25446b099a
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -25,33 +26,25 @@ ms.collection:
 - essentials-compliance
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-11-30T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: 9ad9b8bf-d3d8-fe08-9c6f-04cd7643ac3e
 document_version_independent_id: 516f4807-102e-aa11-9669-c379305045d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/security-and-compliance.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/security-and-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/security-and-compliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 37c69775-f60a-25c0-e975-fa938c29e7eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/security-and-compliance.md
 ---
 
-# Security and compliance for Exchange Online | Microsoft Learn
+# Security and compliance for Exchange Online
 
 Email is a reliable and ubiquitous communication medium for information workers in organizations of all sizes. Messaging stores and mailboxes have become repositories of valuable data. It's important for organizations to formulate messaging policies that dictate the fair use of their messaging systems, provide user guidelines for how to act on the policies, and where required, provide details about the types of communication that may not be allowed.
 

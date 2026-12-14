@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Configure global address list properties in Exchange Online | Microsoft Learn
+description: Admins can learn how to modify the settings of a global address list (GAL) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/address-lists/configure-global-address-list-properties
+platformId: 9ee5e460-411d-62e7-9efb-5124816287dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn how to modify the settings of a global address list (GAL) in Exchange Online.
 ms.topic: how-to
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 5fd2c96f-fe93-4b5a-8495-70c450511a37
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-27T00:00:00Z
 document_id: fc2985bc-3016-dc63-efe6-56f221b2eb04
 document_version_independent_id: e2af137a-79ed-63c7-2d13-6f9ced8d71d7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/configure-global-address-list-properties.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/address-lists/configure-global-address-list-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/address-lists/configure-global-address-list-properties.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 9ee5e460-411d-62e7-9efb-5124816287dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/configure-global-address-list-properties.md
 ---
 
-# Configure global address list properties in Exchange Online | Microsoft Learn
+# Configure global address list properties in Exchange Online
 
 The built-in global address list (GAL) that's automatically created by Exchange Online includes every mail-enabled object in the organization. You can create additional GALs to separate users by organization or location, but a user can only see and use one GAL. For more information about address lists, see [Address lists in Exchange Online](address-lists).
 

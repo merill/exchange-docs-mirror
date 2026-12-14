@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Manually migrate Permissions, Delegates, Rooms, Resources, and Tasks | Microsoft Learn
+description: Documentation for admins looking to migrate permissions, delegates, rooms, resources, and tasks from Google Workspace (GWS) to Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/manual-migration
-Manager: jtremper
+platformId: 97f592fe-b636-9350-39f6-843718bf0184
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Documentation for admins looking to migrate permissions, delegates, rooms, resources, and tasks from Google Workspace (GWS) to Exchange Online.
 author: MicrosoftHeidi
 ms.author: heidip
-ms.date: 2024-06-15T00:00:00.0000000Z
+manager: jtremper
+ms.date: 2026-12-14T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: Medium
-ms.collection: 
+ms.collection: ''
 ms.custom: QuickDraft
 ms.reviewer: tonymathew
 search.appverid: MET150
-f1.keywords: 
+f1.keywords: ''
 audience: ITAdmin
-locale: en-us
 document_id: ace772c9-681a-7fed-8120-99891c02331f
 document_version_independent_id: 8685e28f-5ac5-789b-ae71-35bcbeb222a1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manual-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/manual-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/manual-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 97f592fe-b636-9350-39f6-843718bf0184
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manual-migration.md
 ---
 
-# Manually migrate Permissions, Delegates, Rooms, Resources, and Tasks | Microsoft Learn
+# Manually migrate Permissions, Delegates, Rooms, Resources, and Tasks
 
 This guide is for migration admins who are copying content from Google Workspace Gmail to Microsoft 365 Exchange Online. It explains how to migrate permissions, delegates, rooms, resources, and tasks through cmdlets. The solution is only available for Google's Gmail mailboxes. Currently, there are no plans to migrate similar features from other email/IMAP providers.
 
@@ -94,7 +88,7 @@ The admin can download a resource list from the Google Admin Console: https://ad
 
 ##### The PowerShell command to create the migration batch
 
-`New-MigrationBatch -SourceEndpoint MigGmailEndpoint -Name resourceOnboarding -CSVData $([System.IO.File]::ReadAllBytes("C:\ gmail_rooms_resources.csv")) -GoogleResource`
+`New-MigrationBatch -SourceEndpoint MigGmailEndpoint -Name resourceOnboarding -CSVData $([System.IO.File]::ReadAllBytes("C:\gmail_rooms_resources.csv")) -GoogleResource`
 
 ##### Differences with standard Gmail onboarding
 
@@ -118,7 +112,7 @@ An example of the csv file:
 
 ##### PowerShell command to create the migration batch
 
-`New-MigrationBatch -SourceEndpoint MigGmailEndpoint -Name resourceOnboarding -CSVData $([System.IO.File]::ReadAllBytes("C:\ gmail_rooms_resources.csv ")) -GoogleResource -SkipProvisioning`
+`New-MigrationBatch -SourceEndpoint MigGmailEndpoint -Name resourceOnboarding -CSVData $([System.IO.File]::ReadAllBytes("C:\gmail_rooms_resources.csv")) -GoogleResource -SkipProvisioning`
 
 ##### The differences with Gmail onboarding
 
@@ -178,9 +172,9 @@ The user should be provisioned with a mailbox and license. A mailbox without a l
 
 #### Enable or Disable the feature for permissions and delegates
 
-Mailbox delegates, send as, and calendar permission are supported while onboarding a Gmail mailbox. They're enabled by default, and admins can specify `-SkipDelegates` to skip them while creating migration batches.
+We recommend migrating users who have mailbox delegation permissions before other users. Mailbox delegate permissions are migrated by default during Google Workspace mailbox migrations unless the administrator specifies `-SkipDelegates` when creating the migration batch. Calendar permission migration is currently disabled.
 
-Once a new migration batch is started, the `-SkipDelegates` option can't be changed or added later using `Set -MigrationBatch` cmdlets. If the admin wants to change course and change the options, they need to remove the migration batch and create a new one. You can't edit a migration batch in progress.
+Once a new migration batch is started, the `-SkipDelegates` option can't be changed or added later using `Set-MigrationBatch` cmdlets. If the admin wants to change course and change the options, they need to remove the migration batch and create a new one. You can't edit a migration batch in progress.
 
 #### Permission sync behavior
 
@@ -234,7 +228,7 @@ Migration Service needs to read the resource information from the Admin portal. 
 
 #### Enable or disable the feature for tasks
 
-Once a new migration batch is started, the `-MigrateTasks` option can't be changed or added later using `Set -MigrationBatch` cmdlets. If the admin wants to change course and change the options, they need to remove the migration batch and create a new one. You can't edit a migration batch in progress.
+Once a new migration batch is started, the `-MigrateTasks` option can't be changed or added later using `Set-MigrationBatch` cmdlets. If the admin wants to change course and change the options, they need to remove the migration batch and create a new one. You can't edit a migration batch in progress.
 
 Customers need to specify `-MigrateTasks` when using `New-MigrationBatch`.
 

@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Add-ins for Outlook in Exchange Online | Microsoft Learn
+description: Admins can learn about add-ins for Outlook in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/add-ins-for-outlook/add-ins-for-outlook
+platformId: e222beed-665b-cd8d-9f3b-f22a058b1490
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about add-ins for Outlook in Exchange Online.
 ms.topic: overview
 author: AshaIyengar21
-ms.author: serdars
+ms.author: odocspr
 ms.assetid: 28b6f2a1-a235-4023-b561-6fd304962775
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection: exchange-online
 audience: ITPro
 ms.service: outlook
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2018-06-25T00:00:00Z
 document_id: b208cbdc-d46e-af0f-3d99-b1627277d3f0
 document_version_independent_id: 4e43510d-946b-83cc-da53-a6416145f7a5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/add-ins-for-outlook/add-ins-for-outlook.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/add-ins-for-outlook/add-ins-for-outlook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/add-ins-for-outlook/add-ins-for-outlook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e222beed-665b-cd8d-9f3b-f22a058b1490
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/add-ins-for-outlook/add-ins-for-outlook.md
 ---
 
-# Add-ins for Outlook in Exchange Online | Microsoft Learn
+# Add-ins for Outlook in Exchange Online
 
 Add-ins for Outlook are applications that extend the usefulness of Outlook clients by adding information or tools that your users can use without having to leave Outlook. Add-ins are built by third-party developers and can be installed either from a file or URL or from the Office Store. By default, all users can install add-ins. Exchange Online admins can control whether users can install add-ins for Office.
 

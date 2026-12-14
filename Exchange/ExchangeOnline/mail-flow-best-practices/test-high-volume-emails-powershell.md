@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Test high volume email by using Send-MailMessage PowerShell cmdlet | Microsoft Learn
+description: Learn how to test high volume email by using the Send-MailMessage cmdlet.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/test-high-volume-emails-powershell
+platformId: a6e2fe22-f83f-05f6-291c-9ae9394cdb11
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: how-to
 author: serdars
 ms.service: exchange-online
@@ -20,36 +24,27 @@ ms.assetid: e1da5f2f-c732-4010-85c9-878b2cef3fb3
 ms.collection:
 - exchange-online
 - M365-email-calendar
-description: Learn how to test high volume email by using the Send-MailMessage cmdlet.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: mgolda
 audience: ITPro
-ms.date: 2026-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 65e7eec3-72bc-d160-4ea8-0c39dd8d66dc
 document_version_independent_id: 09dbcff3-e342-b46c-5ae2-ceb8a1d05d95
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/test-high-volume-emails-powershell.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/test-high-volume-emails-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/test-high-volume-emails-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a6e2fe22-f83f-05f6-291c-9ae9394cdb11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/test-high-volume-emails-powershell.md
 ---
 
-# Test high volume email by using Send-MailMessage PowerShell cmdlet | Microsoft Learn
+# Test high volume email by using Send-MailMessage PowerShell cmdlet
 
 ## Prerequisites
 

@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Enhanced filtering for connectors in Exchange Online | Microsoft Learn
+description: Learn how to use Enhanced Filtering for Connectors (also known as skip listing) if your organization sends mail to a non-Microsoft service or device before Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors
+platformId: c8847457-b291-0a99-8d8b-ebb9837229fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how to use Enhanced Filtering for Connectors (also known as skip listing) if your organization sends mail to a non-Microsoft service or device before Microsoft 365.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
-ms.assetid: 
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.author: ericacho
+ms.assetid: ''
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
+manager: serdars
 ms.custom: msecd-doc-authoring-1015
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-12-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1bd501e4-be27-1da8-e250-7cc1ac22c8ec
 document_version_independent_id: ada2e5a7-646f-3576-5834-4727151b7743
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: c8847457-b291-0a99-8d8b-ebb9837229fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors.md
 ---
 
-# Enhanced filtering for connectors in Exchange Online | Microsoft Learn
+# Enhanced filtering for connectors in Exchange Online
 
 Properly configured inbound connectors are a trusted source of incoming mail to Microsoft 365. But in complex routing scenarios where email for your Microsoft 365 domain is routed somewhere else first, the source of the inbound connector is typically not the true indicator of where the message came from. Complex routing scenarios include:
 

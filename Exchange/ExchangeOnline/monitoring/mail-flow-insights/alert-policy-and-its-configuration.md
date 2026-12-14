@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Alert policies in Exchange Online | Microsoft Learn
+description: This alert policy allows you to track and manage your activities.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-insights/alert-policy-and-its-configuration
-Manager: dansimp
+platformId: 3f69127d-2074-10a6-48f3-a250b764dd57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords: 
-ms.author: serdars
+f1.keywords: ''
+ms.author: ericacho
 author: v-smandalika
+manager: dansimp
 audience: ITPro
 ms.topic: how-to
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: This alert policy allows you to track and manage your activities.
-ms.custom: 
-ms.date: 2021-07-05T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 1e441f38-8a36-7e4d-2729-647064dc906a
 document_version_independent_id: 6e2fc705-0baf-b2be-aba3-97cbbf3cb0ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/alert-policy-and-its-configuration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-insights/alert-policy-and-its-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-insights/alert-policy-and-its-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 3f69127d-2074-10a6-48f3-a250b764dd57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/alert-policy-and-its-configuration.md
 ---
 
-# Alert policies in Exchange Online | Microsoft Learn
+# Alert policies in Exchange Online
 
 Alert policies in the new Exchange admin center (EAC) allow you to track events related to mail flow. They can be created when your organization has fulfilled the Licensing requirements.
 

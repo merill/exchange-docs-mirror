@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Upgrade Distribution Lists to Microsoft 365 Groups | Microsoft Learn
+description: Use the Exchange admin center (EAC) to upgrade Distribution Lists to Microsoft 365 Groups.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-distribution-groups/upgrade-distribution-lists
+platformId: b0939b85-4e5f-a08f-0cf6-744a03c74e56
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Use the Exchange admin center (EAC) to upgrade Distribution Lists to Microsoft 365 Groups.
 ms.topic: upgrade-and-migration-article
 author: Benny-54
-ms.author: serdars
+ms.author: adbhale
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-07-05T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-11-30T00:00:00Z
 document_id: eb77f7ee-9ab6-1621-86d5-981c8e8876b7
 document_version_independent_id: 9f037852-8a7c-ff9b-6613-25026324cde4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/upgrade-distribution-lists.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-distribution-groups/upgrade-distribution-lists
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/upgrade-distribution-lists.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: b0939b85-4e5f-a08f-0cf6-744a03c74e56
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-distribution-groups/upgrade-distribution-lists.md
 ---
 
-# Upgrade Distribution Lists to Microsoft 365 Groups | Microsoft Learn
+# Upgrade Distribution Lists to Microsoft 365 Groups
 
 Tenant admins can upgrade Distribution Groups (also referred to as Distribution Lists or DL) to Microsoft 365 Groups, provided the DL matches certain conditions. In the new workflow, tenant admin can select the desired DL in Exchange admin center (EAC) and send upgrade request to DL owners. DL owner can then decide whether or not to upgrade the DL to Microsoft 365 Group. After successful conversion, the Microsoft 365 Group will have all the members of DL along with email addresses stamped on the DL.
 

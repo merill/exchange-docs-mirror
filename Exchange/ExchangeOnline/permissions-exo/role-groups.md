@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Manage role groups in Exchange Online | Microsoft Learn
+description: 'Summary: Learn how to view, create, copy, modify, and remove management role groups in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/permissions-exo/role-groups
-Manager: dansimp
+platformId: aab959fc-36be-f500-9f66-407458058c6b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-roles
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: Learn how to view, create, copy, modify, and remove management role groups in Exchange Online.'
 ms.topic: how-to
 author: Simonv100
 ms.author: simonklan
 ms.assetid: ab9b7a3b-bf67-4ba1-bde5-8e6ac174b82c
 ms.reviewer: serdars
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 - essentials-manage
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-05-22T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2024-05-22T00:00:00Z
 document_id: c55eac72-c0ce-5ccf-e33d-f6439ea3dadc
 document_version_independent_id: 364c5da3-822a-2350-4ae1-2ecf49672bf3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/role-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: permissions-exo/role-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/permissions-exo/role-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: aab959fc-36be-f500-9f66-407458058c6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/role-groups.md
 ---
 
-# Manage role groups in Exchange Online | Microsoft Learn
+# Manage role groups in Exchange Online
 
 A role group is a special universal security group (USG) in the Role Based Access Control (RBAC) permissions model in Exchange Online. The members of the role group are assigned the same set of roles, and you add and remove permissions from users by adding them to or removing them from the role group. For more information about role groups in Exchange Online, see [Permissions in Exchange Online](permissions-exo).
 

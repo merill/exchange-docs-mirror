@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Create a global address list in Exchange Online | Microsoft Learn
+description: Admins can learn how to create of global address lists (GALs) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/address-lists/create-global-address-list
+platformId: fade6448-bf38-4350-808f-712c5daefea7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn how to create of global address lists (GALs) in Exchange Online.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 59e4955a-8999-4d17-be9f-23a41a23b929
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-26T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-26T00:00:00Z
 document_id: ab0ed59f-71c5-de9b-2b26-bbe12848514d
 document_version_independent_id: 39c67675-d3b8-9a3a-a2cc-87eb372b8d59
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/create-global-address-list.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/address-lists/create-global-address-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/address-lists/create-global-address-list.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: fade6448-bf38-4350-808f-712c5daefea7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/create-global-address-list.md
 ---
 
-# Create a global address list in Exchange Online | Microsoft Learn
+# Create a global address list in Exchange Online
 
 The built-in global address list (GAL) that's automatically created by Exchange Online includes every mail-enabled object in the organization. You can create additional GALs to separate users by organization or location, but a user can only see and use one GAL. For more information about address lists, see [Address lists in Exchange Online](address-lists).
 

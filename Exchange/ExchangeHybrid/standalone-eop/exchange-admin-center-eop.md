@@ -1,59 +1,48 @@
 ---
-layout: Conceptual
 title: Exchange admin center in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn about the web management interface in the add-on.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/exchange-admin-center-eop
-Manager: deniseb
+platformId: c053dddc-f71f-ddbe-067b-771d25ffddc2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2025-07-18T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-07T00:00:00Z
 audience: ITPro
 ms.topic: overview
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 97921f0e-832f-40c7-b56d-414faede5191
-ms.collection:
-- M365-security-compliance
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can learn about the web management interface in the add-on.
+ms.collection: M365-security-compliance
 ms.service: exchange-online
-locale: en-us
 document_id: 5b00016d-7034-4b83-420c-4ac5be89cb72
 document_version_independent_id: a507e7cd-cfa4-feb4-e721-f4f5c8afd3d4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/exchange-admin-center-eop.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/exchange-admin-center-eop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/exchange-admin-center-eop.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c053dddc-f71f-ddbe-067b-771d25ffddc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/exchange-admin-center-eop.md
 ---
 
-# Exchange admin center in the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Exchange admin center in the Built-in security add-on for on-premises mailboxes
 
 The Exchange admin center (EAC) is a web-based management console that's available in the Built-in security add-on for on-premises mailboxes. This version of the EAC is a subset of the EAC in cloud organizations with Exchange Online mailboxes.
 
@@ -84,7 +73,7 @@ The left navigation pane is the first level of navigation for most tasks in the 
     - [Alert policies](/en-us/exchange/monitoring/mail-flow-insights/alert-policy-and-its-configuration)
 - **Roles**:
     - [Admin roles](/en-us/exchange/permissions-exo/permissions-exo)
-    - [User roles](/en-us/exchange/permissions-exo/role-assignment-policies) (role assignment policies for Microsoft 365 Groups)
+    - [User roles](/en-us/exchange/permissions-exo/role-assignment-policies) (role assignment policies in Exchange Online)
 - **Reports**:
     - [Mail flow reports](/en-us/exchange/monitoring/mail-flow-reports/mail-flow-reports)
 - **Insights**: [Mail flow insights](/en-us/exchange/monitoring/mail-flow-insights/mail-flow-insights)

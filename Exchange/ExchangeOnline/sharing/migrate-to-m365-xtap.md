@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Migrate to Microsoft 365 Cross-Tenant Access Policy for sharing Free/Busy, Calendars, and MailTips | Microsoft Learn
+description: A step-by-step guide for tenant administrators migrating existing Organization Relationship, Availability Address Space, and Sharing Policy configurations for accessing Free/Busy, Shared Calendars, and MailTips between organizations hosted in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/migrate-to-m365-xtap
-Manager: dansimp
+platformId: ea50ae1f-50fb-d234-d743-b64957cf93fb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: outlook-services
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: A step-by-step guide for tenant administrators migrating existing Organization Relationship, Availability Address Space, and Sharing Policy configurations for accessing Free/Busy, Shared Calendars, and MailTips between organizations hosted in Microsoft 365.
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 author: alexcotsalas
 ms.author: alexcotsalas
+manager: dansimp
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
-locale: en-us
 document_id: 03fe8101-a4aa-6653-96a9-c6113a694066
 document_version_independent_id: 7ddfa0e9-55dc-654f-9ad3-36cf23a40791
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/migrate-to-m365-xtap.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/migrate-to-m365-xtap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/migrate-to-m365-xtap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ea50ae1f-50fb-d234-d743-b64957cf93fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/migrate-to-m365-xtap.md
 ---
 
-# Migrate to Microsoft 365 Cross-Tenant Access Policy for sharing Free/Busy, Calendars, and MailTips | Microsoft Learn
+# Migrate to Microsoft 365 Cross-Tenant Access Policy for sharing Free/Busy, Calendars, and MailTips
 
 ## Overview
 

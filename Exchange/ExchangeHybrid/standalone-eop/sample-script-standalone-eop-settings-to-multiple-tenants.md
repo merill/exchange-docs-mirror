@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Sample script to view settings for the Built-in security add-on for on-premises mailboxes in multiple organizations | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can use the PowerShell script in this article to view the add-on configuration settings in multiple organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/sample-script-standalone-eop-settings-to-multiple-tenants
-Manager: deniseb
+platformId: 7decb2cc-801f-745a-acb8-a81aced8ee90
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2025-12-11T00:00:00.0000000Z
+manager: deniseb
+ms.date: 2026-12-09T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: e87e84e1-7be0-44bf-a414-d91d60ed8817
-ms.custom:
-- seo-marvel-apr2020
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can use the PowerShell script in this article to view the add-on configuration settings in multiple organizations.
+ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: a7a801b7-c2ea-2c53-b163-5eb09e7fabc6
 document_version_independent_id: ffa694ce-fdba-31ff-009a-7dc4af468fde
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/sample-script-standalone-eop-settings-to-multiple-tenants.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/sample-script-standalone-eop-settings-to-multiple-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/sample-script-standalone-eop-settings-to-multiple-tenants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60932d05-feee-4685-a73b-595e25dd9318
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c43bb58b-1190-419b-8d18-e6052371b599
-platformId: 7decb2cc-801f-745a-acb8-a81aced8ee90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/sample-script-standalone-eop-settings-to-multiple-tenants.md
 ---
 
-# Sample script to view settings for the Built-in security add-on for on-premises mailboxes in multiple organizations | Microsoft Learn
+# Sample script to view settings for the Built-in security add-on for on-premises mailboxes in multiple organizations
 
 If you use the Built-in security add-on for on-premises mailboxes, you can use the script in this article to view (and with modification, configure) the configuration settings in the different organizations you manage.
 
@@ -85,6 +77,10 @@ If you use the Built-in security add-on for on-premises mailboxes, you can use t
 
 ## RunCmdletOnMultipleTenants.ps1
 
+Warning
+
+Microsoft's guidance warns that passing strings from untrusted sources to `Invoke-Expression` can execute arbitrary commands and recommends avoiding it where possible.
+
 ```powershell
 # This script runs Windows PowerShell cmdlets on multiple tenants.
 #
@@ -114,14 +110,15 @@ $UserName = $Company.UserName
 # Get the current entry's Cmdlet.
 $Cmdlet = $Company.Cmdlet
 
-# Connect to Exchange Online PowerShell by using the current entry's UserName. Prompt for the password.
+# Connect to Exchange Online PowerShell by using modern authentication.
 Connect-ExchangeOnline -UserPrincipalName $UserName
 
 # Here's where the script to be run on the tenant goes.
 # In this example, the cmdlet in the .csv file runs.
+
 Invoke-Expression $Cmdlet
 
-# End the current PowerShell session.
+# Disconnect the Exchange Online connection.
 Disconnect-ExchangeOnline -Confirm:$false
 }
 ```

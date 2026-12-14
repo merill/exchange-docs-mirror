@@ -1,46 +1,42 @@
 ---
-layout: Conceptual
 title: Prerequisite Step 4 - Verify Google migration administrator role assignments | Microsoft Learn
+description: Learn how to verify Google migration administrator role assignments to migrate mail from Google Workspace to Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrate-google-mail-prerequisites-admin-role-assignment
+platformId: f86cb0f2-bbf9-e2b4-e94c-a71a282ec22f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to verify Google migration administrator role assignments to migrate mail from Google Workspace to Microsoft 365.
 author: MachelleTranMSFT
 ms.author: dansimp
+manager: serdars
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ms.custom: template-how-to
-locale: en-us
 document_id: 46234192-408f-bca2-54b2-676ca52a6b53
 document_version_independent_id: a82641f7-05c3-68ae-0c54-d2bacdd38f2c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisites-admin-role-assignment.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrate-google-mail-prerequisites-admin-role-assignment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisites-admin-role-assignment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f86cb0f2-bbf9-e2b4-e94c-a71a282ec22f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisites-admin-role-assignment.md
 ---
 
-# Prerequisite Step 4 - Verify Google migration administrator role assignments | Microsoft Learn
+# Prerequisite Step 4 - Verify Google migration administrator role assignments
 
 Note
 

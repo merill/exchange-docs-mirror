@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Transport options in Exchange 2013/Exchange 2007 hybrid deployments | Microsoft Learn
+description: Admins can learn about mail flow and transport options in hybrid deployments with Exchange 2007 and Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-2013-and-2007-hybrid/transport-options
+platformId: 9e249ad8-7047-2c35-f9e4-a1a6fc3518e2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,37 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 92d9e3ca-8d79-4872-9ff7-0067fcdbd434
-ms.reviewer: 
-description: Admins can learn about mail flow and transport options in hybrid deployments with Exchange 2007 and Microsoft 365.
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-20T00:00:00Z
 document_id: fed97db4-ee07-35bd-152e-234ea2273dd3
 document_version_independent_id: e0d75033-0027-99f9-0093-7252f72bc901
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2007-hybrid/transport-options.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-2013-and-2007-hybrid/transport-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/exchange-2013-and-2007-hybrid/transport-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 9e249ad8-7047-2c35-f9e4-a1a6fc3518e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2007-hybrid/transport-options.md
 ---
 
-# Transport options in Exchange 2013/Exchange 2007 hybrid deployments | Microsoft Learn
+# Transport options in Exchange 2013/Exchange 2007 hybrid deployments
 
 A hybrid deployment contains mailboxes in an on-premises Exchange 2007 organization and also in an Exchange Online organization. For more information about hybrid, see [Exchange Server hybrid deployments](../exchange-hybrid).
 

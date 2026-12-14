@@ -1,61 +1,51 @@
 ---
-layout: Conceptual
 title: Procedures for Client Access Rules in Exchange Online | Microsoft Learn
+description: 'Summary: Learn how to view, create, modify, delete, and test Client Access Rules in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/client-access-rules/procedures-for-client-access-rules
+platformId: b4034234-f650-5a89-c07c-8677d8297956
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: 'Summary: Learn how to view, create, modify, delete, and test Client Access Rules in Exchange Online.'
+ms.custom: has-azure-ad-ps-ref
 ms.topic: article
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: a0e11307-3577-499f-b407-6fcfae576844
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-12-04T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-04T00:00:00Z
 document_id: 32e2775b-5234-4f90-ee01-304ce2545fd0
 document_version_independent_id: 6292ef01-dd65-937c-74d9-5767f8107c83
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/procedures-for-client-access-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/client-access-rules/procedures-for-client-access-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/procedures-for-client-access-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: b4034234-f650-5a89-c07c-8677d8297956
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/client-access-rules/procedures-for-client-access-rules.md
 ---
 
-# Procedures for Client Access Rules in Exchange Online | Microsoft Learn
+# Procedures for Client Access Rules in Exchange Online
 
 **Summary**: Learn how to view, create, modify, delete, and test Client Access Rules in Exchange Online.
 

@@ -1,52 +1,47 @@
 ---
-layout: Conceptual
 title: Dynamic Distribution Groups report in the new EAC in Exchange Online | Microsoft Learn
+description: Admins can learn how to use the Dynamic Distribution Groups report in the new Exchange admin center to get insight into the usage of dynamic distribution groups for their organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-dynamic-distribution-groups-report
-Manager: dansimp
+platformId: 8a195e74-1e07-682d-bed7-97d4ae747df7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: v-mathavale
+manager: dansimp
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-ms.custom: 
-description: Admins can learn how to use the Dynamic Distribution Groups report in the new Exchange admin center to get insight into the usage of dynamic distribution groups for their organization.
-ms.date: 2023-02-22T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 7963eeec-e435-57a9-6680-39fa6f246615
 document_version_independent_id: 40733c25-a6f1-7b11-09f2-ac5f39b1d0cc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-dynamic-distribution-groups-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-reports/mfr-dynamic-distribution-groups-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-dynamic-distribution-groups-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 8a195e74-1e07-682d-bed7-97d4ae747df7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-reports/mfr-dynamic-distribution-groups-report.md
 ---
 
-# Dynamic Distribution Groups report in the new EAC in Exchange Online | Microsoft Learn
+# Dynamic Distribution Groups report in the new EAC in Exchange Online
 
 The Dynamic Distribution Groups report in the new Exchange admin center provides insight into the usage of dynamic distribution groups for your organization. You can find this report at **Reports** &gt; **Mail Flow** in the new EAC.
 

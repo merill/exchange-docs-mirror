@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Enable or disable access to Outlook for Windows | Microsoft Learn
+description: Admins can learn how to enable or disable user access to the new Outlook (Outlook for Windows) for work or school mailboxes, and show or hide the 'Try the new Outlook' toggle in classic Outlook.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook
+platformId: 0b89a0c3-47b1-bc17-578c-c55206833dc4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 author: Benny-54
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.localizationpriority: medium
-description: Admins can learn how to enable or disable user access to the new Outlook (Outlook for Windows) for work or school mailboxes, and show or hide the 'Try the new Outlook' toggle in classic Outlook.
 ms.topic: how-to
-ms.assetid: 
-ms.reviewer: 
+ms.assetid: ''
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: outlook
-f1.keywords:
-- NOCSH
-ms.date: 2025-03-07T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2025-03-07T00:00:00Z
 document_id: 9c57a985-2bd9-fa92-ae60-7ba86a91c7ca
 document_version_independent_id: fa3fdd7d-1d07-4a0d-29b5-77e547ec3a5a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0b89a0c3-47b1-bc17-578c-c55206833dc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook.md
 ---
 
-# Enable or disable access to Outlook for Windows | Microsoft Learn
+# Enable or disable access to Outlook for Windows
 
 By default, users in Microsoft 365 or Office 365 can access their work or school mailboxes using Outlook for Windows (formerly known as the new Outlook for Windows). Admins can use the following methods to control user access to work or school mailboxes in Outlook for Windows:
 

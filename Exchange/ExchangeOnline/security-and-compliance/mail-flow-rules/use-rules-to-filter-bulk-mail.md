@@ -1,61 +1,52 @@
 ---
-layout: Conceptual
 title: Use mail flow rules to filter bulk email in Exchange Online | Microsoft Learn
+description: Learn how to use mail flow rules (transport rules) to identify bulk email and request spam filtering in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/use-rules-to-filter-bulk-mail
+platformId: 87af6b5f-1328-7bb4-5f7b-ebf9253a736c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
+manager: serdars
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 2889c82e-fab0-4e85-87b0-b001b2ccd4f7
-ms.collection:
-- M365-security-compliance
-description: Learn how to use mail flow rules (transport rules) to identify bulk email and request spam filtering in Exchange Online.
+ms.collection: M365-security-compliance
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1015
 ms.service: exchange-online
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-12-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7832b4a6-3080-e5cc-3a53-17455e754b5a
 document_version_independent_id: 6976eee4-ccac-1fc3-f158-2b87223fd1f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-filter-bulk-mail.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/use-rules-to-filter-bulk-mail
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-filter-bulk-mail.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 87af6b5f-1328-7bb4-5f7b-ebf9253a736c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-filter-bulk-mail.md
 ---
 
-# Use mail flow rules to filter bulk email in Exchange Online | Microsoft Learn
+# Use mail flow rules to filter bulk email in Exchange Online
 
 In cloud-based organizations, anti-spam policies (also known as spam filter policies or content filter policies) scan inbound messages for spam and bulk mail (also known as gray mail). For more information, see [Configure anti-spam policies](/en-us/defender-office-365/anti-spam-policies-configure).
 

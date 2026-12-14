@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: What you need to know about migrating your IMAP mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+description: You can migrate the contents of user mailboxes from your source email system to Microsoft 365 or Office 365 using the Internet Message Access Protocol (IMAP).
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes
-Manager: jtremper
+platformId: 5bc61299-9864-4c43-f9c8-c401d57f9ac0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: article
 author: MicrosoftHeidi
 ms.author: heidip
 ms.assetid: 3fe19996-29bc-4879-aab9-5a622b2f1481
-ms.reviewer: 
-description: You can migrate the contents of user mailboxes from your source email system to Microsoft 365 or Office 365 using the Internet Message Access Protocol (IMAP).
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,37 +30,28 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2024-03-12T00:00:00.0000000Z
-locale: en-us
+manager: jtremper
+ms.date: 2026-12-14T00:00:00Z
 document_id: 87d524e9-45c9-db6a-a0f3-f86fd0dfc937
 document_version_independent_id: 5fce9a3e-b3a2-a809-d180-00a4abdb6b44
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5bc61299-9864-4c43-f9c8-c401d57f9ac0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes.md
 ---
 
-# What you need to know about migrating your IMAP mailboxes to Microsoft 365 or Office 365 | Microsoft Learn
+# What you need to know about migrating your IMAP mailboxes to Microsoft 365 or Office 365
 
 You can migrate the contents of user mailboxes from your source email system to Microsoft 365 or Office 365. Use the Internet Message Access Protocol (IMAP) to migrate email when:
 
@@ -106,7 +99,7 @@ These general steps apply whether you're migrating from Gmail or another IMAP sy
     To perform the migration, you need an administrator account that has permissions, or the username and password to each mailbox.
 5. If you're using the steps described in [Migrate Google Apps mailboxes to Microsoft 365 or Office 365](migrate-g-suite-mailboxes) or [Migrate other types of IMAP mailboxes to Microsoft 365 or Office 365](migrate-other-types-of-imap-mailboxes), you'll create a list of mailboxes to migrate (CSV file). These migrations instructions start from the Exchange admin center, and you'll need to create a CSV file that lists the email addresses, usernames, and passwords for the mailboxes you want to migrate.
 
-    You can also use the migrations page or setup instructions in the [Admin center preview to migrate from IMAP](imap-migration-in-the-admin-center) systems such as Gmail, Hotmail.com, or Outlook.com. These steps are the best if you plan to migrate mail for only a few users (less than 50). If you're migrating mail for more users, it's easier to use a CSV file to enter all the information for the accounts.
+    For IMAP migrations, use the Exchange admin center (EAC) to create a migration endpoint and migration batch. Prepare a CSV file containing the required mailbox information, and follow the steps in [Migrate other types of IMAP mailboxes to Microsoft 365 or Office 365](migrate-other-types-of-imap-mailboxes).
 6. Connect Microsoft 365 or Office 365 to the source email system.
 
     To migrate email successfully, Microsoft 365 or Office 365 needs to connect and communicate with the source email system. To do this, Microsoft 365 or Office 365 uses a migration endpoint, the settings that are used to create the connection.
@@ -142,5 +135,4 @@ If you're comfortable with what's involved in migrating mailboxes to Microsoft 3
 - [Some other IMAP enabled email system](migrate-other-types-of-imap-mailboxes)
 
     This procedure uses the Exchange admin center steps for an IMAP migration.
-- [IMAP migration in the Admin center](imap-migration-in-the-admin-center)
 - [Use PowerShell to perform an IMAP migration to Microsoft 365 or Office 365](/en-us/office365/enterprise/powershell/use-powershell-to-perform-an-imap-migration-to-office-365)

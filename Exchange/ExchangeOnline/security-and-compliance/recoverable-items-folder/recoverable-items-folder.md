@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Recoverable Items folder in Exchange Online | Microsoft Learn
+description: 'Summary: Admins can learn how deleted items in mailboxes are protected in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/recoverable-items-folder
+platformId: 94d235f6-f0a6-ca53-8527-563d4739ef46
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ai-usage: ai-assisted
-description: 'Summary: Admins can learn how deleted items in mailboxes are protected in Exchange Online.'
 ms.topic: article
 author: AshaIyengar21
 ms.author: srvar
 ms.assetid: efc48fb4-2ed8-4d05-93af-f3505fbc389d
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-server-it-pro
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-09-25T00:00:00Z
 document_id: 6fbbc82b-b1c8-f2b7-9f57-9fa9137305a3
 document_version_independent_id: f1ce321a-ed5e-fe57-450d-35cc7b104350
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/recoverable-items-folder.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/recoverable-items-folder/recoverable-items-folder
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/recoverable-items-folder.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 94d235f6-f0a6-ca53-8527-563d4739ef46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/recoverable-items-folder.md
 ---
 
-# Recoverable Items folder in Exchange Online | Microsoft Learn
+# Recoverable Items folder in Exchange Online
 
 Important
 

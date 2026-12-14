@@ -1,58 +1,49 @@
 ---
-layout: Conceptual
 title: Deliver cloud-detected spam to the Junk Email folder in on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises Exchange organizations can learn how to configure their on-premises Exchange organization to correctly move cloud-detected spam messages to the Junk Email folder in on-premises mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/configure-eop-spam-protection-hybrid
-Manager: chrisda
+platformId: 3bb9ad97-fac2-ab83-4077-768b4f57c650
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
-ms.date: 2025-12-16T00:00:00.0000000Z
+manager: chrisda
+ms.date: 2025-12-16T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 0cbaccf8-4afc-47e3-a36d-a84598a55fb8
-ms.collection:
-- M365-security-compliance
-description: Admins in on-premises Exchange organizations can learn how to configure their on-premises Exchange organization to correctly move cloud-detected spam messages to the Junk Email folder in on-premises mailboxes.
+ms.collection: M365-security-compliance
 ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: 2ebc5a87-7c60-84d9-0de1-fdc5b86bb36e
 document_version_independent_id: cf3ee91b-8200-5438-053a-98aa15a6165b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/configure-eop-spam-protection-hybrid.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/configure-eop-spam-protection-hybrid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/configure-eop-spam-protection-hybrid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 3bb9ad97-fac2-ab83-4077-768b4f57c650
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/configure-eop-spam-protection-hybrid.md
 ---
 
-# Deliver cloud-detected spam to the Junk Email folder in on-premises mailboxes | Microsoft Learn
+# Deliver cloud-detected spam to the Junk Email folder in on-premises mailboxes
 
 Note
 

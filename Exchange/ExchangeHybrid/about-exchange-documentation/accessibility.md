@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Accessibility of Microsoft products for people with disabilities | Microsoft Learn
+description: 'Microsoft is committed to making its products and services easier for everyone to use. The following sections provide information about the features, products, and services that make Microsoft Exchange more accessible for people with disabilities:'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/about-exchange-documentation/accessibility
+platformId: c99cf43b-f26c-61cf-b0ea-d81fae05ba33
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: article
 ms.service: exchange-server-it-pro
@@ -24,35 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: a7203ebd-ffac-4a8d-a2d0-6c8a61c8eeb8
-ms.reviewer: 
-description: 'Microsoft is committed to making its products and services easier for everyone to use. The following sections provide information about the features, products, and services that make Microsoft Exchange more accessible for people with disabilities:'
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2018-06-25T00:00:00Z
 document_id: 911db985-4b83-d40e-965e-0a5527162aac
 document_version_independent_id: 98ba4cd2-4b1d-cc8f-cdaf-ec7798282ec8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/about-exchange-documentation/accessibility.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: about-exchange-documentation/accessibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/about-exchange-documentation/accessibility.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/390894b2-8646-4f7e-b8cd-2209156272a9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12b23b77-ab37-4318-a036-4f6690586386
-platformId: c99cf43b-f26c-61cf-b0ea-d81fae05ba33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/about-exchange-documentation/accessibility.md
 ---
 
-# Accessibility of Microsoft products for people with disabilities | Microsoft Learn
+# Accessibility of Microsoft products for people with disabilities
 
 Microsoft is committed to making its products and services easier for everyone to use. The following sections provide information about the features, products, and services that make Microsoft Exchange more accessible for people with disabilities:
 

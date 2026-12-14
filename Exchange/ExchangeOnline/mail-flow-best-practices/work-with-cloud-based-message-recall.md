@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Work with Cloud-based Message Recall | Microsoft Learn
+description: Learn about the major changes made to the way that message recall works in the service.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/work-with-cloud-based-message-recall
-Manager: arindamt
+platformId: 03796f2e-89bb-989c-8daf-c59ff41b4c7f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.author: arindamt
+manager: arindamt
 ms.topic: how-to
 author: v-jmathew
 ms.service: exchange-online
 ms.assetid: 0e6cd9d5-ad3e-418a-8ea9-3bf33332c491
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
-f1.keywords:
-- NOCSH
-description: Learn about the major changes made to the way that message recall works in the service.
+f1.keywords: NOCSH
 audience: ITPro
-ms.date: 2025-11-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-25T00:00:00Z
 document_id: 47cc990d-e284-7407-a3c0-013cb2ddc2a5
 document_version_independent_id: d6f6eab1-e356-7390-a0bc-d74e9755867c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/work-with-cloud-based-message-recall.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/work-with-cloud-based-message-recall
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/work-with-cloud-based-message-recall.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 03796f2e-89bb-989c-8daf-c59ff41b4c7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/work-with-cloud-based-message-recall.md
 ---
 
-# Work with Cloud-based Message Recall | Microsoft Learn
+# Work with Cloud-based Message Recall
 
 With the new Cloud-based Message Recall, we made major changes to how message recall works in the service. You can trigger Message Recall in the [Classic Outlook, New Outlook, Outlook on the web](https://support.microsoft.com/en-us/outlook/mail/how-to-recall-an-email-in-outlook-requirements-limitations-steps#PickTab=Outlook_on_the_web), Outlook for Mac, and Outlook for Android/iOS. The process of initiating a recall from the Outlook client remains the same. But once the recall is initiated, the Message Recall feature agent intercepts the recall messages and then works to delete the original message from recipient mailboxes.
 

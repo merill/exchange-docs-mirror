@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: How to migrate mailboxes from one Microsoft 365 or Office 365 organization to another | Microsoft Learn
+description: Learn how to migrate mailboxes and service settings from one tenant to another tenant in a business-merger scenario.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrate-mailboxes-across-tenants
+platformId: f3b91f3e-0718-059b-8b7b-a4405321d5dd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to migrate mailboxes and service settings from one tenant to another tenant in a business-merger scenario.
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 65af7d77-3e79-44d4-9173-04fd991358b7
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -25,42 +27,31 @@ search.appverid:
 - MOE150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - has-azure-ad-ps-ref
 ms.service: exchange-online
+manager: serdars
 ms.localizationpriority: high
-ms.date: 2024-05-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 59062d31-9618-f316-c6b9-1ed30319aa7f
 document_version_independent_id: b5d5266d-ad7d-bc44-53a3-59aecf46391e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-mailboxes-across-tenants.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrate-mailboxes-across-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrate-mailboxes-across-tenants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: f3b91f3e-0718-059b-8b7b-a4405321d5dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-mailboxes-across-tenants.md
 ---
 
-# How to migrate mailboxes from one Microsoft 365 or Office 365 organization to another | Microsoft Learn
+# How to migrate mailboxes from one Microsoft 365 or Office 365 organization to another
 
 Note
 

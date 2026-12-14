@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Enable or disable hierarchical address books in Exchange Online | Microsoft Learn
+description: Admins can learn how to enable and configure or disable a hierarchical address book in their Exchange Online organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books
+platformId: 6d770e06-deba-9df3-966d-eac9514f9533
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn how to enable and configure or disable a hierarchical address book in their Exchange Online organization.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: martri
 ms.assetid: b4c3a175-ce5e-4bfb-a4a0-92d25f3644b3
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: fe9eef8a-3acf-ed01-ddec-c1bc1f0a7f73
 document_version_independent_id: f6c9ef82-8b91-2b3c-ec21-8675a3f25386
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 6d770e06-deba-9df3-966d-eac9514f9533
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books.md
 ---
 
-# Enable or disable hierarchical address books in Exchange Online | Microsoft Learn
+# Enable or disable hierarchical address books in Exchange Online
 
 The hierarchical address book (HAB) allows users to look for recipients in their address book using an organizational hierarchy. For more information, see [Hierarchical address books](hierarchical-address-books).
 

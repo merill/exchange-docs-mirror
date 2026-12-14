@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Best practices for configuring the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can follow these best-practice configuration recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/standalone-eop/best-practices-for-configuring-eop
-Manager: deniseb
+platformId: 434ae4bc-49d8-ef46-ddc5-b7288c48d0c2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: chrisda
 author: chrisda
+manager: deniseb
 audience: ITPro
 ms.topic: best-practice
 ms.localizationpriority: medium
 ms.assetid: faf1efd1-3b0c-411a-804d-17f37292eac0
-description: Admins in on-premises organizations that use the Built-in security add-on for on-premises mailboxes can follow these best-practice configuration recommendations.
 ms.service: exchange-online
-ms.date: 2026-12-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-01T00:00:00Z
 document_id: ea3eadd3-87eb-c456-9f3d-94b04afdbf0a
 document_version_independent_id: 574ef583-477b-7524-d4cc-c0d54b361ecb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/best-practices-for-configuring-eop.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standalone-eop/best-practices-for-configuring-eop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/standalone-eop/best-practices-for-configuring-eop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 434ae4bc-49d8-ef46-ddc5-b7288c48d0c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/standalone-eop/best-practices-for-configuring-eop.md
 ---
 
-# Best practices for configuring the Built-in security add-on for on-premises mailboxes | Microsoft Learn
+# Best practices for configuring the Built-in security add-on for on-premises mailboxes
 
 Follow the best-practice recommendations in this article for configuring the Built-in security add-on for on-premises mailboxes. These recommendations set you up for success and avoid common configuration errors. This article assumes you already completed the setup process for the Built-in security add-on for on-premises mailboxes. If your setup isn't finished, see [Set up the Built-in security add-on for on-premises mailboxes](set-up-your-eop-service).
 

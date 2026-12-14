@@ -1,61 +1,52 @@
 ---
-layout: Conceptual
 title: Use mail flow rules to set the SCL in messages in Exchange Online | Microsoft Learn
+description: Learn how to use Exchange mail flow rules (transport rules) and spam confidence level (SCL) values to submit filtering requests for messages.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/use-rules-to-set-scl
+platformId: a5b0ed81-0ab7-a385-1619-ed1dd2fc77e4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
-ms.author: serdars
+f1.keywords: NOCSH
+ms.author: ericacho
 author: serdars
-ms.date: 2026-08-11T00:00:00.0000000Z
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 4ccab17a-6d49-4786-aa28-92fb28893e99
-ms.collection:
-- M365-security-compliance
-description: Learn how to use Exchange mail flow rules (transport rules) and spam confidence level (SCL) values to submit filtering requests for messages.
+ms.collection: M365-security-compliance
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1015
 ms.service: exchange-online
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d2d2006-3af2-366e-50f8-c42a007a1e66
 document_version_independent_id: 8d4ec857-121f-163f-9691-93668cd6f9a2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-set-scl.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/use-rules-to-set-scl
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-set-scl.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: a5b0ed81-0ab7-a385-1619-ed1dd2fc77e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/use-rules-to-set-scl.md
 ---
 
-# Use mail flow rules to set the SCL in messages in Exchange Online | Microsoft Learn
+# Use mail flow rules to set the SCL in messages in Exchange Online
 
 In cloud-based organizations, anti-spam policies (also known as spam filter policies or content filter policies) scan inbound messages for spam. For more information, see [Configure anti-spam policies](/en-us/defender-office-365/anti-spam-policies-configure).
 

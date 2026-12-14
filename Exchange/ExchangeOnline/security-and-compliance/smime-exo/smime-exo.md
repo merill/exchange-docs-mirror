@@ -1,51 +1,46 @@
 ---
-layout: Conceptual
 title: S/MIME in Exchange Online | Microsoft Learn
+description: Admins can learn about how S/MIME works in Exchange Online for message encryption and digitally signed messages.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/smime-exo/smime-exo
+platformId: a0e0eee8-72ea-99dc-6dc2-160de58aeb32
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about how S/MIME works in Exchange Online for message encryption and digitally signed messages.
 ms.topic: article
 author: Srividyavaranasi
 ms.author: srvar
 ms.reviewer: smithre4
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 document_id: 146e1dad-3eff-cf6b-19aa-a859c92ac178
 document_version_independent_id: 01f13ce8-3d11-9a09-5c3c-a01d9a51f887
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/smime-exo/smime-exo.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/smime-exo/smime-exo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/smime-exo/smime-exo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: a0e0eee8-72ea-99dc-6dc2-160de58aeb32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/smime-exo/smime-exo.md
 ---
 
-# S/MIME in Exchange Online | Microsoft Learn
+# S/MIME in Exchange Online
 
 S/MIME (Secure/Multipurpose internet Mail Extensions) is a widely accepted protocol for sending digitally signed and encrypted messages. S/MIME in Exchange Online provides the following services for email messages:
 

@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Deprecation of Exchange Web Services in Exchange Online | Microsoft Learn
+description: Learn about deprecation of Exchange Web Services (EWS) in Exchange Online
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online
+platformId: a21fe27f-f46a-8cc8-6380-fedfe32c7b15
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ai-usage: ai-assisted
 author: Srividyavaranasi
 ms.author: srvar
+manager: serdars
 ms.service: exchange-online
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 search.appverid: MET150
-description: Learn about deprecation of Exchange Web Services (EWS) in Exchange Online
 audience: Admin
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-03T00:00:00Z
 document_id: 1cb5eb0b-92e6-92ab-0b7e-c13c6ac7ac83
 document_version_independent_id: d01fa1c6-846a-209f-0a25-1480752456ca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a21fe27f-f46a-8cc8-6380-fedfe32c7b15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online.md
 ---
 
-# Deprecation of Exchange Web Services in Exchange Online | Microsoft Learn
+# Deprecation of Exchange Web Services in Exchange Online
 
 In 2018, we announced that [Exchange Web Services (EWS) will no longer receive functionality updates](https://techcommunity.microsoft.com/blog/exchange/upcoming-changes-to-exchange-web-services-ews-api-for-office-365/608055). In 2023, we announced that [EWS will be disabled in Exchange Online in October 2026](https://devblogs.microsoft.com/microsoft365dev/retirement-of-exchange-web-services-in-exchange-online/). See blog post [Exchange Online EWS, Your Time is Almost Up](https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361) for the latest updates on timeline and disablement process.
 
@@ -90,17 +81,12 @@ The following EWS API gaps are prioritized for delivery. Estimated availability 
 | Gap | Capability description | ETA |
 | --- | --- | --- |
 | Import-Export (Archive) | Export and import mailbox items in archive mailboxes in a full-fidelity format. | Q4 CY2026 |
-| Import-Export (Public Folder) | Export and import public folder items in a full-fidelity format. This capability doesn't include public folder CRUD APIs. | Q4 CY2026 |
+| Import-Export (Public Folder) | Export and import public folder items in a full-fidelity format. This capability doesn't include public folder CRUD APIs. | Q1 CY2027 |
 | Import-Export (Group) | Export and import items in Microsoft 365 Group mailboxes in a full-fidelity format. | Q4 CY2026 |
 | In-Place Archive (Generic CRUD) | Access and manage mailbox items in an existing In-Place Archive. This capability doesn't create archive mailboxes. | Q4 CY2026 |
-| Notes | Access and manage Exchange mailbox notes (`IPM.StickyNote`) through Microsoft Graph. | Q3 CY2026 |
-| Exchange Admin API | Manage selected Exchange recipient and mailbox settings, including folder permissions, through Exchange Admin APIs. | Q4 CY2026 |
-| Sovereign Cloud availability | Make Exchange workload APIs required for EWS migration available in supported sovereign clouds. | Q4 CY2026 |
-| Report Message | Report a message as junk, phishing, or not junk, which improves mail filtering. | Q4 CY2026 |
-| Non-draft MIME update/creation | Create or update non-draft messages by using MIME content. | Q4 CY2026 |
-| User Configuration objects | Access and manage user configuration objects stored as folder-associated items in mailbox folders. | Q4 CY2026 |
-| Contact Lists | Access and manage personal contact lists stored in a mailbox. | Q3 CY2026 |
-| Additional Contact Properties | Access additional personal contact properties that are available in EWS but not Microsoft Graph. | Q3 CY2026 |
+| Sovereign Cloud availability | Make Exchange workload APIs required for EWS migration available in supported sovereign clouds. | Q1 CY2027 |
+| User Configuration objects | Access and manage user configuration objects stored as folder-associated items in mailbox folders. | Q1 CY2027 |
+| Additional Contact Properties | Access additional personal contact properties that are available in EWS but not Microsoft Graph. | Q4 CY2026 |
 | Mark All Items As Read | Update the read state of all messages in a mail folder in one operation. | Q4 CY2026 |
 
 ### Confirmed capabilities that won't be added

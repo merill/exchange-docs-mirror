@@ -1,52 +1,47 @@
 ---
-layout: Conceptual
 title: Graph-based message trace API onboarding guide | Microsoft Learn
+description: Admins can use the Graph API to trace email messages in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/graph-api-message-trace
-Manager: anaruxa
+platformId: 556490d7-e1a2-7e39-e76f-faaec8073d9b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: lusassl
 author: lusassl-msft
+manager: anaruxa
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-ms.custom: 
-description: Admins can use the Graph API to trace email messages in Exchange Online.
-ms.date: 2026-02-02T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-02-02T00:00:00Z
 document_id: 6b14ada1-520d-1989-ff44-f52816015fda
 document_version_independent_id: 1e7b9c13-4c1e-fec6-f00d-66438cf60721
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/graph-api-message-trace.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/trace-an-email-message/graph-api-message-trace
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/trace-an-email-message/graph-api-message-trace.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 556490d7-e1a2-7e39-e76f-faaec8073d9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/trace-an-email-message/graph-api-message-trace.md
 ---
 
-# Graph-based message trace API onboarding guide | Microsoft Learn
+# Graph-based message trace API onboarding guide
 
 This article walks you through how to onboard to the [Graph-based Message Trace API](/en-us/graph/api/resources/exchangemessagetrace). This Microsoft Graph REST API lets you trace email messages that have passed through your Exchange Online organization within the last 90 days.
 

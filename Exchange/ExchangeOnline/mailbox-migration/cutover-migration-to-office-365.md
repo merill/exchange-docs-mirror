@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Migrate email to Exchange Online using the Exchange cutover method in Exchange Online | Microsoft Learn
+description: An article describing when and how to do a cutover migration from a source email system to Microsoft 365 or Office 365 Exchange.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/cutover-migration-to-office-365
-Manager: jtremper
+platformId: 8f85dbd2-ffe9-69d2-7642-3b86a14377cf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
@@ -16,8 +19,7 @@ ms.topic: upgrade-and-migration-article
 author: lkueter
 ms.author: heidip
 ms.assetid: 9496e93c-1e59-41a8-9bb3-6e8df0cd81b4
-ms.reviewer: 
-description: An article describing when and how to do a cutover migration from a source email system to Microsoft 365 or Office 365 Exchange.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,39 +30,28 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2024-03-28T00:00:00.0000000Z
-locale: en-us
+manager: jtremper
+ms.date: 2024-03-28T00:00:00Z
 document_id: 721f096d-23d4-0fed-4f5e-0e0964798e8f
 document_version_independent_id: 3af25c86-f5e9-1b9c-ffb6-d0d1afa7210e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/cutover-migration-to-office-365.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/cutover-migration-to-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/cutover-migration-to-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 8f85dbd2-ffe9-69d2-7642-3b86a14377cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/cutover-migration-to-office-365.md
 ---
 
-# Migrate email to Exchange Online using the Exchange cutover method in Exchange Online | Microsoft Learn
+# Migrate email to Exchange Online using the Exchange cutover method in Exchange Online
 
 As part of a Microsoft 365 or Office 365 deployment, you can migrate the contents of user mailboxes from a source email system to Microsoft 365 or Office 365. When you do this all at one time, it's called a cutover migration. Choosing a cutover migration is suggested when:
 

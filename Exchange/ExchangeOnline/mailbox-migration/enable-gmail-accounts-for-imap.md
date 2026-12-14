@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Enable your Gmail account for IMAP in Exchange Online | Microsoft Learn
+description: Enable yor Gmail account for IMAP so you can view and edit your mail in Microsoft Outlook app.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/enable-gmail-accounts-for-imap
+platformId: 3dacd42c-2255-3795-f414-eb6aaadca7d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 16380df7-3911-4bc8-943b-cae9ace27827
-ms.reviewer: 
-description: Enable yor Gmail account for IMAP so you can view and edit your mail in Microsoft Outlook app.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -30,39 +32,30 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adm_O365
 - O365E_AdvSetupEnableGmailImap
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 258ff27e-2230-1dcf-df9e-258a76bc298a
 document_version_independent_id: f66b0e32-e4c4-f479-96a6-7d6dc65e29f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/enable-gmail-accounts-for-imap.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/enable-gmail-accounts-for-imap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/enable-gmail-accounts-for-imap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 3dacd42c-2255-3795-f414-eb6aaadca7d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/enable-gmail-accounts-for-imap.md
 ---
 
-# Enable your Gmail account for IMAP in Exchange Online | Microsoft Learn
+# Enable your Gmail account for IMAP in Exchange Online
 
 Internet Message Access Protocol (IMAP) is a protocol that allows you to download messages from a mail provider's servers, such as those for Gmail, onto your computer so you can use Microsoft Outlook to view and edit your email, even when aren't connected to the internet.
 

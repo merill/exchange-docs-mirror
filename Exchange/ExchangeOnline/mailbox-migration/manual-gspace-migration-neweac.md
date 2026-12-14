@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Perform manual Google Workspace migration in the Exchange admin center in Exchange Online | Microsoft Learn
+description: Instructions for manually migrating from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches in EAC.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/manual-gspace-migration-neweac
+platformId: 6eb4a40f-092f-27cc-6350-054b6ab5e565
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: mchollinger
 author: AshaIyengar21
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Instructions for manually migrating from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches in EAC.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 43a69b65-0644-8591-428d-3df7a0f34ea3
 document_version_independent_id: 17b874b6-54e2-7859-3a07-ef0402cbbe26
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manual-gspace-migration-neweac.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/manual-gspace-migration-neweac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/manual-gspace-migration-neweac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 6eb4a40f-092f-27cc-6350-054b6ab5e565
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manual-gspace-migration-neweac.md
 ---
 
-# Perform manual Google Workspace migration in the Exchange admin center in Exchange Online | Microsoft Learn
+# Perform manual Google Workspace migration in the Exchange admin center in Exchange Online
 
 The migration process takes several steps and can take from several hours to a couple of days depending on the amount of data you're migrating.
 

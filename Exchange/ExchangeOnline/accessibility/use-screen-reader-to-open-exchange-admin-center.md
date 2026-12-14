@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Use a screen reader to open the Classic Exchange admin center in Exchange Online | Microsoft Learn
+description: Admins can learn how to use a screen reader to open the Classic Exchange admin center (Classic EAC) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/accessibility/use-screen-reader-to-open-exchange-admin-center
+platformId: f2962a7e-6252-99d8-e6de-ff94fe8ae374
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: 69a5beef-a6e7-4d2e-9446-e2a0de9514f4
-ms.reviewer: 
-description: Admins can learn how to use a screen reader to open the Classic Exchange admin center (Classic EAC) in Exchange Online.
+ms.reviewer: ''
+manager: serdars
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: A11y_UseSR
 ms.service: exchange-online
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-26T00:00:00Z
 document_id: d3325790-f2d9-4139-0874-2e21117ae766
 document_version_independent_id: 6263fe56-d5b9-39d3-1010-80d999720712
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-open-exchange-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility/use-screen-reader-to-open-exchange-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/accessibility/use-screen-reader-to-open-exchange-admin-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f2962a7e-6252-99d8-e6de-ff94fe8ae374
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-open-exchange-admin-center.md
 ---
 
-# Use a screen reader to open the Classic Exchange admin center in Exchange Online | Microsoft Learn
+# Use a screen reader to open the Classic Exchange admin center in Exchange Online
 
 The Classic Exchange admin center (Classic EAC) is a web-based app that lets you manage your Exchange Online organization in a web browser. Using a screen reader and keyboard shortcuts, you can open the EAC and perform administrative tasks (based on your permissions).
 

@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Edge Transport servers in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+description: Admins can learn about hybrid mail routing with Exchange 2010 SP3 or Exchange 2013 Edge Transport servers in Exchange 2010 hybrid deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-2013-and-2010-hybrid/edge-transport
+platformId: f54e5004-01a2-2356-8ced-fe373a6102d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,33 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 924f895e-5987-48d0-b113-9d26dcbcdae0
-ms.reviewer: 
-description: Admins can learn about hybrid mail routing with Exchange 2010 SP3 or Exchange 2013 Edge Transport servers in Exchange 2010 hybrid deployments.
-ms.date: 2025-10-21T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-21T00:00:00Z
 document_id: 66ba5631-5eb8-75e3-6dd8-855e553a6bec
 document_version_independent_id: 2ae685be-4dff-6a5f-74ac-67a67bbb4cda
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/edge-transport.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-2013-and-2010-hybrid/edge-transport
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/edge-transport.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: f54e5004-01a2-2356-8ced-fe373a6102d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/edge-transport.md
 ---
 
-# Edge Transport servers in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+# Edge Transport servers in Exchange 2013/Exchange 2010 hybrid deployments
 
 Hybrid deployments between Exchange Online and on-premises Exchange 2010 organizations with Edge Transport servers require direct mail routing between Microsoft 365 and the Edge Transport servers. The Edge Transport servers used in hybrid mail flow must run one of the following versions of Exchange:
 

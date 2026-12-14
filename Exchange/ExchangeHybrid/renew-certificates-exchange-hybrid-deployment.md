@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Renew certificates in Exchange Hybrid deployment | Microsoft Learn
+description: steps to renew TLS certificates in an Exchange Hybrid deployment
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/renew-certificates-exchange-hybrid-deployment
-Manager: dscontentpm
+platformId: 395bb8c8-eb2d-609b-782e-669a5924844e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: steps to renew TLS certificates in an Exchange Hybrid deployment
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.author: arindamt
 author: arindamthokder
+manager: dscontentpm
 audience: Admin
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
-ms.custom:
-- Exchange Hybrid
+ms.custom: Exchange Hybrid
 ms.reviewer: arindamt
-locale: en-us
 document_id: 4688381e-61e5-0a6d-5b97-1e2cf605b3b9
 document_version_independent_id: 01e595ea-d532-bd5e-4aa4-40fa6252ecb1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/renew-certificates-exchange-hybrid-deployment.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: renew-certificates-exchange-hybrid-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/renew-certificates-exchange-hybrid-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 395bb8c8-eb2d-609b-782e-669a5924844e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/renew-certificates-exchange-hybrid-deployment.md
 ---
 
-# Renew certificates in Exchange Hybrid deployment | Microsoft Learn
+# Renew certificates in Exchange Hybrid deployment
 
 ## Summary
 

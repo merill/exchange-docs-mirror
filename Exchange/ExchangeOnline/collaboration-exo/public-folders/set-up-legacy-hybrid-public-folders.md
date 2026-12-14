@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Configure legacy on-premises public folders for a hybrid deployment in Exchange Online | Microsoft Learn
+description: 'Summary: Use the steps in this article to synchronize public folders between Microsoft 365 and your Exchange Server 2010 on-premises deployment.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/set-up-legacy-hybrid-public-folders
+platformId: 222e3040-f53a-d47a-e3b6-8ae47d407bd7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.topic: install-set-up-deploy
 author: AshaIyengar21
 ms.service: exchange-online
@@ -22,39 +26,26 @@ ms.collection:
 - Ent_O365_Hybrid
 - exchange-online
 - M365-email-calendar
-description: 'Summary: Use the steps in this article to synchronize public folders between Microsoft 365 and your Exchange Server 2010 on-premises deployment.'
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-06-03T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-12-03T00:00:00Z
 document_id: 45f5e210-5945-277a-12dc-f1eae01ba403
 document_version_independent_id: a9a867e0-e3eb-ffbb-2013-47707a6b4364
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-legacy-hybrid-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/set-up-legacy-hybrid-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-legacy-hybrid-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 222e3040-f53a-d47a-e3b6-8ae47d407bd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-legacy-hybrid-public-folders.md
 ---
 
-# Configure legacy on-premises public folders for a hybrid deployment in Exchange Online | Microsoft Learn
+# Configure legacy on-premises public folders for a hybrid deployment in Exchange Online
 
 **Summary**: Use the steps in this article to synchronize public folders between Microsoft 365 and your Exchange Server 2010 on-premises deployment.
 

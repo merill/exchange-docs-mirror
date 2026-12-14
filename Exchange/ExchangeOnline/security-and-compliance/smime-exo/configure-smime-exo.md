@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Configure S/MIME in Exchange Online | Microsoft Learn
+description: Admins can learn about the basic steps for configuring S/MIME in Exchange Online for message encryption and digitally signed messages.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/smime-exo/configure-smime-exo
+platformId: 9e73aa0d-a283-33e2-14dd-ea51c0c40227
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 author: Srividyavaranasi
 ms.author: srvar
-ms.date: 2026-12-03T00:00:00.0000000Z
+manager: serdars
+ms.date: 2026-12-03T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 887c710b-0ec6-4ff0-8065-5f05f74afef3
-description: Admins can learn about the basic steps for configuring S/MIME in Exchange Online for message encryption and digitally signed messages.
 ms.custom: seo-marvel-apr2020
 ms.service: exchange-online
-locale: en-us
 document_id: 0db0df87-55f0-94ec-70a9-1448fecf0643
 document_version_independent_id: e3e3f11b-ca34-e57c-e7b7-6d7bf0848028
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/smime-exo/configure-smime-exo.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/smime-exo/configure-smime-exo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/smime-exo/configure-smime-exo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 9e73aa0d-a283-33e2-14dd-ea51c0c40227
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/smime-exo/configure-smime-exo.md
 ---
 
-# Configure S/MIME in Exchange Online | Microsoft Learn
+# Configure S/MIME in Exchange Online
 
 S/MIME (Secure/Multipurpose Internet Mail Extensions) is a widely accepted protocol for sending digitally signed and encrypted messages. For more information, see [S/MIME for message signing and encryption in Exchange Online](smime-exo).
 

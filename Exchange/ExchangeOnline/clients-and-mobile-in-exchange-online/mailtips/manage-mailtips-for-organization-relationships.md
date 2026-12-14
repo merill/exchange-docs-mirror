@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Manage MailTips for organization relationships in Exchange Online | Microsoft Learn
+description: You can use Exchange Online PowerShell to configure custom settings for MailTips between various organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/mailtips/manage-mailtips-for-organization-relationships
-Manager: dansimp
+platformId: 1e094f00-5fb0-b47f-03ad-e05ab65eae26
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: outlook-services
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: You can use Exchange Online PowerShell to configure custom settings for MailTips between various organizations.
 ms.topic: how-to
 author: alexcotsalas
 ms.author: alexcotsalas
 ms.assetid: 6e6b48ef-c41c-47ad-8063-66901765c2a5
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2018-06-25T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: dansimp
+ms.date: 2018-06-25T00:00:00Z
 document_id: 19084361-4a5a-7a61-d75d-35963abce21d
 document_version_independent_id: 07c12ea9-cc7b-719a-8538-c6c0fadec1b7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/mailtips/manage-mailtips-for-organization-relationships.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/mailtips/manage-mailtips-for-organization-relationships
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/mailtips/manage-mailtips-for-organization-relationships.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 1e094f00-5fb0-b47f-03ad-e05ab65eae26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/mailtips/manage-mailtips-for-organization-relationships.md
 ---
 
-# Manage MailTips for organization relationships in Exchange Online | Microsoft Learn
+# Manage MailTips for organization relationships in Exchange Online
 
 You can use Exchange Online PowerShell to configure custom settings for MailTips between various organizations.
 

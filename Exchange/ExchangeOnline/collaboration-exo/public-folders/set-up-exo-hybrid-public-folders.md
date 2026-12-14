@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Configure Exchange Online public folders for a hybrid deployment | Microsoft Learn
+description: 'Summary: Use the steps in this article to enable on-premises Exchange Server users to access public folders in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/collaboration-exo/public-folders/set-up-exo-hybrid-public-folders
+platformId: 77faf61f-0b1a-f1cd-8c97-1e34d5f779ae
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-groups
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: odocspr
+manager: serdars
 ms.topic: article
 author: serdars
 ms.service: exchange-online
@@ -22,37 +26,26 @@ ms.collection:
 - Ent_O365_Hybrid
 - exchange-online
 - M365-email-calendar
-description: 'Summary: Use the steps in this article to enable on-premises Exchange Server users to access public folders in Exchange Online.'
 audience: ITPro
-f1.keywords:
-- NOCSH
-ms.date: 2026-06-03T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-12-03T00:00:00Z
 document_id: 9e5e98d1-4f1a-b0dc-5abc-218895903ecf
 document_version_independent_id: a273e1f9-03e6-721d-e3f3-4af949a9c8c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-exo-hybrid-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-exo/public-folders/set-up-exo-hybrid-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-exo-hybrid-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 77faf61f-0b1a-f1cd-8c97-1e34d5f779ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/collaboration-exo/public-folders/set-up-exo-hybrid-public-folders.md
 ---
 
-# Configure Exchange Online public folders for a hybrid deployment | Microsoft Learn
+# Configure Exchange Online public folders for a hybrid deployment
 
 **Applies to**
 

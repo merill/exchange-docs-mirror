@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Mailboxes exceeding receiving limits insight in the new EAC in Exchange Online | Microsoft Learn
+description: This article describes the delays due to mailboxes exceeding their limits.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-insights/mailboxes-exceeding-receiving-limits-insights
+platformId: d2b782bc-aeeb-2b90-a46c-b88964eec68d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-f1.keywords: 
-ms.author: serdars
+f1.keywords: ''
+ms.author: ericacho
 author: Benny-54
+manager: serdars
 audience: ITPro
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.assetid: 
-description: This article describes the delays due to mailboxes exceeding their limits.
-ms.custom: 
-ms.date: 2021-06-14T00:00:00.0000000Z
-locale: en-us
+ms.assetid: ''
+ms.custom: ''
+ms.date: 2026-12-05T00:00:00Z
 document_id: 48a81eee-a58e-f972-0fb1-35433eb09690
 document_version_independent_id: f74c8f79-fc1d-6b90-7be4-3474e705f61f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/mailboxes-exceeding-receiving-limits-insights.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/mail-flow-insights/mailboxes-exceeding-receiving-limits-insights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/mail-flow-insights/mailboxes-exceeding-receiving-limits-insights.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: d2b782bc-aeeb-2b90-a46c-b88964eec68d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/mail-flow-insights/mailboxes-exceeding-receiving-limits-insights.md
 ---
 
-# Mailboxes exceeding receiving limits insight in the new EAC in Exchange Online | Microsoft Learn
+# Mailboxes exceeding receiving limits insight in the new EAC in Exchange Online
 
 Mailboxes that receive large volumes of messages in a short amount of time can lead to mail flow delays for those mailboxes, and other mailboxes in your organization. The mailboxes exceeding receiving limits insight in the Insights dashboard in the new Exchange admin center (new EAC) highlights:
 

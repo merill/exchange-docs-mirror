@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Hybrid Configuration wizard | Microsoft Learn
+description: Admins can learn about Exchange Hybrid configuration and the Hybrid Configuration wizard.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-configuration-wizard
+platformId: c8f1022f-9caa-7041-4fd7-663c5f8d3e83
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: article
 ms.service: exchange-server-it-pro
@@ -25,38 +28,26 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: 2e6ed294-ee74-4038-8b71-b61786372ba4
-ms.reviewer: 
-description: Admins can learn about Exchange Hybrid configuration and the Hybrid Configuration wizard.
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e7024d10-1b59-3ee5-b8e4-8542e0a5d93d
 document_version_independent_id: ccabd014-2431-b29a-5f79-259bcc3afc17
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-configuration-wizard.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-configuration-wizard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-configuration-wizard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: c8f1022f-9caa-7041-4fd7-663c5f8d3e83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-configuration-wizard.md
 ---
 
-# Hybrid Configuration wizard | Microsoft Learn
+# Hybrid Configuration wizard
 
 This article gives you an overview of the Exchange hybrid deployment process using the Hybrid Configuration wizard.
 

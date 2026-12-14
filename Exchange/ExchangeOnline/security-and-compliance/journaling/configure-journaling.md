@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Configure Journaling in Exchange Online | Microsoft Learn
+description: Learn about the requirements for the journaling mailbox and the alternate journaling mailbox in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/journaling/configure-journaling
-Manager: laurawi
+platformId: 1d10a9c7-9428-2096-e445-2ccea99cddda
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about the requirements for the journaling mailbox and the alternate journaling mailbox in Exchange Online.
 ms.topic: article
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: 3033715d-a6d0-485e-af0d-15876550fd4d
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-06-26T00:00:00.0000000Z
-locale: en-us
+manager: laurawi
+ms.date: 2026-06-26T00:00:00Z
 document_id: 598506d9-01d0-fd2e-2600-9b5557e427f1
 document_version_independent_id: 88fdfd05-dcde-4745-03f4-fb271a3c7094
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/journaling/configure-journaling.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/journaling/configure-journaling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/journaling/configure-journaling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 1d10a9c7-9428-2096-e445-2ccea99cddda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/journaling/configure-journaling.md
 ---
 
-# Configure Journaling in Exchange Online | Microsoft Learn
+# Configure Journaling in Exchange Online
 
 Journaling is an older compliance feature of Exchange that allows you to meet your organization's archiving requirements when you must store emails outside Exchange Online.
 

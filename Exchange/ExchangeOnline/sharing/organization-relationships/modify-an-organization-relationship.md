@@ -1,61 +1,51 @@
 ---
-layout: Conceptual
 title: Modify an organization relationship in Exchange Online | Microsoft Learn
+description: Admins can learn how to change the settings of an organization relationship, such as changing the name, temporarily disabling calendar sharing, changing the access level, or changing which security group members will share calendars.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/sharing/organization-relationships/modify-an-organization-relationship
-Manager: dansimp
+platformId: f831ef86-9715-93ca-b940-ee46cddc6671
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: outlook-services
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn how to change the settings of an organization relationship, such as changing the name, temporarily disabling calendar sharing, changing the access level, or changing which security group members will share calendars.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: alexcotsalas
 ms.author: alexcotsalas
 ms.assetid: 6875cd79-41d4-422c-80a7-549ded9a1ea7
 ms.reviewer: AkshayaPrakash-PM
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-02-28T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2024-02-28T00:00:00Z
 document_id: 87e36b32-bb72-3c56-bfba-59748293fc46
 document_version_independent_id: 7fbd3826-1bae-c7b4-9065-41a78843a99c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/organization-relationships/modify-an-organization-relationship.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing/organization-relationships/modify-an-organization-relationship
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/sharing/organization-relationships/modify-an-organization-relationship.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f831ef86-9715-93ca-b940-ee46cddc6671
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/sharing/organization-relationships/modify-an-organization-relationship.md
 ---
 
-# Modify an organization relationship in Exchange Online | Microsoft Learn
+# Modify an organization relationship in Exchange Online
 
 An organization relationship lets users in your Microsoft 365 or Office 365 organization share calendar free/busy information with other Microsoft 365, Office 365, or on-premises Exchange organizations. You might want to change the settings of an organization relationship, such as changing the name, temporarily disabling calendar sharing, changing the access level, or changing which security group members share calendars.
 

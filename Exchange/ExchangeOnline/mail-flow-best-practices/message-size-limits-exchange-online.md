@@ -1,47 +1,43 @@
 ---
-layout: Conceptual
 title: Message size limits in exchange online | Microsoft Learn
+description: Message size limits and how to configure them
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/message-size-limits-exchange-online
-Manager: shrianan
+platformId: f263c9be-bbd4-4efc-c0fa-c8da05168c42
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Message size limits and how to configure them
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: exchange-online
 ms.topic: concept-article
 ms.author: arindamt
 author: ArindamT
 audience: ITPro
-locale: en-us
+manager: shrianan
 document_id: 5c51851c-6cd4-0082-c5be-1fcacb526be4
 document_version_independent_id: ee34ea20-85d3-045d-b70b-036d1d956b31
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/message-size-limits-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/message-size-limits-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/message-size-limits-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f263c9be-bbd4-4efc-c0fa-c8da05168c42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/message-size-limits-exchange-online.md
 ---
 
-# Message size limits in exchange online | Microsoft Learn
+# Message size limits in exchange online
 
 Exchange Online limits the size of messages that users can send and receive. By default, the maximum message size is 35 MB for sending and 36 MB for receiving. But sometimes users need to send or receive email messages that are larger than the default limits in Exchange Online. For example, a user might need to send a large presentation, log file, or other attachment that can't easily be reduced in size. To enable users to send a large file as an actual attachment, administrators can configure mailbox-specific limits up to 150 MB. For more information about the supported limits, see [Exchange Online limits - Service Descriptions](/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#message-limits-1).
 

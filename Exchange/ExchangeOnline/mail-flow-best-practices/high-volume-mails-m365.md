@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Manage High Volume Email for Microsoft 365 | Microsoft Learn
+description: Learn how to manage High Volume Email for Microsoft 365 in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/high-volume-mails-m365
+platformId: ab0bb841-c70f-4c18-1bc3-3e06ecc52247
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: how-to
 author: serdars
 ms.service: exchange-online
@@ -20,38 +24,27 @@ ms.assetid: e1da5f2f-c732-4010-85c9-878b2cef3fb3
 ms.collection:
 - exchange-online
 - M365-email-calendar
-description: Learn how to manage High Volume Email for Microsoft 365 in Exchange Online.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: mgolda
 audience: ITPro
-ms.date: 2026-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: f0a13d7b-dda7-b6de-ce0e-c76a2efd70d4
 document_version_independent_id: a6c1c797-72fd-a007-30d4-ea64f50b6d87
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/high-volume-mails-m365.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/high-volume-mails-m365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/high-volume-mails-m365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ab0bb841-c70f-4c18-1bc3-3e06ecc52247
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/high-volume-mails-m365.md
 ---
 
-# Manage High Volume Email for Microsoft 365 | Microsoft Learn
+# Manage High Volume Email for Microsoft 365
 
 ## What is High Volume Email?
 

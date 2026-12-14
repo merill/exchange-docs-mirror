@@ -1,57 +1,52 @@
 ---
-layout: Conceptual
 title: Application Access Policies (legacy) | Microsoft Learn
+description: Learn about how to use Exchange's legacy granular application permissions feature
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/permissions-exo/application-access-policies
-Manager: dansimp
+platformId: 0ad17b43-9dc1-e97c-df60-c59914f82036
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-roles
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-description: Learn about how to use Exchange's legacy granular application permissions feature
 ms.topic: article
 author: Simonv100
 ms.author: simonklan
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2023-06-26T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2023-06-26T00:00:00Z
 document_id: f4a99046-0c18-4d59-c552-54d9fdf6719d
 document_version_independent_id: 298eb23e-0321-4414-5158-b62ece67b66e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/application-access-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: permissions-exo/application-access-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/permissions-exo/application-access-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0ad17b43-9dc1-e97c-df60-c59914f82036
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/application-access-policies.md
 ---
 
-# Application Access Policies (legacy) | Microsoft Learn
+# Application Access Policies (legacy)
 
 This article will guide you through using Application Access Policies, a legacy feature for scoping application permissions in Exchange which has been replaced by [App RBAC](/en-us/exchange/permissions-exo/application-rbac)
 

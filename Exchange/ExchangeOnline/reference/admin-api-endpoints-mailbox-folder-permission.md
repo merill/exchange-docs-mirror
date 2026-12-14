@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: MailboxFolderPermission endpoint | Microsoft Learn
+description: Learn about the MailboxFolderPermission endpoint in the Exchange Online Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/admin-api-endpoints-mailbox-folder-permission
-Manager: bagol
+platformId: 66b6973a-3611-f956-c418-61af5cf22b54
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: chrisda
 ms.author: chrisda
+manager: bagol
 ms.reviewer: vivepai
-description: Learn about the MailboxFolderPermission endpoint in the Exchange Online Admin API.
-ms.collection:
-- exchange-online
-search.appverid: 
+ms.collection: exchange-online
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-25T00:00:00Z
 document_id: 125d1d57-10ea-32c5-60a2-4bc26c078bc2
 document_version_independent_id: 8812fd09-ef69-5fb2-034d-2b31a5cddf30
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-mailbox-folder-permission.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/admin-api-endpoints-mailbox-folder-permission
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/admin-api-endpoints-mailbox-folder-permission.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 66b6973a-3611-f956-c418-61af5cf22b54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-mailbox-folder-permission.md
 ---
 
-# MailboxFolderPermission endpoint | Microsoft Learn
+# MailboxFolderPermission endpoint
 
 Note
 

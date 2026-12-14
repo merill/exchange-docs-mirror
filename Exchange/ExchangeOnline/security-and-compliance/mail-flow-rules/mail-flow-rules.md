@@ -1,54 +1,49 @@
 ---
-layout: Conceptual
 title: Mail flow rules (transport rules) in Exchange Online | Microsoft Learn
+description: Learn about mail flow rules in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules
+platformId: 5228e32e-2f4d-0b2a-1f5a-98b20b11839e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about mail flow rules in Exchange Online.
 ms.topic: article
 author: AshaIyengar21
 ms.author: srvar
 ms.assetid: 743bd525-0ca2-426d-b76c-b4a052bc8886
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-07-10T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-07-10T00:00:00Z
 document_id: f81c1119-165b-f408-698c-1092a781ba63
 document_version_independent_id: 1a1b6d9a-a75c-e74d-ff84-ccbdf15091de
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/mail-flow-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/mail-flow-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/mail-flow-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 5228e32e-2f4d-0b2a-1f5a-98b20b11839e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/mail-flow-rules.md
 ---
 
-# Mail flow rules (transport rules) in Exchange Online | Microsoft Learn
+# Mail flow rules (transport rules) in Exchange Online
 
 In cloud-based organizations, you can use Exchange mail flow rules (also known as transport rules) to identify and take action on messages that flow through your organization.
 

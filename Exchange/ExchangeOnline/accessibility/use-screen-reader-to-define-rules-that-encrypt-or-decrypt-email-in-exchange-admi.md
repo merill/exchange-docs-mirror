@@ -1,60 +1,51 @@
 ---
-layout: Conceptual
 title: Use a screen reader to define rules that encrypt or decrypt email messages in the Classic Exchange admin center in Exchange Online | Microsoft Learn
+description: Admins can learn how to use a screen reader to create mail flow rules (also known as transport rules) in the Classic Exchange admin center (Classic EAC) that use mMessage encryption to encrypt and decrypt messages in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/accessibility/use-screen-reader-to-define-rules-that-encrypt-or-decrypt-email-in-exchange-admi
+platformId: 829b215e-5d1e-738f-9866-ed00ee7dc67e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: 3d8f2b49-c27e-40c9-808b-4bc48f3cdb07
-ms.reviewer: 
-description: Admins can learn how to use a screen reader to create mail flow rules (also known as transport rules) in the Classic Exchange admin center (Classic EAC) that use mMessage encryption to encrypt and decrypt messages in Exchange Online.
+ms.reviewer: ''
+manager: serdars
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: A11y_UseSR
 ms.service: exchange-online
-ms.date: 2018-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2018-06-26T00:00:00Z
 document_id: 7d78555c-e3b0-a750-d603-04b8084ff416
 document_version_independent_id: 5ec3478e-bb8c-a592-df3e-47d9e589dc30
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-define-rules-that-encrypt-or-decrypt-email-in-exchange-admi.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility/use-screen-reader-to-define-rules-that-encrypt-or-decrypt-email-in-exchange-admi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/accessibility/use-screen-reader-to-define-rules-that-encrypt-or-decrypt-email-in-exchange-admi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 829b215e-5d1e-738f-9866-ed00ee7dc67e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/accessibility/use-screen-reader-to-define-rules-that-encrypt-or-decrypt-email-in-exchange-admi.md
 ---
 
-# Use a screen reader to define rules that encrypt or decrypt email messages in the Classic Exchange admin center in Exchange Online | Microsoft Learn
+# Use a screen reader to define rules that encrypt or decrypt email messages in the Classic Exchange admin center in Exchange Online
 
 In the Classic Exchange admin center (Classic EAC) in Exchange Online, you can create mail flow rules (also known as transport rules) to enable or disable Microsoft Purview Message Encryption. This lets you encrypt outgoing email messages and remove encryption from encrypted messages coming from inside your organization or from replies to encrypted messages sent from your organization.
 

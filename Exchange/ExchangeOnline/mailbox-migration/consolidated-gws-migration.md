@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Migrate data from Google Workspace to Microsoft 365 | Microsoft Learn
+description: Migrating all Google Workspace workloads to Microsft 365, Mail and Drive migration.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/consolidated-gws-migration
-Manager: tonymathew
+platformId: 489d2399-32c7-bc4c-4535-fa7969b8a521
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Migrating all Google Workspace workloads to Microsft 365, Mail and Drive migration.
 ms.author: tonymathew
 author: tonymathew
+manager: tonymathew
 ms.topic: upgrade-and-migration-article
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ms.service: exchange-online
 ms.localizationpriority: medium
 ms.reviewer: tonymathew
 search.appverid: MET150
-f1.keywords: 
+f1.keywords: ''
 audience: ITAdmin
-locale: en-us
 document_id: 1f5b6e0f-8dc6-cb2a-98cb-8462580c90ac
 document_version_independent_id: 1d98b3a0-2dc3-dca3-53b4-e0f74d2770dc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/consolidated-gws-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/consolidated-gws-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/consolidated-gws-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 489d2399-32c7-bc4c-4535-fa7969b8a521
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/consolidated-gws-migration.md
 ---
 
-# Migrate data from Google Workspace to Microsoft 365 | Microsoft Learn
+# Migrate data from Google Workspace to Microsoft 365
 
 ## Introduction
 

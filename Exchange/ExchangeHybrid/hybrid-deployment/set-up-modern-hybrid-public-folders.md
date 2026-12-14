@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Configure Exchange Server public folders for a hybrid deployment | Microsoft Learn
+description: 'Summary: Instructions for enabling Exchange Online users to access on-premises public folders in your Exchange 2013 environment.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/set-up-modern-hybrid-public-folders
+platformId: b744fb31-65fa-d117-3e46-eeb3a7d8096f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -25,37 +28,25 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: b828520f-022c-4fcb-ab68-e1c330e87c33
-ms.reviewer: 
-description: 'Summary: Instructions for enabling Exchange Online users to access on-premises public folders in your Exchange 2013 environment.'
-ms.date: 2026-06-03T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2026-06-03T00:00:00Z
 document_id: 30a91350-4f21-d657-2a17-4700fce20acb
 document_version_independent_id: 47f55e0e-a94b-c435-9174-c78d107e20c6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-modern-hybrid-public-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/set-up-modern-hybrid-public-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/set-up-modern-hybrid-public-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: b744fb31-65fa-d117-3e46-eeb3a7d8096f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/set-up-modern-hybrid-public-folders.md
 ---
 
-# Configure Exchange Server public folders for a hybrid deployment | Microsoft Learn
+# Configure Exchange Server public folders for a hybrid deployment
 
 **Summary**: Instructions for enabling Exchange Online users to access on-premises public folders in your Exchange 2013, Exchange 2016, or Exchange 2019 environment.
 

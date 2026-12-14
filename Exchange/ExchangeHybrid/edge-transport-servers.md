@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Edge Transport servers with hybrid deployments | Microsoft Learn
+description: Learn how Edge Transport servers are used in Hybrid deployments
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/edge-transport-servers
+platformId: 1a520e1d-9b21-1cc3-b082-8585fc603321
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,35 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 166b1490-5c56-40df-a17b-e8bb36224fd9
-ms.reviewer: 
-description: Learn how Edge Transport servers are used in Hybrid deployments
-ms.date: 2025-10-16T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-16T00:00:00Z
 document_id: d1c5c767-7732-ddb7-d11d-63f659a65bf0
 document_version_independent_id: 0ed7596b-3fd1-7b73-b555-299d8bea81ed
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/edge-transport-servers.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edge-transport-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/edge-transport-servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1a520e1d-9b21-1cc3-b082-8585fc603321
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/edge-transport-servers.md
 ---
 
-# Edge Transport servers with hybrid deployments | Microsoft Learn
+# Edge Transport servers with hybrid deployments
 
 The Edge Transport server role in Exchange is an optional role that you typically deploy on a computer in the perimeter network to minimize the attack surface of the organization. The Edge Transport server role handles all internet-facing mail flow, which provides SMTP mail relay and smart host services for the internal, on-premises Exchange servers in your organization.
 

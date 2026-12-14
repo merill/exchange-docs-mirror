@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Deprecation of Basic authentication in Exchange Online | Microsoft Learn
+description: Learn about deprecation of Basic authentication in Exchange Online
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online
+platformId: 5ce2ec32-729d-a67b-27d7-987d839ef4cc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.author: srvar
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
+manager: serdars
 ms.topic: article
 author: AshaIyengar21
 ms.service: exchange-online
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 search.appverid: MET150
-description: Learn about deprecation of Basic authentication in Exchange Online
 audience: Admin
-ms.date: 2026-07-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-10T00:00:00Z
 document_id: 19cf826a-aaf1-91ed-8a8f-637d869e47df
 document_version_independent_id: 61d69fb6-184d-acf5-8b02-39b3d885d28b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 5ce2ec32-729d-a67b-27d7-987d839ef4cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online.md
 ---
 
-# Deprecation of Basic authentication in Exchange Online | Microsoft Learn
+# Deprecation of Basic authentication in Exchange Online
 
 Important
 

@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Perform a Google Workspace migration to Microsoft 365 or Office 365 | Microsoft Learn
+description: Migration instructions from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-g-suite-migration
-Manager: jtremper
+platformId: 0901851f-825c-e828-e941-ebb8d0fbe9e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: heidip
-author: MicrosoftHeidi
+ms.author: mchollinger
+author: mckenna-hollinger
+manager: jtremper
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Migration instructions from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-ms.date: 2024-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-09T00:00:00Z
 document_id: 963b7331-1f6d-0400-d004-59797a4e87d1
 document_version_independent_id: 71f2a5dd-0581-d33a-c41a-bef0ed1f208c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-G-Suite-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/perform-g-suite-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/perform-G-Suite-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 0901851f-825c-e828-e941-ebb8d0fbe9e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-G-Suite-migration.md
 ---
 
-# Perform a Google Workspace migration to Microsoft 365 or Office 365 | Microsoft Learn
+# Perform a Google Workspace migration to Microsoft 365 or Office 365
 
 You can migrate the following functionalities from Google Workspace to Microsoft 365 or Office 365:
 
@@ -106,7 +97,7 @@ Tip
 
 Rules will be migrated and remain turned off by default. We advise users to verify the rules on Outlook before enabling them.
 
-If you will be [starting your migration batch with Exchange Online Powershell](perform-gspace-migration-powershell), as described later in this article, use the `-ExcludeFolder` parameter to prevent certain folders from being migrated. This reduces the amount of data in your migration, and the size of a user's new Exchange Online mailbox. You can identify folders you don't want to migrate by name, and you can also identify Gmail labels that apply to multiple messages in order to exclude those messages from the migration. For more information on using `-ExcludeFolder`, see [New-MigrationBatch](/en-us/powershell/module/exchangepowershell/new-migrationbatch).
+If you will be [starting your migration batch with Exchange Online Powershell](perform-gspace-migration-powershell), use the `-ExcludeFolders` parameter to prevent certain folders from being migrated. This reduces the amount of data in your migration, and the size of a user's new Exchange Online mailbox. You can identify folders you don't want to migrate by name, and you can also identify Gmail labels that apply to multiple messages in order to exclude those messages from the migration. For more information on using `-ExcludeFolders`, see [New-MigrationBatch](/en-us/powershell/module/exchangepowershell/new-migrationbatch).
 
 To skip the migration of Gmail filters, use the `-SkipRules` parameter to prevent the migration of Outlook rules. For more information on using `-SkipRules`, see [New-MigrationBatch](/en-us/powershell/module/exchangepowershell/new-migrationbatch).
 

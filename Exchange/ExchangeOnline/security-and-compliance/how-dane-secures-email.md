@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: How SMTP DNS-based Authentication of Named Entities (DANE) works | Microsoft Learn
+description: Learn how SMTP DNS-based Authentication of Named Entities (DANE) works to secure email communications between mail servers.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/how-dane-secures-email
-Manager: dcscontentpm
+platformId: 4241796a-318d-9c77-14d7-a6e90a3f5e72
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how SMTP DNS-based Authentication of Named Entities (DANE) works to secure email communications between mail servers.
 ms.topic: article
 author: Cloud-Writer
 ms.author: meerak
-ms.assetid: 
-ms.reviewer: 
-f1.keywords:
-- NOCSH
-ms.collection:
-- exchange-online
+ms.assetid: ''
+ms.reviewer: ''
+f1.keywords: NOCSH
+ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-07-21T00:00:00.0000000Z
-locale: en-us
+manager: dcscontentpm
+ms.date: 2026-07-21T00:00:00Z
 document_id: 0fe0c05f-239f-b4cb-f475-00d49c5b2e73
 document_version_independent_id: 3071b1ec-3e04-23e9-fced-2d1e650c2a0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/how-dane-secures-email.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/how-dane-secures-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/how-dane-secures-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 4241796a-318d-9c77-14d7-a6e90a3f5e72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/how-dane-secures-email.md
 ---
 
-# How SMTP DNS-based Authentication of Named Entities (DANE) works | Microsoft Learn
+# How SMTP DNS-based Authentication of Named Entities (DANE) works
 
 The SMTP protocol is the main protocol used to transfer messages between mail servers. By default, it's not secure. The Transport Layer Security (TLS) protocol was introduced years ago to support encrypted transmission of messages over SMTP. It's commonly used opportunistically rather than as a requirement, leaving much email traffic in clear text and vulnerable to interception by bad actors. Furthermore, SMTP determines the IP addresses of destination servers through the public DNS infrastructure, which is susceptible to spoofing and man-in-the-middle (MITM) attacks. This vulnerability led to the creation of many new standards to increase security for sending and receiving email. One of those standards is DNS-based Authentication of Named Entities (DANE).
 

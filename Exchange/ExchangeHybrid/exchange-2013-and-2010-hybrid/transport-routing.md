@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Transport routing in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+description: Admins can learn about message routing options in Exchange 2010 hybrid deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-2013-and-2010-hybrid/transport-routing
+platformId: 52808052-2843-cce3-9835-f080c0722a2a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,37 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 7346bff7-41e0-401c-bd31-34498561f4c4
-ms.reviewer: 
-description: Admins can learn about message routing options in Exchange 2010 hybrid deployments.
-ms.date: 2025-10-22T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-22T00:00:00Z
 document_id: 9ab14534-39c8-0314-2504-29e67b73e905
 document_version_independent_id: 568c3b0c-f059-ec19-c58b-579d0dad4b49
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/transport-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-2013-and-2010-hybrid/transport-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/transport-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 52808052-2843-cce3-9835-f080c0722a2a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/transport-routing.md
 ---
 
-# Transport routing in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+# Transport routing in Exchange 2013/Exchange 2010 hybrid deployments
 
 This article describes the inbound and outbound mail routing options in Exchange 2010 hybrid deployments. For more information about hybrid, see [Exchange Server hybrid deployments](/en-us/exchange/exchange-hybrid).
 

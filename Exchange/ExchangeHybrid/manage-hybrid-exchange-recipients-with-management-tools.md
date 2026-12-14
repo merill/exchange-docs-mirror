@@ -1,58 +1,53 @@
 ---
-layout: Conceptual
 title: Manage recipients in Exchange Hybrid environments using Management tools | Microsoft Learn
+description: Manage on-premises recipients in Exchange Server Hybrid Environments using Exchange Server Management tools.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/manage-hybrid-exchange-recipients-with-management-tools
+platformId: 7e990e7a-a9d5-3468-c21e-70790dc2885d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-description: Manage on-premises recipients in Exchange Server Hybrid Environments using Exchange Server Management tools.
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: srvar
 ms.assetid: 928a4a0b-0082-4d50-a696-bfaf2782f42d
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - Strat_EX_Admin
 - exchange-server
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.service: exchange-server-it-pro
-ms.date: 2025-10-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2025-10-16T00:00:00Z
 document_id: 2dee5b3e-6d8d-ca7e-a0c3-96d01c9a95f1
 document_version_independent_id: f160f2ac-f965-c218-eba3-59909c4336bb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/manage-hybrid-exchange-recipients-with-management-tools.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-hybrid-exchange-recipients-with-management-tools
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/manage-hybrid-exchange-recipients-with-management-tools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 7e990e7a-a9d5-3468-c21e-70790dc2885d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/manage-hybrid-exchange-recipients-with-management-tools.md
 ---
 
-# Manage recipients in Exchange Hybrid environments using Management tools | Microsoft Learn
+# Manage recipients in Exchange Hybrid environments using Management tools
 
 If you maintain an on-premises Exchange Server only for recipient management in a hybrid environment—even after moving all recipients to Exchange Online - you might be able to decommission your last Exchange Server and manage recipients using Windows PowerShell.
 

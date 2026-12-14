@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: DynamicDistributionGroupMember endpoint | Microsoft Learn
+description: Learn about the DynamicDistributionGroupMember endpoint in the Exchange Online Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/admin-api-endpoints-dynamic-distribution-group-member
-Manager: bagol
+platformId: a5fe33e0-896a-260e-c0dc-218e3d8cfe57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: chrisda
 ms.author: chrisda
+manager: bagol
 ms.reviewer: vivepai
-description: Learn about the DynamicDistributionGroupMember endpoint in the Exchange Online Admin API.
-ms.collection:
-- exchange-online
-search.appverid: 
+ms.collection: exchange-online
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
 ms.localizationpriority: medium
-ms.date: 2026-09-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-25T00:00:00Z
 document_id: c4a86966-d28d-52ac-7924-00adbdbcc074
 document_version_independent_id: 61d1287c-3397-a1a0-0628-9729f61d4dc4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-dynamic-distribution-group-member.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/admin-api-endpoints-dynamic-distribution-group-member
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/admin-api-endpoints-dynamic-distribution-group-member.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: a5fe33e0-896a-260e-c0dc-218e3d8cfe57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/admin-api-endpoints-dynamic-distribution-group-member.md
 ---
 
-# DynamicDistributionGroupMember endpoint | Microsoft Learn
+# DynamicDistributionGroupMember endpoint
 
 Note
 

@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Add an SSL certificate to Exchange 2013 for migration to Exchange Online | Microsoft Learn
+description: Add an SSL certificate to your Exchange server 2013.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/add-an-ssl-certificate-to-exchange-2013
+platformId: 5c6f12cd-8665-574f-e5b5-3cff5e8bd306
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 976c080c-fda1-400d-97f4-5b65991cdf4e
-ms.reviewer: 
-description: Add an SSL certificate to your Exchange server 2013.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -28,39 +30,28 @@ search.appverid:
 - GPA150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: d9f0225f-40e4-3545-77bf-d85e2cb249d4
 document_version_independent_id: 4c6c4468-a5a6-e886-c6c8-d76f7b4fa535
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2013.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/add-an-ssl-certificate-to-exchange-2013
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2013.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 5c6f12cd-8665-574f-e5b5-3cff5e8bd306
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/add-an-ssl-certificate-to-exchange-2013.md
 ---
 
-# Add an SSL certificate to Exchange 2013 for migration to Exchange Online | Microsoft Learn
+# Add an SSL certificate to Exchange 2013 for migration to Exchange Online
 
 Some services, such as Outlook Anywhere, Cutover migration to Microsoft 365 or Office 365, and Exchange ActiveSync, require certificates to be configured on your Exchange 2013 server. This article shows you how to configure an SSL certificate from a third-party certificate authority (CA).
 

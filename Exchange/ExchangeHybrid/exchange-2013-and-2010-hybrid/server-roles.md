@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Server roles in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+description: Admins can learn about the Exchange 2013 server roles you need to install in an Exchange 2010 organization for a hybrid deployment with Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-2013-and-2010-hybrid/server-roles
+platformId: 52871240-45b1-e823-3053-b62da31a4375
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -24,37 +27,25 @@ ms.collection:
 - Ent_O365_Hybrid
 - M365-email-calendar
 ms.assetid: 7d774948-94f9-4405-af2b-0c67c0405c0f
-ms.reviewer: 
-description: Admins can learn about the Exchange 2013 server roles you need to install in an Exchange 2010 organization for a hybrid deployment with Exchange Online.
-ms.date: 2025-10-22T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2025-10-22T00:00:00Z
 document_id: 96aac873-999b-79ab-d326-f22156242af6
 document_version_independent_id: 338ee4dd-62d6-d92c-1b89-5a897b60bc71
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/server-roles.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-2013-and-2010-hybrid/server-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/server-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 52871240-45b1-e823-3053-b62da31a4375
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-2013-and-2010-hybrid/server-roles.md
 ---
 
-# Server roles in Exchange 2013/Exchange 2010 hybrid deployments | Microsoft Learn
+# Server roles in Exchange 2013/Exchange 2010 hybrid deployments
 
 When you configure a hybrid deployment in an Exchange 2010 organization, we strongly recommend at least one Exchange 2013 server with the Client Access and Mailbox server roles. The Exchange 2013 Client Access and Mailbox servers coordinate message transport and messaging features between your existing on-premises Exchange 2010 organization and the Exchange Online organization.
 

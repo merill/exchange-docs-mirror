@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Migrate mail from Google Workspace to Microsoft 365 (manual method) | Microsoft Learn
+description: Instructions to manually configure G-Suite for migration
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/manually-configuring-gsuite-for-migration
+platformId: 1f3bf92c-5f29-631a-561e-998549dbd601
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: mchollinger
 author: AshaIyengar21
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Instructions to manually configure G-Suite for migration
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2023-08-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: a0b140ec-7770-5047-3e57-b9f1f2647b10
 document_version_independent_id: 3542b0ec-4e55-d833-9dd1-7211cbca9406
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manually-configuring-gsuite-for-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/manually-configuring-gsuite-for-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/manually-configuring-gsuite-for-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 1f3bf92c-5f29-631a-561e-998549dbd601
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manually-configuring-gsuite-for-migration.md
 ---
 
-# Migrate mail from Google Workspace to Microsoft 365 (manual method) | Microsoft Learn
+# Migrate mail from Google Workspace to Microsoft 365 (manual method)
 
 Following procedures are to be performed, if you are attempting manual migration of Google Workspace with either Classic or New EAC:
 

@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Prerequisite Step 2 - Create a subdomain to route mail to Google Workspace | Microsoft Learn
+description: Learn how to create a mail routing subdomain to your Google Workspace domain.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrate-google-mail-prerequisite-create-mail-routing-subdomain-google-domain
+platformId: 85f98e2a-3bfe-1e0c-369e-cd184ed919e0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-description: Learn how to create a mail routing subdomain to your Google Workspace domain.
 author: MachelleTranMSFT
 ms.author: dansimp
+manager: serdars
 ms.service: exchange-online
 ms.topic: how-to
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ms.custom: template-how-to
-locale: en-us
 document_id: 7b0f8186-bad7-8e38-cc68-21c36dc4c279
 document_version_independent_id: 66a52d5f-e852-c797-9a82-0de888838d9e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-create-mail-routing-subdomain-Google-domain.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrate-google-mail-prerequisite-create-mail-routing-subdomain-google-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-create-mail-routing-subdomain-Google-domain.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 85f98e2a-3bfe-1e0c-369e-cd184ed919e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-prerequisite-create-mail-routing-subdomain-Google-domain.md
 ---
 
-# Prerequisite Step 2 - Create a subdomain to route mail to Google Workspace | Microsoft Learn
+# Prerequisite Step 2 - Create a subdomain to route mail to Google Workspace
 
 Note
 

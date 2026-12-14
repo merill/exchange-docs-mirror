@@ -1,62 +1,52 @@
 ---
-layout: Conceptual
 title: Create a Retention Policy in Exchange Online | Microsoft Learn
+description: Learn how to create and manage retention policies in Exchange Online to control the email lifecycle for your organization. Follow step-by-step instructions and best practices to ensure compliance and effective data management. - msecd-doc-authoring-1012
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/messaging-records-management/create-a-retention-policy
-Manager: laurawi
+platformId: eaba074d-028c-03a7-85eb-26c9fae90153
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-security-compliance
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Learn how to create and manage retention policies in Exchange Online to control the email lifecycle for your organization. Follow step-by-step instructions and best practices to ensure compliance and effective data management. - msecd-doc-authoring-1012
+ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 author: k-reagle
-ms.author: kreagle
+ms.author: odocspr
 ms.assetid: d8806c98-fea5-492f-906d-f514e25361b2
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
+manager: laurawi
 ai-usage: ai-assisted
-ms.date: 2026-05-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-29T00:00:00Z
 document_id: 2031dafe-5b8b-0edb-0fb5-0d05f2671954
 document_version_independent_id: e8d75883-dc6c-9359-db15-7bd763ced4de
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/create-a-retention-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/messaging-records-management/create-a-retention-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/create-a-retention-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: eaba074d-028c-03a7-85eb-26c9fae90153
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/messaging-records-management/create-a-retention-policy.md
 ---
 
-# Create a Retention Policy in Exchange Online | Microsoft Learn
+# Create a Retention Policy in Exchange Online
 
 Note
 

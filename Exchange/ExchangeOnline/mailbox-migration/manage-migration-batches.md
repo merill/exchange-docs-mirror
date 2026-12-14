@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Manage migration batches in Exchange Online | Microsoft Learn
+description: Admin can learn how to migrate Exchange mailboxes, IMAP mailboxes, and Google Workspace mailboxes, calendars, and contacts to Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/manage-migration-batches
+platformId: 27d1a2d3-4952-4b50-e647-c556878dbd64
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: upgrade-and-migration-article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: d164b35c-f624-4f83-ac58-b7cae96ab331
-ms.reviewer: 
-description: Admin can learn how to migrate Exchange mailboxes, IMAP mailboxes, and Google Workspace mailboxes, calendars, and contacts to Microsoft 365 or Office 365.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -27,35 +29,28 @@ search.appverid:
 - MED150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 89a684ff-29af-b532-deea-01fecbd6b8cb
 document_version_independent_id: a90ceb5c-8553-2636-ab85-14688435ee4d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manage-migration-batches.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/manage-migration-batches
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/manage-migration-batches.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 27d1a2d3-4952-4b50-e647-c556878dbd64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/manage-migration-batches.md
 ---
 
-# Manage migration batches in Exchange Online | Microsoft Learn
+# Manage migration batches in Exchange Online
 
 You can use the Migration dashboard in the Microsoft 365 or Office 365 Exchange admin center (EAC) to manage mailbox migration to Microsoft 365 or Office 365 using a cutover or staged Exchange migration. You can also use the Migration dashboard to migrate the contents of users' mailboxes from an on-premises IMAP server, or the contents of Google Workspace (formerly G Suite) users' mailboxes, calendars, and contacts to existing Microsoft 365 or Office 365 mailboxes. The Migration dashboard displays statistics about the overall migration in addition to statistics about a specific migration batch. You can create, start, stop, pause, and edit migration batches.
 

@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Address lists in Exchange Online | Microsoft Learn
+description: Admins can learn about the different types of address lists that are available in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/address-lists/address-lists
+platformId: 1ee202b0-50ff-efcd-9a0a-187cecfa729c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Admins can learn about the different types of address lists that are available in Exchange Online.
 ms.topic: overview
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 8ee2672a-3a45-4897-8cc0-fa23c374dbf9
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-26T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-26T00:00:00Z
 document_id: 1a4e7552-5725-e5ad-0e75-6ca39d8e8d66
 document_version_independent_id: 418ba58b-b27d-29c5-eed4-d20b8779dc6f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/address-lists.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/address-lists/address-lists
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/address-lists/address-lists.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 1ee202b0-50ff-efcd-9a0a-187cecfa729c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/address-lists/address-lists.md
 ---
 
-# Address lists in Exchange Online | Microsoft Learn
+# Address lists in Exchange Online
 
 An address list is a collection of mail-enabled recipient objects in Exchange Online. Address lists are based on recipient filters. You can filter by recipient type (for example, mailboxes and mail contacts), recipient properties (for example, Company or State or Province), or both. Address lists use recipient filters to determine membership. When you create or modify a recipient, Exchange Online evaluates the recipient against the applicable filters. However, a newly created custom address list might not automatically include all existing recipients that match its filter. If expected recipients are missing, you might need to update a property used by the filter to trigger reevaluation. These are the different types of address lists that are available:
 

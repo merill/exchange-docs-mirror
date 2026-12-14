@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Perform Google Workspace migration to Microsoft 365 or Office 365 using Exchange Online PowerShell | Microsoft Learn
+description: Instructions for migrating from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches using PowerShell
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-gspace-migration-powershell
+platformId: b313c42b-d797-3ced-2e3f-1455392610ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: mchollinger
 author: AshaIyengar21
+manager: serdars
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Instructions for migrating from Google Workspace to Microsoft 365 or Office 365 in stages by migrating users in batches using PowerShell
+f1.keywords: NOCSH
 ms.custom: seo-marvel-jun2021
-ms.date: 2021-07-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: bf3e6c99-8dc8-a5e1-8d3e-ee42dc11aa22
 document_version_independent_id: 6ce4bffc-15aa-cc88-bbec-ad41b4bd0dcb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-gspace-migration-powershell.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/perform-gspace-migration-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/perform-gspace-migration-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: b313c42b-d797-3ced-2e3f-1455392610ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/perform-gspace-migration-powershell.md
 ---
 
-# Perform Google Workspace migration to Microsoft 365 or Office 365 using Exchange Online PowerShell | Microsoft Learn
+# Perform Google Workspace migration to Microsoft 365 or Office 365 using Exchange Online PowerShell
 
 ## Create a migration endpoint in Microsoft 365 or Office 365
 

@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Do I need to create a connector in Exchange Online? in Exchange Online | Microsoft Learn
+description: Find your mail flow scenario to see if you need to create a connector for your cloud-based organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/do-i-need-to-create-a-connector
+platformId: d0cd16be-04ed-6b0c-c581-6326dfc9ff38
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Find your mail flow scenario to see if you need to create a connector for your cloud-based organization.
 ms.topic: article
 author: AshaIyengar21
-ms.author: serdars
+ms.author: ericacho
 ms.assetid: 16731ae9-c909-49dd-bffc-a46e6151fc29
-ms.reviewer: 
-f1.keywords:
-- CSH
-ms.custom:
-- ms.exch.eac.ConnectorIsConnectorNeeded
+ms.reviewer: ''
+f1.keywords: CSH
+ms.custom: ms.exch.eac.ConnectorIsConnectorNeeded
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-12-02T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: b285591c-809d-16f4-bf04-f0eed48a508c
 document_version_independent_id: 86ad8ac9-3bf6-0e6c-64f3-db5b5d51af96
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/do-i-need-to-create-a-connector.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/use-connectors-to-configure-mail-flow/do-i-need-to-create-a-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/do-i-need-to-create-a-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: d0cd16be-04ed-6b0c-c581-6326dfc9ff38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/use-connectors-to-configure-mail-flow/do-i-need-to-create-a-connector.md
 ---
 
-# Do I need to create a connector in Exchange Online? in Exchange Online | Microsoft Learn
+# Do I need to create a connector in Exchange Online? in Exchange Online
 
 Find your mail flow scenario to see if you need to create a connector for your cloud-based organization.
 

@@ -1,53 +1,46 @@
 ---
-layout: Conceptual
 title: Analyze source mailboxes before migrating from Exchange On-Premises to Microsoft 365 | Microsoft Learn
+description: Learn how to analyze Exchange On-Premises mailboxes before migrating to Exchange Online. Use the analysis results to generate a content mapping file for large mailbox migrations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/source-mailbox-analysis-onpremises
-Manager: aleeming
+platformId: 78faf78d-005a-2a31-93bd-ca07014d1880
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.author: rahu
 author: rahu-microsoft
+manager: aleeming
 audience: Admin
 ms.topic: upgrade-and-migration-article
 ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to analyze Exchange On-Premises mailboxes before migrating to Exchange Online. Use the analysis results to generate a content mapping file for large mailbox migrations.
-ms.date: 2026-08-14T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+ms.date: 2026-08-14T00:00:00Z
 document_id: f4d9bd43-66ff-27fc-e126-f5a0381c072c
 document_version_independent_id: 0f0df5b3-067e-b768-ddc7-5bf45b72ef5f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-onpremises.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/source-mailbox-analysis-onpremises
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-onpremises.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 78faf78d-005a-2a31-93bd-ca07014d1880
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/source-mailbox-analysis-onpremises.md
 ---
 
-# Analyze source mailboxes before migrating from Exchange On-Premises to Microsoft 365 | Microsoft Learn
+# Analyze source mailboxes before migrating from Exchange On-Premises to Microsoft 365
 
 Before migrating mailboxes from Exchange On-Premises to Exchange Online (EXO), you can run a **Mailbox Analysis Request** to prescan the source mailbox content. The analysis produces a report of folder paths with item counts and sizes, which helps you:
 

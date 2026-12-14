@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Plan for third-party email coexistence with Microsoft 365 or Office 365 and Microsoft Entra ID | Microsoft Learn
+description: Admins can learn about cross-premises email with an on-premises email system other than Exchange and Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/plan-to-coexist-with-third-party-messaging-and-aad-ds
+platformId: 3f9f0949-81a6-96d7-e2ea-5918448c7994
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 3bce1321-0bff-40dc-92e1-52c5b955cdf5
-description: Admins can learn about cross-premises email with an on-premises email system other than Exchange and Exchange Online.
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -27,39 +29,28 @@ search.appverid:
 - MBS150
 - BCS160
 ms.audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2019-04-22T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: 1db38b9e-c49d-4885-de1d-6821c61b7d34
 document_version_independent_id: 523bebab-2ec5-66bd-5aef-37cdf211c135
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/plan-to-coexist-with-third-party-messaging-and-aad-ds.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/plan-to-coexist-with-third-party-messaging-and-aad-ds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/plan-to-coexist-with-third-party-messaging-and-aad-ds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 3f9f0949-81a6-96d7-e2ea-5918448c7994
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/plan-to-coexist-with-third-party-messaging-and-aad-ds.md
 ---
 
-# Plan for third-party email coexistence with Microsoft 365 or Office 365 and Microsoft Entra ID | Microsoft Learn
+# Plan for third-party email coexistence with Microsoft 365 or Office 365 and Microsoft Entra ID
 
 Most Microsoft email migration information assumes that you're running Exchange Server in your on-premises organization. This topic is for organizations that use Active Directory as their on-premises identity platform and a third-party messaging system (for example, IBM Lotus Notes or Novell GroupWise) for email.
 

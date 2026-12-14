@@ -1,54 +1,49 @@
 ---
-layout: Conceptual
 title: Updated requirements for SMTP Relay in Exchange Online | Microsoft Learn
+description: Learn how to update requirements for SMTP relay.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/updated-requirements-smtp-relay
+platformId: e8d4023a-cde0-8ed5-4f2d-a066be51c272
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: article
 author: AshaIyengar21
 ms.author: lusassl
-ms.reviewer: 
-description: Learn how to update requirements for SMTP relay.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.service: exchange-online
+manager: serdars
 ms.localizationpriority: high
-ms.date: 2026-12-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-04T00:00:00Z
 document_id: 009bcc5f-3f21-42e9-5133-88d65c77df56
 document_version_independent_id: 1b00219b-3524-cbb1-7cbd-60516634ec82
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/updated-requirements-smtp-relay.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/updated-requirements-smtp-relay
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/updated-requirements-smtp-relay.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e8d4023a-cde0-8ed5-4f2d-a066be51c272
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/updated-requirements-smtp-relay.md
 ---
 
-# Updated requirements for SMTP Relay in Exchange Online | Microsoft Learn
+# Updated requirements for SMTP Relay in Exchange Online
 
 This article explains how you can update your requirements for SMTP relay through Exchange Online. If your organization doesn't use [OnPremises type inbound connectors](use-connectors-to-configure-mail-flow/inbound-connector-faq), then this change doesn't affect you.
 

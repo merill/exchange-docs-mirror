@@ -1,52 +1,48 @@
 ---
-layout: Conceptual
 title: Plus Addressing in Exchange Online | Microsoft Learn
+description: You use plus addressing to support dynamic, disposable recipient (not sender) email addresses in your Exchange Online organization.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/plus-addressing-in-exchange-online
+platformId: 88056c63-bc96-262b-5b5b-93b855f79f71
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 author: Srividyavaranasi
 ms.author: srvar
+manager: serdars
 audience: ITPro
-f1.keywords: 
+f1.keywords: ''
 ms.topic: article
 ms.service: exchange-online
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection: 
-ms.custom: 
-description: You use plus addressing to support dynamic, disposable recipient (not sender) email addresses in your Exchange Online organization.
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+search.appverid: ''
+ms.collection: ''
+ms.custom: ''
+ms.date: 2026-12-03T00:00:00Z
 document_id: 65dc2481-2a27-06f3-976c-90614a863d81
 document_version_independent_id: a3c4f846-0578-54ed-f2a8-c511be3605af
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/plus-addressing-in-exchange-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/plus-addressing-in-exchange-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/plus-addressing-in-exchange-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 88056c63-bc96-262b-5b5b-93b855f79f71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/plus-addressing-in-exchange-online.md
 ---
 
-# Plus Addressing in Exchange Online | Microsoft Learn
+# Plus Addressing in Exchange Online
 
 Plus addressing (also known as *subaddressing*) is enabled by default in Exchange Online. Subaddressing is an industry-defined way to support dynamic, disposable recipient (not sender) email addresses for mailboxes.
 

@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Get Started with Delicensing Resiliency in Exchange Online | Microsoft Learn
+description: Admins can learn how to get started with Delicensing Resiliency in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-user-mailboxes/exchange-online-delicensing-resiliency
+platformId: fb99500b-43b0-b4c0-9d79-f85e0f14a327
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-manageability
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
-description: Admins can learn how to get started with Delicensing Resiliency in Exchange Online.
+ms.custom: has-azure-ad-ps-ref
 ms.topic: get-started
 author: serdars
-ms.author: serdars
+ms.author: adbhale
 ms.assetid: be7f59a5-bbc9-4b7a-a28b-f47b26dd33a7
 ms.reviewer: YajvendraGupta
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2024-11-05T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-11T00:00:00Z
 document_id: bda3808d-7e73-a71f-fbc5-c83e070a2437
 document_version_independent_id: f164d0af-67bf-f417-d6b8-345692895391
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/exchange-online-delicensing-resiliency.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recipients-in-exchange-online/manage-user-mailboxes/exchange-online-delicensing-resiliency
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/exchange-online-delicensing-resiliency.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: fb99500b-43b0-b4c0-9d79-f85e0f14a327
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/recipients-in-exchange-online/manage-user-mailboxes/exchange-online-delicensing-resiliency.md
 ---
 
-# Get Started with Delicensing Resiliency in Exchange Online | Microsoft Learn
+# Get Started with Delicensing Resiliency in Exchange Online
 
 ## What is Exchange Online Delicensing Resiliency
 
@@ -75,7 +69,7 @@ Set-OrganizationConfig -DelayedDelicensingEnabled:$true
 
 Note
 
-Exchange Online Delicensing Resiliency feature is accessible to tenants with over 5000 non-trial licenses only. Enabling the feature can take up to 24 to 48 hours. If the feature is not enabled after 24 hours, contact [Microsoft Support](https://support.microsoft.com/contactus/).
+Exchange Online Delicensing Resiliency feature is accessible to tenants with over 1000 non-trial licenses only. Enabling the feature can take up to 24 to 48 hours. If the feature is not enabled after 24 hours, contact [Microsoft Support](https://support.microsoft.com/contactus/).
 
 You may verify status of the feature enabled by executing the following PowerShell cmdlet:
 
@@ -91,18 +85,20 @@ When the feature is turned on, the [Service Health](/en-us/microsoft-365/enterpr
 
 The following is a sample of Service Health advisory notification:
 
-[![Screenshot of Service advisory notification.](../../exchangeonline/media/delicensing-resiliency/service-health-notification.png)](../../exchangeonline/media/delicensing-resiliency/service-health-notification.png#lightbox)
+[![Screenshot of Service health advisory notification.](../../exchangeonline/media/delicensing-resiliency/service-health-notification.png)](../../exchangeonline/media/delicensing-resiliency/service-health-notification.png#lightbox)
 
-The engine triggers Service Heath advisory notification based on the following conditions:
+The engine triggers Service health advisory notification based on the following conditions:
 
 - A user is delicensed in the last seven days.
-- If Service Heath advisory notification was sent before, the next notification should be more than seven days since the last notification.
+- If Service health advisory notification was sent before, the next notification should be more than seven days since the last notification.
 
-For example, if a user is delicensed in the last seven days, a Service Heath advisory notification is expected to be received in the next one or two days. The engine waits for seven days since the last notification. Thereafter, everyday the engine continues to check if a user is delicensed in the last seven days. Suppose a user is delicensed after 10 days from the last notification sent, then the engine will trigger Service Heath advisory notification in approximately next 1-2 days consisting of a count of delicensed users in the tenant over a period of approximately last eight days. The following snapshot of Service Health advisory notifications for different scenarios helps you to understand how the engine works:
+For example, if a user is delicensed in the last seven days, a Service health advisory notification is expected to be received in the next one or two days. The engine waits for seven days since the last notification. Thereafter, everyday the engine continues to check if a user is delicensed in the last seven days. Suppose a user is delicensed after 10 days from the last notification sent, then the engine will trigger Service health advisory notification in approximately next 1-2 days consisting of a count of delicensed users in the tenant over a period of approximately last eight days.
+
+The following snapshot of Service Health advisory notifications for different scenarios helps you to understand how the engine works:
 
 [![Screenshot of Service health notification for diff scenarios.](../../exchangeonline/media/delicensing-resiliency/shd-post.png)](../../exchangeonline/media/delicensing-resiliency/shd-post.png#lightbox)
 
-Once the feature is enabled, admin notification capability is enabled by default. If you disable the admin notification (Service Heath advisory) and later wish to re-enable it, execute the following PowerShell cmdlet:
+Once the feature is enabled, admin notification capability is enabled by default. If you disable the admin notification (Service health advisory) and later wish to re-enable it, execute the following PowerShell cmdlet:
 
 ```PowerShell
 Set-OrganizationConfig -TenantAdminNotificationForDelayedDelicensingEnabled:$true
@@ -122,7 +118,9 @@ Get-OrganizationConfig | fl *TenantAdminNotificationForDelayedDelicensing*
 
 ### Step 3 – Enable 'user email notification':
 
-Admins might overlook the Service Health advisory notification, which could result in users losing access to their mailboxes, after their 30-days grace period ends. To make the feature more actionable, once the Exchange Delicensing Resiliency feature is enabled, the 'user email notification' capability is enabled by default. When both are activated, the user whose license is removed will get periodic reminder email notifications (1 to 3) after 18 days from delicensing of the user. The email reminders are only sent to users exhibiting mailbox activities like sending mails, accessing mailbox, etc. after 24 hours of delicensing. The following is a sample of user email notification:
+Admins might overlook the Service Health advisory notification, which could result in users losing access to their mailboxes, after their 30-days grace period ends. To make the feature more actionable, once the Exchange Delicensing Resiliency feature is enabled, the 'user email notification' capability is enabled by default. When both are activated, the user whose license is removed will get periodic reminder email notifications (1 to 3) after 18 days from delicensing of the user. The email reminders are only sent to users exhibiting mailbox activities like sending mails, accessing mailbox, etc. after 24 hours of delicensing.
+
+The following is a sample of user email notification:
 
 [![Screenshot of email notification.](../../exchangeonline/media/delicensing-resiliency/end-user-e-noti-outlook.png)](../../exchangeonline/media/delicensing-resiliency/end-user-e-noti-outlook.png#lightbox)
 
@@ -192,7 +190,7 @@ With this feature, users will no longer immediately lose their mailbox access af
 
     Note
 
-    Users who have been re-licensed will not appear in the Get-PendingDelicenseUser cmdlet output.
+    Users who have been re-licensed will not appear in the `Get-PendingDelicenseUser` cmdlet output.
 
     Note
 
@@ -270,12 +268,15 @@ With this feature, users will no longer immediately lose their mailbox access af
 
 ## Key callouts: Behavior change
 
-1. For scenarios where you want to utilize any mailbox attribute of any existing mailbox, admins were likely to perform delicensing followed by removal of the object. After enabling the 'Exchange Online Delicensing Resiliency' feature, admins must perform `Expedite-Delicensing<EDOID>` before removing the object to reuse its mailbox attributes. So, the recommended method henceforth is:  delicense &gt; expediate delicense &gt; remove (post mailbox converted to MEU/User).
+1. For scenarios where you want to utilize any mailbox attribute of any existing mailbox, admins were likely to perform delicensing followed by removal of the object. After enabling the 'Exchange Online Delicensing Resiliency' feature, admins must perform `Expedite-Delicensing<EDOID>` before removing the object to reuse its mailbox attributes. So, the recommended method henceforth is:
+
+    delicense &gt; expediate delicense &gt; remove (post mailbox converted to MEU/User).
 2. For customer inflected migration or related scenarios (like conversion of Exchange Online object to Mail Enabled User), even though users are enabled with 30-days grace period, customers must complete the off-boarding process that is, conversion of Exchange Online object to Mail Enabled User before removing the license. Failing to do so may result in stale entries and unexpected behavior.
 3. This feature isn't applicable for mailbox on [hold](/en-us/purview/ediscovery-identify-a-hold-on-an-exchange-online-mailbox), hence mailboxes on hold remain as it is.
 4. The feature is not applicable for trial license mailboxes and shared mailboxes. For instance, when a user mailbox is converted to a shared mailbox, subsequent license removal from the user's account is not entitled for the feature.
 5. Upon enabling the feature, mailboxes have additional 30-days grace period in addition to the [default 30-days grace period](../delete-or-restore-mailboxes#license-removal). Once the Exchange Online Delicensing Resiliency feature's 30-days grace period expires, Exchange Online license is removed, the user mailbox now serves default 30-days grace period, during which mail access is cut off. After approximately 60 days (Exchange Online Delicensing Resiliency feature's 30-days grace period + default 30-days grace period), the mailbox data is deleted and can't be recovered even after reapplying license.
 6. [Disable-RemoteMailbox](/en-us/powershell/module/exchangepowershell/disable-remotemailbox): After enabling the feature, if you plan to remove user mailboxes from the cloud-based service but keep the associated user objects in the on-premises Active Directory, follow the steps:
+
     1. Delicense the cloud mailbox.
     2. Execute cmdlet `Get-PendingDelicenseUser` to confirm that the user is delicensed and is in the 30-days grace period.
     3. Execute `Expedite-Delicensing<EDOID>` for the user in Exchange Online.
@@ -284,7 +285,11 @@ With this feature, users will no longer immediately lose their mailbox access af
 
 ## How can I revert the feature?
 
-If you wish to revert the feature completely, then you can disable the Exchange Online Delicensing Resiliency feature (step 1 below), that disables the feature along with associated capabilities that is, Admin notification and user notification capabilities. If you wish to only disable Admin notification or/and user notification capabilities, then you can do it independently. Once the feature is disabled, users that are already in 30-days grace period state will continue and complete the cycle of 30-days grace period. If you wish to terminate the cycle of 30-days grace period for the users, you can expedite the delicensing by executing `Expedite-Delicensing<EDOID>` cmdlet or perform Expedite Delicensing for a user in **Microsoft 365 admin center** under **Active Users** &gt; **License removed recently**.
+If you wish to revert the feature completely, then you can disable the Exchange Online Delicensing Resiliency feature (step 1 below), that disables the feature along with associated capabilities that is, Admin notification and user notification capabilities.
+
+If you wish to only disable Admin notification or/and user notification capabilities, then you can do it independently.
+
+Once the feature is disabled, users that are already in 30-days grace period state will continue and complete the cycle of 30-days grace period. If you wish to terminate the cycle of 30-days grace period for the users, you can expedite the delicensing by executing `Expedite-Delicensing<EDOID>` cmdlet or perform Expedite Delicensing for a user in **Microsoft 365 admin center** under **Active Users** &gt; **License removed recently**.
 
 ### Step 1 – Disable Exchange Online Delicensing Resiliency feature:
 
@@ -298,7 +303,7 @@ When you set the value of the `DelayedDelicensingEnabled` parameter to `$false`,
 
 ### Step 2 – Disable admin notification:
 
-To disable the admin notification (Service Heath advisory), execute the following PowerShell cmdlet:
+To disable the admin notification (Service health advisory), execute the following PowerShell cmdlet:
 
 ```PowerShell
 Set-OrganizationConfig -TenantAdminNotificationForDelayedDelicensingEnabled:$flase

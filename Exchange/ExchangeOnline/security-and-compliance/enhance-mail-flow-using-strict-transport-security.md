@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Enhance mail flow with MTA-STS | Microsoft Learn
+description: Learn how Exchange Online uses MTA-STS to enforce TLS, validate receiving server certificates, and protect inbound and outbound mail flow against man-in-the-middle attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/enhance-mail-flow-using-strict-transport-security
-Manager: dcscontentpm
+platformId: 4a736125-3524-d736-cc15-3a1b2dcf777b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn how Exchange Online uses MTA-STS to enforce TLS, validate receiving server certificates, and protect inbound and outbound mail flow against man-in-the-middle attacks.
 ms.topic: article
 author: Cloud-Writer
 ms.author: meerak
 ms.assetid: 5c576439-d55b-4c7f-90ed-a7f72cbb16c2
-ms.reviewer: 
-f1.keywords:
-- NOCSH
-ms.collection:
-- exchange-online
+ms.reviewer: ''
+f1.keywords: NOCSH
+ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-07-21T00:00:00.0000000Z
-locale: en-us
+manager: dcscontentpm
+ms.date: 2026-07-21T00:00:00Z
 document_id: ccc7d9a4-7376-5915-776e-2ae80f394158
 document_version_independent_id: 83d0f294-c32f-92e6-6e27-040432f72b24
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/enhance-mail-flow-using-strict-transport-security.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/enhance-mail-flow-using-strict-transport-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/enhance-mail-flow-using-strict-transport-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 4a736125-3524-d736-cc15-3a1b2dcf777b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/enhance-mail-flow-using-strict-transport-security.md
 ---
 
-# Enhance mail flow with MTA-STS | Microsoft Learn
+# Enhance mail flow with MTA-STS
 
 Support for the [SMTP MTA Strict Transport Security](https://datatracker.ietf.org/doc/html/rfc8461) (MTA-STS) standard is added to Exchange Online. The standard was developed to ensure that TLS is always used for connections between email servers. It also provides a way for sending servers to validate that the receiving server has a trusted certificate. If either TLS isn't offered or the certificate isn't valid, the sender refuses to deliver messages. These TLS and certificate-validity checks improve the overall security of SMTP and protect against man-in-the-middle attacks.
 

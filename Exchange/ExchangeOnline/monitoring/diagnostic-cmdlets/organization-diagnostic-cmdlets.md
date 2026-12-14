@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Diagnostic cmdlets for Exchange Online provisioning issues | Microsoft Learn
+description: Learn about the diagnostic cmdlets that help identify and repair Exchange Online provisioning issues with domains, company objects, recipient objects, and RBAC configurations.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/monitoring/diagnostic-cmdlets/organization-diagnostic-cmdlets
-Manager: anaruxa
+platformId: bfd96c4b-838f-3af8-4a3a-c609fc404cac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about the diagnostic cmdlets that help identify and repair Exchange Online provisioning issues with domains, company objects, recipient objects, and RBAC configurations.
 ms.topic: article
 author: lusassl-msft
 ms.author: lusassl
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-03-25T00:00:00.0000000Z
+manager: anaruxa
+ms.date: 2026-03-25T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: dea80b57-1e79-b288-fc76-6c46bfa4096c
 document_version_independent_id: ed4c8298-48da-993f-70b7-f6eae599fa5c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/diagnostic-cmdlets/organization-diagnostic-cmdlets.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitoring/diagnostic-cmdlets/organization-diagnostic-cmdlets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/monitoring/diagnostic-cmdlets/organization-diagnostic-cmdlets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bfd96c4b-838f-3af8-4a3a-c609fc404cac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/monitoring/diagnostic-cmdlets/organization-diagnostic-cmdlets.md
 ---
 
-# Diagnostic cmdlets for Exchange Online provisioning issues | Microsoft Learn
+# Diagnostic cmdlets for Exchange Online provisioning issues
 
 Exchange Online provides diagnostic cmdlets that help you identify and repair common provisioning issues. These cmdlets are part of the [Exchange Online PowerShell module](/en-us/powershell/exchange/exchange-online-powershell-v2). They check for mismatches between Microsoft Entra ID and Exchange Online, and they attempt automatic repairs when problems are found.
 

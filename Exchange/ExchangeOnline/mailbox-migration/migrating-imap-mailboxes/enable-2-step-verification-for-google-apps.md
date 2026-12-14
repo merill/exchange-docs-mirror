@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Enable 2-step verification for your Google apps users in Exchange Online | Microsoft Learn
+description: If you want to migrate email for your Google app users to Microsoft 365 or Office 365, the users need to create an app password that you use together with their Google apps password to connect to their Gmail. Before they can create an app password, you have to allow them to turn on two-step verification in the Google Admin console.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/enable-2-step-verification-for-google-apps
+platformId: 36d82908-9273-d58f-929a-2c8289a5ac76
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mailbox-migration
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: mchollinger
 ms.assetid: 4c70c606-5e95-4cf7-abce-cf85f1ac4179
 ms.reviewer: tonymathew
-description: If you want to migrate email for your Google app users to Microsoft 365 or Office 365, the users need to create an app password that you use together with their Google apps password to connect to their Gmail. Before they can create an app password, you have to allow them to turn on two-step verification in the Google Admin console.
 ms.collection:
 - exchange-online
 - M365-email-calendar
@@ -27,39 +29,28 @@ search.appverid:
 - MBS150
 - BCS160
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adm_O365
 ms.service: exchange-online
-ms.date: 2018-08-16T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2026-12-05T00:00:00Z
 document_id: a437a2a0-990b-ac03-40f1-3d15797d70a3
 document_version_independent_id: bcebb73e-7960-32ca-e964-a6c30e25ea25
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/enable-2-step-verification-for-google-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mailbox-migration/migrating-imap-mailboxes/enable-2-step-verification-for-google-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/enable-2-step-verification-for-google-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 36d82908-9273-d58f-929a-2c8289a5ac76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrating-imap-mailboxes/enable-2-step-verification-for-google-apps.md
 ---
 
-# Enable 2-step verification for your Google apps users in Exchange Online | Microsoft Learn
+# Enable 2-step verification for your Google apps users in Exchange Online
 
 If you want to migrate email for your Google app users to Microsoft 365 or Office 365, the users need to create an app password that you use together with their Google apps password to connect to their Gmail. Before they can create an app password, you have to allow them to turn on two-step verification in the Google Admin console.
 

@@ -1,24 +1,26 @@
 ---
-layout: Conceptual
 title: Creation of migration endpoints using different methods | Microsoft Learn
+description: A migration endpoint which is a vital component in onboarding and offboarding mailboxes from Microsoft 365 or Office 465 can be created using Hybrid Configuration wizard (HCW), EAC, and PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/create-migration-endpoint
+platformId: e44a930a-ae7c-0bf8-cc4f-09a6f097ce42
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
+manager: serdars
 audience: ITPro
 ms.topic: upgrade-and-migration-article
-f1.keywords:
-- CSH
-ms.custom:
-- O365E_HRCMoveRequest_FL312271
+f1.keywords: CSH
+ms.custom: O365E_HRCMoveRequest_FL312271
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -27,35 +29,25 @@ ms.collection:
 - M365-email-calendar
 - M365-email-calendar
 ms.assetid: d6289f7b-f67e-48db-9570-9fd3c9547548
-ms.reviewer: 
-description: A migration endpoint which is a vital component in onboarding and offboarding mailboxes from Microsoft 365 or Office 465 can be created using Hybrid Configuration wizard (HCW), EAC, and PowerShell.
-ms.date: 2024-10-03T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2024-10-03T00:00:00Z
 document_id: 6cf95ac5-3d6f-b4d7-a9f3-8a867e3c765b
 document_version_independent_id: 81f9ef83-ae6e-f201-a143-c30c40862db0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/create-migration-endpoint.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/create-migration-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/create-migration-endpoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e44a930a-ae7c-0bf8-cc4f-09a6f097ce42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/create-migration-endpoint.md
 ---
 
-# Creation of migration endpoints using different methods | Microsoft Learn
+# Creation of migration endpoints using different methods
 
 A migration endpoint contains the connection settings for an on-premises Exchange server that is running the MRS proxy service. These connection settings are required to perform remote move migrations to and from Exchange Online. Hence, migration endpoints can be the facilitators of the "move mailboxes" process.
 

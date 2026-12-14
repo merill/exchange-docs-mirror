@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Behavior of retention tags and retention labels when items are moved to the Deleted Items folder in Exchange Online | Microsoft Learn
+description: Learn about the behavior of retention tags and retention labels when items are moved to the Deleted Items folder.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/reference/retention-deleted-items
-Manager: robertoyms
+platformId: 380b1662-2190-4c94-d3bd-27d1b9646034
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.topic: reference
 author: brenle
 ms.author: brenle
-ms.reviewer: 
-description: Learn about the behavior of retention tags and retention labels when items are moved to the Deleted Items folder.
+ms.reviewer: ''
 ms.collection:
 - exchange-online
 - tier3
-search.appverid: 
+search.appverid: ''
 audience: Admin
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.service: exchange-online
+manager: robertoyms
 ms.localizationpriority: medium
-ms.date: 2026-12-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-01T00:00:00Z
 document_id: 5cf81ad4-880e-ccd7-a70d-ecd034fa1f03
 document_version_independent_id: 6ccf3b5d-5486-1457-b8a5-ad44a68818d3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/retention-deleted-items.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reference/retention-deleted-items
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/reference/retention-deleted-items.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 380b1662-2190-4c94-d3bd-27d1b9646034
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/reference/retention-deleted-items.md
 ---
 
-# Behavior of retention tags and retention labels when items are moved to the Deleted Items folder in Exchange Online | Microsoft Learn
+# Behavior of retention tags and retention labels when items are moved to the Deleted Items folder in Exchange Online
 
 Use this article to understand the behavior of Exchange Online email items when they're moved to the Deleted Items folder and retention tags from [messaging records management (MRM)](/en-us/exchange/security-and-compliance/messaging-records-management/messaging-records-management) or [retention labels from Microsoft Purview](/en-us/purview/retention#retention-labels) are used for compliance requirements.
 

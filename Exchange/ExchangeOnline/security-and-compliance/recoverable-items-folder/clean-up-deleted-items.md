@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Clean up or delete items from the Recoverable Items folder in Exchange Online | Microsoft Learn
+description: 'Summary: Admins can learn how to remove items from the Recoverable Items folder in Exchange Online.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/clean-up-deleted-items
+platformId: b3f8f7be-990f-8423-0936-8b1dc573197e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: 'Summary: Admins can learn how to remove items from the Recoverable Items folder in Exchange Online.'
 ms.topic: how-to
 author: AshaIyengar21
-ms.author: serdars
+ms.author: srvar
 ms.assetid: 82c310f8-de2f-46f2-8e1a-edb6055d6e69
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-server-it-pro
-ms.date: 2018-12-03T00:00:00.0000000Z
-locale: en-us
+manager: serdars
+ms.date: 2018-12-03T00:00:00Z
 document_id: 2c21112a-deb5-83b3-160e-0149a1e510f6
 document_version_independent_id: 4edc9fcd-4971-470b-c56e-e1a2e78b8854
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/clean-up-deleted-items.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/recoverable-items-folder/clean-up-deleted-items
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/clean-up-deleted-items.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: b3f8f7be-990f-8423-0936-8b1dc573197e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/recoverable-items-folder/clean-up-deleted-items.md
 ---
 
-# Clean up or delete items from the Recoverable Items folder in Exchange Online | Microsoft Learn
+# Clean up or delete items from the Recoverable Items folder in Exchange Online
 
 Important
 

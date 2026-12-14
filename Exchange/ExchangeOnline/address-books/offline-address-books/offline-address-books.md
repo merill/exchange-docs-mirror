@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Offline address books in Exchange Online | Microsoft Learn
+description: Learn about offline address books (OABs) in Exchange Online.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/address-books/offline-address-books/offline-address-books
+platformId: c6e31f7e-a118-e825-b679-1e8d6cf5ffdd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-address-books
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Learn about offline address books (OABs) in Exchange Online.
 ms.topic: overview
 author: Srividyavaranasi
 ms.author: srvar
 ms.assetid: 3f4b2c64-6cbc-445f-bf65-05b8fdfe9a0b
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection: exchange-online
 audience: ITPro
 ms.service: exchange-online
-f1.keywords:
-- NOCSH
-ms.date: 2026-10-27T00:00:00.0000000Z
-locale: en-us
+f1.keywords: NOCSH
+manager: serdars
+ms.date: 2026-10-27T00:00:00Z
 document_id: ea9985dd-585c-6cbe-6964-02f0b5d1c53d
 document_version_independent_id: 96727ac8-6e44-0450-c505-7234483529fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/offline-address-books/offline-address-books.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-books/offline-address-books/offline-address-books
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/address-books/offline-address-books/offline-address-books.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: c6e31f7e-a118-e825-b679-1e8d6cf5ffdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/address-books/offline-address-books/offline-address-books.md
 ---
 
-# Offline address books in Exchange Online | Microsoft Learn
+# Offline address books in Exchange Online
 
 An offline address book (OAB) is a downloadable address list collection that Outlook users can access while disconnected from Exchange Online. Admins can decide which address lists are made available to users who work offline.
 

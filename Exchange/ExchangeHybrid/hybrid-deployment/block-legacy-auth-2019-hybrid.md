@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Block legacy authentication in Exchange 2019 hybrid | Microsoft Learn
+description: Administrators can learn how to block legacy authentication methods for clients connecting to Exchange Server 2019.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/block-legacy-auth-2019-hybrid
+platformId: c4e14d18-d2a2-fc6c-f0b6-a05faf8742b1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: serdars
-ms.date: 2019-01-25T00:00:00.0000000Z
+manager: serdars
+ms.date: 2019-01-25T00:00:00Z
 ms.audience: Developer
 ms.topic: how-to
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - Strat_EX_EXOBlocker
 - Ent_O365_Hybrid
 - Hybrid
-ms.assetid: 
-description: Administrators can learn how to block legacy authentication methods for clients connecting to Exchange Server 2019.
-locale: en-us
+ms.assetid: ''
 document_id: a28048b1-794c-024d-0a32-ee09818880c8
 document_version_independent_id: b3548be5-0cab-0872-9747-e7c8288ad57d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/block-legacy-auth-2019-hybrid.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/block-legacy-auth-2019-hybrid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/block-legacy-auth-2019-hybrid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: c4e14d18-d2a2-fc6c-f0b6-a05faf8742b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/block-legacy-auth-2019-hybrid.md
 ---
 
-# Block legacy authentication in Exchange 2019 hybrid | Microsoft Learn
+# Block legacy authentication in Exchange 2019 hybrid
 
 The following legacy authentication methods can be used to access Exchange servers:
 

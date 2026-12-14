@@ -1,18 +1,22 @@
 ---
-layout: Conceptual
 title: Troubleshoot issues with high volume email for Microsoft 365 | Microsoft Learn
+description: Learn how to troubleshoot issues with high volume email for Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/troubleshoot-high-volume-email-m365
+platformId: 82894588-c16d-a547-0756-f68b01a97fa3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: troubleshooting-general
 author: serdars
 ms.service: exchange-online
@@ -20,40 +24,27 @@ ms.assetid: e1da5f2f-c732-4010-85c9-878b2cef3fb3
 ms.collection:
 - exchange-online
 - M365-email-calendar
-description: Learn how to troubleshoot issues with high volume email for Microsoft 365.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: simone.liebal
 audience: ITPro
-ms.date: 2026-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-05T00:00:00Z
 document_id: 77ef8d27-59d7-174d-2f26-4686748522f2
 document_version_independent_id: 81e0863e-97f1-7911-b120-de3b756139fd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/troubleshoot-high-volume-email-m365.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mail-flow-best-practices/troubleshoot-high-volume-email-m365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/mail-flow-best-practices/troubleshoot-high-volume-email-m365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 82894588-c16d-a547-0756-f68b01a97fa3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mail-flow-best-practices/troubleshoot-high-volume-email-m365.md
 ---
 
-# Troubleshoot issues with high volume email for Microsoft 365 | Microsoft Learn
+# Troubleshoot issues with high volume email for Microsoft 365
 
 ## Issue: I set up my printer or LOB app for HVE, but it still can't send email
 

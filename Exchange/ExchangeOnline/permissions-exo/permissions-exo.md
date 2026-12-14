@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Permissions in Exchange Online | Microsoft Learn
+description: Exchange Online in Microsoft 365 and Office 365 includes a large set of predefined permissions, based on the Role Based Access Control (RBAC) permissions model, which you can use right away to easily grant permissions to your admins and users. You can use the permissions features in Exchange Online so that you can get your new organization up and running quickly.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/permissions-exo/permissions-exo
-Manager: dansimp
+platformId: 2400738f-210f-f7b1-3abc-1f77a0614154
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
+Manager: serdars
 ms.subservice: exo-roles
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 ms.localizationpriority: medium
-description: Exchange Online in Microsoft 365 and Office 365 includes a large set of predefined permissions, based on the Role Based Access Control (RBAC) permissions model, which you can use right away to easily grant permissions to your admins and users. You can use the permissions features in Exchange Online so that you can get your new organization up and running quickly.
 ms.topic: article
 author: Simonv100
 ms.author: simonklan
 ms.assetid: 3a219732-87e7-4f11-96bc-8edd2cc91926
-ms.reviewer: 
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+f1.keywords: NOCSH
 ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
 ms.service: exchange-online
-ms.date: 2026-07-13T00:00:00.0000000Z
-locale: en-us
+manager: dansimp
+ms.date: 2026-07-13T00:00:00Z
 document_id: 3f333b76-dca6-5f8d-2cf2-6e3d01faba4c
 document_version_independent_id: e4286faa-224b-06aa-994d-29ee568c0aca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/permissions-exo.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: permissions-exo/permissions-exo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/permissions-exo/permissions-exo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2400738f-210f-f7b1-3abc-1f77a0614154
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/permissions-exo/permissions-exo.md
 ---
 
-# Permissions in Exchange Online | Microsoft Learn
+# Permissions in Exchange Online
 
 Global roles in Microsoft Entra ID allow you to manage permissions and access to capabilities in all of Microsoft 365, which also includes Exchange Online. For more information, see [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal).
 

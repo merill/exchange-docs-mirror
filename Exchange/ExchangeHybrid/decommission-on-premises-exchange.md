@@ -1,22 +1,25 @@
 ---
-layout: Conceptual
 title: How and when to decommission your on-premises Exchange servers in a hybrid deployment | Microsoft Learn
+description: Read this article if you're ready to move from an Exchange hybrid deployment to a full cloud implementation.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/decommission-on-premises-exchange
+platformId: ab91a833-32ad-36d4-2456-4349c629c15a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
-ms.reviewer: 
+ms.reviewer: ''
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
@@ -25,36 +28,24 @@ ms.collection:
 - Strat_EX_EXOBlocker
 - M365-email-calendar
 ms.assetid: 4f884b7a-3b8a-4207-8843-65d3141731dc
-description: Read this article if you're ready to move from an Exchange hybrid deployment to a full cloud implementation.
-ms.date: 2025-10-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-17T00:00:00Z
 document_id: a6eb1f9b-27f6-4d93-5a97-ad3f8b6ed27d
 document_version_independent_id: f248ffa0-1bc3-be8f-055a-1c941e3ad234
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/decommission-on-premises-exchange.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: decommission-on-premises-exchange
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/decommission-on-premises-exchange.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ab91a833-32ad-36d4-2456-4349c629c15a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/decommission-on-premises-exchange.md
 ---
 
-# How and when to decommission your on-premises Exchange servers in a hybrid deployment | Microsoft Learn
+# How and when to decommission your on-premises Exchange servers in a hybrid deployment
 
 Note
 

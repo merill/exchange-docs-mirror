@@ -1,24 +1,26 @@
 ---
-layout: Conceptual
 title: Use the EAC to move mailboxes | Microsoft Learn
+description: This article describes how to move mailboxes using the Exchange Admin Center (EAC).
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/move-mailboxes-using-eac
+platformId: 9d5494f3-3005-6070-8fb2-29e3952f4195
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
+manager: serdars
 audience: ITPro
 ms.topic: upgrade-and-migration-article
-f1.keywords:
-- CSH
-ms.custom:
-- O365E_HRCMoveRequest_FL312271
+f1.keywords: CSH
+ms.custom: O365E_HRCMoveRequest_FL312271
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -27,35 +29,25 @@ ms.collection:
 - M365-email-calendar
 - M365-email-calendar
 ms.assetid: d6289f7b-f67e-48db-9570-9fd3c9547548
-ms.reviewer: 
-description: This article describes how to move mailboxes using the Exchange Admin Center (EAC).
-ms.date: 2024-10-03T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2024-10-03T00:00:00Z
 document_id: 33ef039d-1855-01a8-4f07-691c962c9a15
 document_version_independent_id: 9ba7b6d1-4799-6a27-c693-b1a1cae64b1c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-eac.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/move-mailboxes-using-eac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-eac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 9d5494f3-3005-6070-8fb2-29e3952f4195
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-eac.md
 ---
 
-# Use the EAC to move mailboxes | Microsoft Learn
+# Use the EAC to move mailboxes
 
 Using the Exchange Admin Center (EAC), you can move mailboxes from an on-premises organization to an Exchange Online organization, and from an Exchange Online organization to an on-premises organization.
 

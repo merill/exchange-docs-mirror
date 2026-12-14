@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: Exchange Server hybrid deployments | Microsoft Learn
+description: 'Summary: What you need to know to plan an Exchange hybrid deployment.'
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/exchange-hybrid
+platformId: a7ef8257-bc4c-d073-44ab-1ed874aab043
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
-f1.keywords:
-- NOCSH
+manager: serdars
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.service: exchange-server-it-pro
@@ -25,33 +28,25 @@ ms.collection:
 - Hybrid
 - M365-email-calendar
 ms.assetid: 59e32000-4fcf-417f-a491-f1d8f9aeef9b
-ms.reviewer: 
-description: 'Summary: What you need to know to plan an Exchange hybrid deployment.'
-ms.date: 2023-06-15T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2023-06-15T00:00:00Z
 document_id: c7e6349f-a40f-ea78-03c8-1506b195f8fa
 document_version_independent_id: d97e8315-ddf1-1372-e9aa-bdb40a7de2b8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-hybrid.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: exchange-hybrid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/exchange-hybrid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: a7ef8257-bc4c-d073-44ab-1ed874aab043
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/exchange-hybrid.md
 ---
 
-# Exchange Server hybrid deployments | Microsoft Learn
+# Exchange Server hybrid deployments
 
 **Summary**: What you need to know to plan an Exchange hybrid deployment.
 

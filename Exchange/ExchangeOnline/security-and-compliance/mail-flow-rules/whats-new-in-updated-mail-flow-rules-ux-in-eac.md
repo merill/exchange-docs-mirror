@@ -1,20 +1,23 @@
 ---
-layout: Conceptual
 title: New mail flow rules UX in Exchange Admin Center | Microsoft Learn
+description: What's new in the updated Rules page in Exchange Admin Center.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/whats-new-in-updated-mail-flow-rules-ux-in-eac
+platformId: 2765486e-7280-6ea5-ed53-643f11673776
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: exo-mail-flow
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
 audience: ITPro
 ms.localizationpriority: medium
-description: What's new in the updated Rules page in Exchange Admin Center.
-ms.author: serdars
+ms.author: ericacho
+manager: serdars
 ms.topic: article
 author: v-smandalika
 ms.service: exchange-online
@@ -22,36 +25,26 @@ ms.assetid: 7235e5ed-f7f4-41b1-b1a0-47bb96223a2f
 ms.collection:
 - exchange-online
 - M365-email-calendar
-ms.reviewer: 
-f1.keywords:
-- NOCSH
-ms.date: 2022-09-27T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+f1.keywords: NOCSH
+ms.date: 2026-12-05T00:00:00Z
 document_id: c99516e3-d169-2575-29af-258d01606dbc
 document_version_independent_id: 72c3f77f-e7b9-6c58-b84e-116177ba5051
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/whats-new-in-updated-mail-flow-rules-ux-in-eac.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../onlinetoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-and-compliance/mail-flow-rules/whats-new-in-updated-mail-flow-rules-ux-in-eac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/whats-new-in-updated-mail-flow-rules-ux-in-eac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2765486e-7280-6ea5-ed53-643f11673776
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/security-and-compliance/mail-flow-rules/whats-new-in-updated-mail-flow-rules-ux-in-eac.md
 ---
 
-# New mail flow rules UX in Exchange Admin Center | Microsoft Learn
+# New mail flow rules UX in Exchange Admin Center
 
 The mail flow rules UX in the Exchange Admin Center (EAC) has been enhanced and modernized. This updated experience is consistent with the EAC design and will enable easier rule management. The new Mail Flow Rules landing page now exposes more rule details; therefore, you can immediately get more insight into your rule configurations. The new UX also walks you through the process of creating a rule to simplify the rule creation experience. You'll find that most of the functionalities remain the same; so these Updates in UX don't interrupt your workflow and also allow for a smoother transition.
 

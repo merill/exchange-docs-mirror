@@ -1,24 +1,26 @@
 ---
-layout: Conceptual
 title: Use PowerShell to move mailboxes | Microsoft Learn
+description: This article describes how to use mailboxes using PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/exchange/hybrid-deployment/move-mailboxes-using-powershell
+platformId: 5d5da318-d31c-c4c7-af1b-9fb100584b3f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Exchange
+page_type: conceptual
 Manager: serdars
 ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
-uhfHeaderId: MSDocsHeader-Exchange
 feedback_system: None
 feedback_product_url: ''
-ms.author: serdars
+ms.author: srvar
 author: msdmaguire
+manager: serdars
 audience: ITPro
 ms.topic: upgrade-and-migration-article
-f1.keywords:
-- CSH
-ms.custom:
-- O365E_HRCMoveRequest_FL312271
+f1.keywords: CSH
+ms.custom: O365E_HRCMoveRequest_FL312271
 ms.service: exchange-server-it-pro
 ms.localizationpriority: medium
 ms.collection:
@@ -27,33 +29,25 @@ ms.collection:
 - M365-email-calendar
 - M365-email-calendar
 ms.assetid: d6289f7b-f67e-48db-9570-9fd3c9547548
-ms.reviewer: 
-description: This article describes how to use mailboxes using PowerShell.
-ms.date: 2024-10-03T00:00:00.0000000Z
-locale: en-us
+ms.reviewer: ''
+ms.date: 2024-10-03T00:00:00Z
 document_id: f4855395-98fc-12ab-11b4-adf2ef2aa602
 document_version_independent_id: 5ad59d56-53be-c742-d616-e84a6838fed8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-powershell.md
 site_name: Docs
 depot_name: office.OfficeDocs-Exchange
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../hybridtoc/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-Exchange/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-deployment/move-mailboxes-using-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 5d5da318-d31c-c4c7-af1b-9fb100584b3f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeHybrid/hybrid-deployment/move-mailboxes-using-powershell.md
 ---
 
-# Use PowerShell to move mailboxes | Microsoft Learn
+# Use PowerShell to move mailboxes
 
 You can use PowerShell to move mailboxes, in addition to the Exchange Admin Center (EAC).
 
