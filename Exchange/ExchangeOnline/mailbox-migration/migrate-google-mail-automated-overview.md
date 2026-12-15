@@ -14,7 +14,7 @@ breadcrumb_path: /exchange/breadcrumb/toc.json
 recommendations: true
 feedback_system: None
 feedback_product_url: ''
-author: MachelleTranMSFT
+author: Dansimp
 ms.author: dansimp
 manager: serdars
 audience: admin
@@ -23,7 +23,7 @@ ms.service: exchange-online
 ms.localizationpriority: medium
 search.appverid: MET150
 f1.keywords: NOCSH
-ms.date: 2023-08-06T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 document_id: f54b0598-b7d9-88cc-4d30-e376a3a5f2f1
 document_version_independent_id: 33253218-f43e-7c3c-6ca7-b99c58cf8516
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/mailbox-migration/migrate-google-mail-automated-overview.md
