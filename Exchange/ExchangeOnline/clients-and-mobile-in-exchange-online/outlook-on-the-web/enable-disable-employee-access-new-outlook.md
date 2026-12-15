@@ -27,7 +27,8 @@ ms.collection:
 audience: ITPro
 ms.service: outlook
 f1.keywords: NOCSH
-ms.date: 2025-03-07T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
+ai-usage: ai-assisted
 document_id: 9c57a985-2bd9-fa92-ae60-7ba86a91c7ca
 document_version_independent_id: fa3fdd7d-1d07-4a0d-29b5-77e547ec3a5a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Exchange-pr/blob/live/Exchange/ExchangeOnline/clients-and-mobile-in-exchange-online/outlook-on-the-web/enable-disable-employee-access-new-outlook.md
@@ -335,6 +336,90 @@ Or, you can use the registry to control the availability of the **Try the new Ou
 2. Save the file as .reg in a location that's easy to find. For example: `C:\Data\Disable New Outlook toggle in Outlook Desktop.reg` or `C:\Data\Enable New Outlook toggle in Outlook Desktop.reg`.
 3. Double-click on the .reg file and select **Yes** in the confirmation dialog that opens.
 
+### Use the registry to enable or disable the new Outlook launch button (coming soon)
+
+As an additional option for migration pilots, admins can replace the **Try the new Outlook** toggle in classic Outlook with a launch button which supports the side-by-side experience for classic and new Outlook. The button opens new Outlook and minimizes classic Outlook without closing it. Users can restore classic Outlook from the taskbar and continue using either app without having to toggle in and out of specific experiences. For more user-specific information, see [Run new Outlook and classic Outlook side by side](https://support.microsoft.com/office/a624c36d-c50f-43bc-9c8b-dd17b5690ffb).
+
+Unlike the toggle, the button doesn't redirect future classic Outlook launches to new Outlook. This setting doesn't change Windows defaults for files and links and does not override current admin-Controlled migrations. The mailbox-access settings described earlier in this article still apply.
+
+Configure the `UseNewOutlookLaunchButton` admin policy as a **DWORD (32-bit)** value at the following path:
+
+`HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Outlook\Preferences`
+
+Use the following values to configure the policy:
+
+| Policy editor setting | Registry value | Result |
+| --- | --- | --- |
+| **Not configured** | Value absent; `0` also uses the default | Follows the Microsoft-managed default, which might display the toggle or the launch button. |
+| **Disabled** | `1` | Displays the **Try the new Outlook** toggle and retains its existing switching behavior. |
+| **Enabled** | `2` | Displays the **Try the new Outlook** launch button. |
+
+Important
+
+To keep the **Try the new Outlook** toggle, disable this policy or set `UseNewOutlookLaunchButton` to `1`. Leaving the policy not configured, or setting the value to `0`, follows the Microsoft-managed default, which might change to the launch button.
+
+Back up the registry before making changes. Apply the following settings in the target Windows user's context.
+
+1. Copy one of the following text blocks into Notepad:
+
+    - Enable the launch button in classic Outlook. This example also allows the entry point to appear by setting `HideNewOutlookToggle` to 0:
+
+        ```text
+        Windows Registry Editor Version 5.00
+        
+        [HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Outlook\Options\General]
+        "HideNewOutlookToggle"=dword:00000000
+        
+        [HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Outlook\Preferences]
+        "UseNewOutlookLaunchButton"=dword:00000002
+        ```
+    - Disable the launch-button policy in classic Outlook to retain the toggle:
+
+        ```text
+        Windows Registry Editor Version 5.00
+        
+        [HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Outlook\Preferences]
+        "UseNewOutlookLaunchButton"=dword:00000001
+        ```
+    - Follow the Microsoft-managed default:
+
+        ```text
+        Windows Registry Editor Version 5.00
+        
+        [HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Outlook\Preferences]
+        "UseNewOutlookLaunchButton"=dword:00000000
+        ```
+2. Save the file as .reg in a location that's easy to find. For example: `C:\Data\Enable New Outlook launch button.reg` or `C:\Data\Disable New Outlook launch button.reg`.
+3. Double-click on the .reg file and select **Yes** in the confirmation dialog that opens.
+4. Restart classic Outlook for the target user.
+
+To return to **Not configured**, remove the policy assignment. For direct registry configuration, delete the `UseNewOutlookLaunchButton` value or set it to `0`. This follows the Microsoft-managed default and doesn't uninstall new Outlook or undo an existing switch.
+
+### How the visibility and launch-button settings work together
+
+`HideNewOutlookToggle` controls whether the entry point appears. `UseNewOutlookLaunchButton` controls whether it is a toggle or a button. Hiding either entry point doesn't block access to new Outlook.
+
+The following table assumes the launch-button feature is available, the user is eligible, and no automatic-migration stage is active.
+
+| **HideNewOutlookToggle** | **UseNewOutlookLaunchButton** | **What users see** |
+| --- | --- | --- |
+| 0 or not set | 0 or not set | Toggle or launch button, depending on the Microsoft-managed default |
+| 0 or not set | 1 | Try the new Outlook toggle |
+| 0 or not set | 2 | Try the new Outlook launch button |
+| 1 | 0 or not set | Neither the toggle nor the launch button |
+| 1 | 1 | Neither the toggle nor the launch button |
+| 1 | 2 | Neither the toggle nor the launch button |
+
+Exceptions to the table:
+
+- Admin-controlled migration: `DoNewOutlookAutoMigration=1` takes precedence over the hide setting. An active automatic-migration stage uses the toggle rather than the launch button. The launch-button policy doesn't stop that migration or impact the experience when this policy is active.
+
+### How do you know this configuration change worked?
+
+Restart classic Outlook and check that the **Try the new Outlook** button replaces the toggle. Select it and complete any setup prompts. New Outlook opens, and classic Outlook remains available on the taskbar.
+
+If the button doesn't appear, check the version, feature availability, policies and automatic-migration settings.
+
 ## FAQ
 
 ### Q: If a user previously turned on "Try the new Outlook" in classic Outlook, how long does it take for the Set-CASMailbox command to disable access to the mailbox in Outlook for Windows? Do they need to restart Outlook for Windows?
@@ -373,3 +458,35 @@ The toggle allows users to switch quickly between the two apps, and allows the O
 ### Q: Are group policies for classic Outlook honored in Outlook for Windows?
 
 A: If your organization uses group policies to configure classic Outlook, you might want to implement corresponding policies for Outlook for Windows. All ADMX templates and most Cloud policies apply only to classic Outlook. For instructions, see [Map classic Outlook policies to new Outlook](/en-us/outlook/troubleshoot/installation/map-classic-outlook-policies-to-new-outlook?source=docs).
+
+### Q: How does the launch button differ from the Try the new Outlook toggle?
+
+A: The button opens new Outlook and minimizes classic Outlook without closing it. Users can restore classic Outlook from the taskbar. Unlike the toggle, selecting the button doesn't redirect future classic Outlook launches to new Outlook.
+
+### Q: Can I enable the launch button for only my migration pilot users?
+
+A: Yes. Apply the `UseNewOutlookLaunchButton` admin policy to the Windows users in your pilot, rather than your whole organization. The policy is stored under `HKEY_CURRENT_USER`, so it must apply in each target user's context.
+
+### Q: Does the launch-button policy allow access to a mailbox that is blocked in new Outlook?
+
+A: No. `UseNewOutlookLaunchButton` controls the entry point in classic Outlook, not mailbox access. The OneWinNativeOutlookEnabled settings described earlier in this article still apply. Enabling the button doesn't override a mailbox-access restriction.
+
+### Q: Does HideNewOutlookToggle also hide the launch button?
+
+A: Yes. `HideNewOutlookToggle` applies to both the toggle and the launch button. Setting it to 1 normally hides either entry point, even when `UseNewOutlookLaunchButton` is 2. Admin-controlled automatic migration can take precedence over the hide setting. Hiding an entry point doesn't block users from opening new Outlook separately.
+
+### Q: Why do pilot users still see the toggle after I enable the launch-button policy?
+
+A: Check that the policy applies to the correct Windows user and the installed classic Outlook build supports the feature. Confirm that the effective `UseNewOutlookLaunchButton` value is `2` (**Enabled**). If an automatic-migration stage is active, classic Outlook uses the toggle rather than the launch button.
+
+### Q: Does enabling the launch button stop an existing automatic-migration policy?
+
+A: No. `UseNewOutlookLaunchButton` doesn't disable `DoNewOutlookAutoMigration` or override an automatic migration already in progress.
+
+### Q: Does the launch button change which app opens email files and links?
+
+A: No. Selecting the launch button doesn't itself change Windows defaults for files and links. Existing defaults remain in place. Users who want a different app to open those files or links must manage their default-app settings separately.
+
+### Q: How do I end the pilot or remove the launch-button policy?
+
+A: Set `UseNewOutlookLaunchButton` to `1` at the admin-policy path to retain the toggle, or remove the policy assignment or set the value to `0` to follow the Microsoft-managed default. This doesn't uninstall new Outlook, undo a previous switch, or change Windows defaults.
