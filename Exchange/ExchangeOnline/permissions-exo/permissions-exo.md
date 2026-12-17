@@ -179,7 +179,7 @@ Tip
 | Message Tracking | Enables admins to track messages in an organization. | Compliance Management  Organization Management  Recipient Management  Records Management |
 | Migration | Enables admins to migrate mailboxes and mailbox content into or out of an organization. | Organization Management  Recipient Management |
 | Move Mailboxes | Enables admins to move mailboxes. | Organization Management  Recipient Management |
-| O365SupportViewConfig^\*^ | Not used | None |
+| O365SupportViewConfig^\*^ | Intended for Microsoft Support. This role can't be delegated to anyone else. | None |
 | Org Custom Apps | Enables users to view and modify their org custom apps. | Organization Management |
 | Org Marketplace Apps | Enables users to view and modify their org marketplace apps. | Organization Management |
 | Organization Client Access | Enables admins to manage Client Access settings in an organization. | Organization Management |
