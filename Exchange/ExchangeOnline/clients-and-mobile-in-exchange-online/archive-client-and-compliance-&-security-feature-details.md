@@ -19,7 +19,7 @@ author: pamelaar
 manager: gailw
 audience: ITPro
 ms.topic: reference
-ms.service: o365-administration
+ms.service: exchange-online
 ms.localizationpriority: medium
 ms.custom:
 - Adm_ServiceDesc

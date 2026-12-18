@@ -7,7 +7,7 @@ locale: en-us
 uhfHeaderId: MSDocsHeader-Exchange
 page_type: conceptual
 Manager: serdars
-ms.subservice: purview-data-lifecycle-management
+ms.subservice: ''
 ms.devlang: powershell
 ROBOTS: INDEX,FOLLOW
 breadcrumb_path: /exchange/breadcrumb/toc.json
@@ -18,7 +18,7 @@ author: k-reagle
 ms.author: odocspr
 manager: laurawi
 ms.reviewer: lusassl-msft
-ms.service: purview
+ms.service: exchange-online
 ms.topic: overview
 ms.date: 2026-06-26T00:00:00Z
 document_id: 960e320f-d3f1-977e-cfea-3054a97fb944

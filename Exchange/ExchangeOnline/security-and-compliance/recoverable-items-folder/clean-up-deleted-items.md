@@ -25,7 +25,7 @@ ms.collection:
 - exchange-online
 - M365-email-calendar
 audience: ITPro
-ms.service: exchange-server-it-pro
+ms.service: exchange-online
 manager: serdars
 ms.date: 2018-12-03T00:00:00Z
 document_id: 2c21112a-deb5-83b3-160e-0149a1e510f6
